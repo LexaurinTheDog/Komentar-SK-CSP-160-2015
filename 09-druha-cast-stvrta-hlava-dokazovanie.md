@@ -1,0 +1,409 @@
+# Druhá časť, Štvrtá hlava — Dokazovanie (§ 185 – § 211)
+
+> **Téma kapitoly:** Táto hlava upravuje dokazovanie ako proces zisťovania skutkového stavu — rozloženie dôkazného bremena medzi strany a súd, všeobecné zásady vykonávania a hodnotenia dôkazov, ako aj jednotlivé dôkazné prostriedky: výsluch strany, výsluch svedka, listinu, odborné vyjadrenie a znalecké dokazovanie, a napokon obhliadku. Osobitnú pozornosť venuje mlčanlivosti svedka a znalca a väzbe súdu na rozhodnutia iných orgánov.
+
+---
+
+## Prvý diel — Všeobecné ustanovenia
+
+### § 185 — Rozhodnutie o vykonaní dôkazov
+
+> **§ 185**
+>
+> *(1) Súd rozhodne, ktoré z navrhnutých dôkazov vykoná.*
+>
+> *(2) Súd môže aj bez návrhu vykonať dôkaz, ktorý vyplýva z verejných registrov a zoznamov, ak tieto registre alebo zoznamy nasvedčujú, že skutkové tvrdenia strán sú v rozpore so skutočnosťou; iné dôkazy bez návrhu nevykoná, ak tento zákon neustanovuje inak.*
+>
+> *(3) Súd aj bez návrhu môže vykonať dôkazy na zistenie, či sú splnené procesné podmienky, či navrhované rozhodnutie bude vykonateľné, a na zistenie cudzieho práva.*
+
+**Výklad:**
+
+Ustanovenie vyjadruje jeden zo základných dôsledkov prejednacej zásady, na ktorej je sporové konanie postavené: strany navrhujú dôkazy, súd však nie je návrhmi automaticky viazaný a sám rozhoduje, ktoré z nich skutočne vykoná. Súd tak posudzuje účelnosť a potrebnosť navrhnutého dôkazu vo vzťahu k sporným skutkovým tvrdeniam a môže odmietnuť vykonať dôkaz, ktorý je nadbytočný, nespôsobilý alebo sa týka nesporných skutočností.
+
+Odsek 2 zakotvuje úzko vymedzenú výnimku z zásady, že súd vykonáva len navrhnuté dôkazy: dôkaz z verejných registrov a zoznamov (napríklad z katastra nehnuteľností, obchodného registra, registra trestov) môže súd vykonať aj bez návrhu, ale iba vtedy, ak tieto zdroje nasvedčujú rozporu medzi skutkovými tvrdeniami strán a skutočnosťou. Táto výnimka slúži na ochranu pred zjavne nesprávnym rozhodnutím založeným na tvrdeniach, ktoré sú v rozpore s verejne dostupnými a spravidla vysoko vierohodnými údajmi. Mimo tohto úzkeho okruhu platí zákaz vykonávania dôkazov bez návrhu, pokiaľ zákon neustanovuje inak (napríklad v konaniach, kde platí vyšetrovacia zásada).
+
+Odsek 3 dopĺňa okruh dôkazov, ktoré súd môže vykonať z úradnej povinnosti — ide o dôkazy smerujúce k zisteniu procesných podmienok (napríklad právomoci, príslušnosti, spôsobilosti byť účastníkom), vykonateľnosti budúceho rozhodnutia a obsahu cudzieho práva. Tieto otázky totiž nepatria do dispozície strán, ale sú predpokladom riadneho výkonu súdnej právomoci, a preto ich súd musí objasniť z vlastnej iniciatívy bez ohľadu na procesnú aktivitu strán.
+
+### § 186 — Skutočnosti, ktoré sa nedokazujú
+
+> **§ 186**
+>
+> *(1) Skutočnosti všeobecne známe alebo známe súdu z jeho činnosti, ako aj právne predpisy zverejnené alebo oznámené v Zbierke zákonov Slovenskej republiky a právne záväzné akty Európskych spoločenstiev a právne záväzné akty Európskej únie, ktoré boli zverejnené v Úradnom vestníku Európskych spoločenstiev a v Úradnom vestníku Európskej únie, sa nedokazujú.*
+>
+> *(2) Súd vychádza zo zhodných tvrdení strán, ak neexistuje dôvodná pochybnosť o ich pravdivosti. Na zmeny v tvrdeniach o skutočnostiach, na ktorých sa strany dohodli, súd neprihliada.*
+
+**Výklad:**
+
+Ustanovenie vymedzuje okruh skutočností, ktoré nie sú predmetom dokazovania, hoci by ich inak bolo možné dokazovať. Prvú skupinu tvoria notoriety — skutočnosti všeobecne známe (napríklad historické udalosti, prírodné javy) alebo známe súdu z jeho vlastnej úradnej činnosti (napríklad obsah spisu z iného konania vedeného tým istým súdom). Druhú skupinu tvorí právo samo — právne predpisy riadne publikované v Zbierke zákonov a záväzné akty práva Európskej únie publikované v príslušnom úradnom vestníku sa nedokazujú, pretože platí zásada iura novit curia (súd pozná právo) a súd si ich existenciu a obsah zisťuje sám.
+
+Odsek 2 upravuje osobitný režim zhodných skutkových tvrdení strán. Ak sa strany zhodnú na skutkovom stave (výslovne alebo nesporením), súd z takýchto zhodných tvrdení vychádza bez toho, aby ich musel dokazovať, pokiaľ o ich pravdivosti neexistuje dôvodná pochybnosť. Ide o prejav prejednacej zásady a zásady hospodárnosti konania — netreba dokazovať to, na čom sa strany zhodli. Zákon však súčasne bráni účelovým zmenám takto dohodnutých skutkových tvrdení v priebehu konania: na dodatočnú zmenu zhodného tvrdenia súd neprihliada, čím sa chráni stabilita procesnej pozície a predchádza sa zneužívaniu procesnej taktiky.
+
+### § 187 — Dôkazné prostriedky
+
+> **§ 187**
+>
+> *(1) Za dôkaz môže slúžiť všetko, čo môže prispieť k náležitému objasneniu veci a čo sa získalo zákonným spôsobom z dôkazných prostriedkov.*
+>
+> *(2) Dôkazným prostriedkom je najmä výsluch strany, výsluch svedka, listina, odborné vyjadrenie, znalecké dokazovanie a obhliadka. Ak nie je spôsob vykonania dôkazu predpísaný, určí ho súd.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje otvorený (demonštratívny) výpočet dôkazných prostriedkov. Za dôkaz môže slúžiť čokoľvek, čo je spôsobilé objasniť skutkový stav veci, s dvoma podmienkami: musí ísť o poznatok získaný z niektorého dôkazného prostriedku a tento poznatok musí byť získaný zákonným spôsobom. Požiadavka zákonnosti získania dôkazu je premietnutím zásady zákazu dôkazov získaných nezákonne (napríklad v rozpore s právom na súkromie alebo iným základným právom) — takýto dôkaz súd nemôže použiť, hoci by bol inak spôsobilý objasniť vec.
+
+Odsek 2 demonštratívne vymenúva najčastejšie dôkazné prostriedky, ktoré sú následne podrobnejšie upravené v druhom diele tejto hlavy: výsluch strany, výsluch svedka, listina, odborné vyjadrenie, znalecké dokazovanie a obhliadka. Keďže výpočet nie je vyčerpávajúci, súd môže pripustiť aj iný dôkazný prostriedok (napríklad zvukový alebo obrazový záznam), a ak zákon spôsob jeho vykonania osobitne neupravuje, spôsob vykonania takéhoto dôkazu určí súd sám podľa okolností prípadu, pri rešpektovaní zásad kontradiktórnosti a rovnosti strán.
+
+### § 188 — Vykonávanie dôkazov
+
+> **§ 188**
+>
+> *(1) Súd vykonáva dôkazy na pojednávaní.*
+>
+> *(2) Súd vykonáva dôkaz mimo pojednávania, ak je to možné a účelné. Strany majú právo byť prítomné na takto vykonávanom dokazovaní. Vykonanie dôkazu mimo pojednávania súd stranám oznamuje spravidla päť dní vopred. Ak bolo nariadené pojednávanie, oboznámi súd strany s výsledkami dokazovania na tomto pojednávaní.*
+
+**Výklad:**
+
+Základným pravidlom je, že dôkazy sa vykonávajú na pojednávaní, čím sa zabezpečuje ústnosť, bezprostrednosť a verejnosť dokazovania a možnosť strán bezprostredne reagovať na vykonávaný dôkaz. Odsek 2 pripúšťa výnimku, keď je vykonanie dôkazu mimo pojednávania možné a účelné (napríklad obhliadka na mieste, ktoré nemožno dopraviť na súd, alebo výsluch svedka dožiadaným súdom). Aj v takom prípade však zákon chráni právo strán byť pri vykonávaní dôkazu prítomné, a preto súd im túto skutočnosť spravidla oznamuje s päťdňovým predstihom, aby sa mohli na vykonanie dôkazu pripraviť a zúčastniť sa ho.
+
+Ak bolo vo veci nariadené pojednávanie, výsledky dokazovania vykonaného mimo neho musia byť stranám oboznámené práve na tomto pojednávaní — týmto mechanizmom sa zachováva väzba medzi mimo pojednávania vykonaným dokazovaním a zásadou, že súd rozhoduje na základe toho, čo vyšlo najavo pred ním v rámci pojednávania, na ktorom majú strany možnosť sa k vykonaným dôkazom vyjadriť.
+
+### § 189 — Edičná povinnosť
+
+> **§ 189**
+>
+> *Súd môže uložiť tomu, kto má vec potrebnú na zistenie skutkového stavu, aby ju predložil.*
+
+**Výklad:**
+
+Edičná povinnosť je procesným nástrojom, ktorým súd môže prekonať situáciu, keď sa dôkazný prostriedok (spravidla listina alebo iná vec) nachádza v držbe osoby, ktorá nie je stranou sporu, alebo v držbe strany, ktorá ju dobrovoľne nepredloží. Adresátom povinnosti môže byť tak strana sporu, ako aj tretia osoba — zákon okruh povinných osôb nezužuje, rozhodujúce je len to, že vec má potrebu na zistenie skutkového stavu veci.
+
+Nesplnenie edičnej povinnosti môže mať procesné dôsledky (napríklad uloženie poriadkovej pokuty podľa všeobecných ustanovení zákona alebo procesné hodnotenie takéhoto odmietnutia v neprospech osoby, ktorá vec nepredložila), text tohto ustanovenia samotné sankcie neupravuje a odkazuje na všeobecnú úpravu procesných povinností.
+
+### § 190 — Informačná povinnosť
+
+> **§ 190**
+>
+> *Každý je povinný na požiadanie súdu bezodkladne písomne oznámiť skutočnosti, ktoré majú význam pre konanie a rozhodnutie súdu. Ustanovenie o zachovávaní mlčanlivosti pri výpovedi svedka podľa § 203 sa použije primerane.*
+
+**Výklad:**
+
+Informačná povinnosť dopĺňa edičnú povinnosť tým, že sa nevzťahuje na predloženie veci, ale na písomné oznámenie relevantných skutočností. Ide o všeobecnú povinnosť uloženú každému (nielen stranám sporu), reagovať na požiadanie súdu bezodkladne a písomne, pokiaľ požadované skutočnosti majú význam pre konanie a rozhodnutie.
+
+Zákon výslovne odkazuje na primerané použitie ustanovenia o mlčanlivosti svedka (§ 203) — osoba, ktorá je povinná zachovávať mlčanlivosť o chránených údajoch, sa teda touto informačnou povinnosťou nezbavuje ochrany mlčanlivosti a musí postupovať obdobne, ako keby vypovedala ako svedok, vrátane oznámenia dôvodov zákazu výpovede a rozhodnutia súdu o ich dôvodnosti.
+
+### § 191 — Hodnotenie dôkazov
+
+> **§ 191**
+>
+> *(1) Dôkazy súd hodnotí podľa svojej úvahy, a to každý dôkaz jednotlivo a všetky dôkazy v ich vzájomnej súvislosti; pritom starostlivo prihliada na všetko, čo vyšlo počas konania najavo.*
+>
+> *(2) Vierohodnosť každého vykonaného dôkazu môže byť spochybnená, ak zákon neustanovuje inak.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje zásadu voľného hodnotenia dôkazov, ktorá je jedným z pilierov civilného procesu. Súd nie je viazaný vopred stanovenými dôkaznými pravidlami (napríklad hierarchiou dôkazných prostriedkov) a hodnotí dôkazy podľa vlastnej úvahy, pričom musí posúdiť jednak vierohodnosť a výpovednú hodnotu každého dôkazu samostatne, jednak súvislosti medzi jednotlivými dôkazmi navzájom a vo vzťahu k všetkému, čo v konaní vyšlo najavo. Táto úvaha nie je ľubovoľná — musí byť logická, musí zohľadňovať všetky vykonané dôkazy a jej výsledok sa musí premietnuť do odôvodnenia rozhodnutia.
+
+Odsek 2 vyjadruje zásadu, že v civilnom procese v zásade neexistujú dôkazy s formálne vopred danou vyššou dôkaznou silou — vierohodnosť ktoréhokoľvek dôkazu možno v zásade spochybniť, ak zákon výslovne neustanovuje inak (ako je to napríklad pri verejných listinách podľa § 205, ktoré požívajú osobitnú dôkaznú prezumpciu).
+
+### § 192 — Domnienka
+
+> **§ 192**
+>
+> *Skutočnosť, pre ktorú je v zákone ustanovená domnienka pripúšťajúca dôkaz opaku, má súd za preukázanú, ak v konaní nevyšiel najavo opak.*
+
+**Výklad:**
+
+Ustanovenie upravuje účinky vyvrátiteľnej (zákonnej) domnienky v civilnom procese. Ak zákon pre určitú skutočnosť stanovuje domnienku pripúšťajúcu dôkaz opaku, súd túto skutočnosť považuje za preukázanú bez toho, aby ju bolo potrebné dokazovať, pokiaľ v priebehu konania nevyšiel najavo opak. Ide o typický príklad procesného uľahčenia dôkaznej situácie strany, v ktorej prospech domnienka svedčí — dôkazné bremeno sa touto konštrukciou fakticky prenáša na protistranu, ktorá musí preukázať opak, aby domnienku vyvrátila.
+
+Domnienka teda nenahrádza dokazovanie úplne, ale mení jeho východiskový bod: pokiaľ nie je preukázaný opak, súd vychádza z toho, čo zákon predpokladá, a ak protistrana neunesie dôkazné bremeno smerujúce k vyvráteniu domnienky, súd rozhodne v súlade s domnienkou.
+
+### § 193 — Viazanosť súdu inými rozhodnutiami
+
+> **§ 193**
+>
+> *Súd je viazaný rozhodnutím ústavného súdu o tom, či určitý právny predpis nie je v súlade s Ústavou Slovenskej republiky, ústavným zákonom alebo medzinárodnou zmluvou, ktorou je Slovenská republika viazaná. Súd je tiež viazaný rozhodnutím ústavného súdu alebo Európskeho súdu pre ľudské práva, ktoré sa týkajú základných ľudských práv a slobôd. Ďalej je súd viazaný rozhodnutím príslušných orgánov o tom, že bol spáchaný trestný čin, priestupok alebo iný správny delikt postihnuteľný podľa osobitného predpisu, a o tom, kto ich spáchal, ako aj rozhodnutím o osobnom stave, vzniku alebo zániku spoločnosti.*
+
+**Výklad:**
+
+Ustanovenie vymedzuje okruh rozhodnutí iných orgánov, ktorými je civilný súd viazaný a ktoré teda nemôže v konaní preskúmavať ani nimi vysloveným záverom sám odporovať. Ide o štyri kategórie: (i) rozhodnutia ústavného súdu o súlade právneho predpisu s ústavou, ústavným zákonom alebo medzinárodnou zmluvou; (ii) rozhodnutia ústavného súdu alebo Európskeho súdu pre ľudské práva týkajúce sa základných ľudských práv a slobôd; (iii) rozhodnutia príslušných orgánov (spravidla trestných alebo správnych) o spáchaní trestného činu, priestupku alebo iného správneho deliktu a o osobe páchateľa; a (iv) rozhodnutia o osobnom stave osôb a o vzniku alebo zániku obchodnej spoločnosti.
+
+Táto väzba slúži právnej istote a jednote právneho poriadku — civilný súd nemôže vo svojom rozhodnutí poprieť to, o čom už s konečnou platnosťou a v rámci svojej právomoci rozhodol iný, na to príslušný orgán (napríklad výrok o vine v trestnom konaní alebo výrok o zániku manželstva). Súd je z takýchto rozhodnutí povinný vychádzať ako z daného skutkového a právneho záveru bez toho, aby ich mohol vlastným dokazovaním spochybňovať.
+
+### § 194 — Prejudicialita
+
+> **§ 194**
+>
+> *(1) Otázku, o ktorej má právomoc rozhodovať iný orgán verejnej moci ako orgán podľa § 193, môže súd posúdiť sám, nemôže však o nej rozhodnúť.*
+>
+> *(2) Ak bolo o otázke podľa odseku 1 rozhodnuté, súd na také rozhodnutie prihliadne a vysporiada sa s ním v odôvodnení rozhodnutia.*
+
+**Výklad:**
+
+Ustanovenie rieši situáciu, keď posúdenie predbežnej (prejudiciálnej) otázky patrí do právomoci iného orgánu verejnej moci, než sú orgány vymenované v § 193, ktorých rozhodnutia sú pre súd záväzné bez výnimky. V takom prípade súd nie je viazaný povinnosťou vyčkať na rozhodnutie tohto iného orgánu — môže si prejudiciálnu otázku posúdiť sám ako predpoklad svojho rozhodnutia vo veci, nemôže však o nej autoritatívne rozhodnúť s účinkami mimo prejednávanej veci, keďže táto právomoc patrí inému orgánu.
+
+Ak už o predmetnej otázke bolo iným príslušným orgánom právoplatne rozhodnuté v čase, keď súd rozhoduje, súd na takéto rozhodnutie prihliadne, teda ho zohľadní ako podklad svojho vlastného posúdenia, a v odôvodnení svojho rozhodnutia sa s ním musí vysporiadať — či už tak, že z neho vychádza, alebo tak, že vysvetlí, prečo od neho odchýlne posúdil vec inak, keďže na rozdiel od § 193 tu nejde o formálnu záväznosť, ale o povinnosť zohľadnenia a odôvodneného vysporiadania sa.
+
+---
+
+## Druhý diel — Dôkazné prostriedky
+
+## Prvý oddiel — Výsluch strany
+
+### § 195 — Výsluch strany
+
+> **§ 195**
+>
+> *(1) Na návrh môže súd nariadiť výsluch strany o tvrdených skutočnostiach, ktoré v konaní vyšli najavo, ak ich nemožno preukázať inak; ustanovenie § 150 ods. 2 tým nie je dotknuté.*
+>
+> *(2) Ak súd nariadi výsluch podľa odseku 1, strany sú povinné ustanoviť sa na výsluch. O tom musia byť poučené.*
+>
+> *(3) Súd môže výnimočne z dôvodov hospodárnosti strane uložiť, aby na otázky o tvrdených skutočnostiach odpovedala písomne, ak možno predpokladať, že tento postup bude dostatočný; tým nie je dotknutá povinnosť podľa odseku 2.*
+>
+> *(4) Na postup podľa odsekov 1 a 3 sa ustanovenie o zachovávaní mlčanlivosti pri výpovedi svedka podľa § 203 použije primerane.*
+
+**Výklad:**
+
+Výsluch strany je koncipovaný ako subsidiárny dôkazný prostriedok — súd ho nariadi len na návrh a len o tvrdených skutočnostiach, ktoré už v konaní vyšli najavo, ak ich inak nemožno preukázať. Nejde teda o štandardný a rovnocenný dôkazný prostriedok popri výsluchu svedka či listine, ale o prostriedok, ktorý prichádza do úvahy až vtedy, keď iné dôkazné prostriedky nepostačujú na objasnenie sporných skutkových tvrdení. Odkaz na § 150 ods. 2 zachováva vzťah k všeobecnej úprave dôkazného bremena a povinnosti tvrdenia strán.
+
+Odsek 2 zakotvuje procesnú povinnosť strany ustanoviť sa na nariadený výsluch, o čom musí byť súdom poučená — nesplnenie tejto povinnosti môže mať dôkazné dôsledky pri hodnotení veci. Odsek 3 z dôvodov procesnej hospodárnosti pripúšťa výnimočné nahradenie osobného výsluchu písomnou odpoveďou strany na otázky, pokiaľ možno predpokladať, že takýto postup postačí na objasnenie veci; aj v takom prípade však zostáva zachovaná povinnosť podľa odseku 2, teda povinnosť ustanoviť sa, ak by súd napriek písomnej odpovedi výsluch dodatočne nariadil.
+
+Odsek 4 primerane vzťahuje na výsluch strany a na písomné zodpovedanie otázok aj ustanovenie o mlčanlivosti pri výpovedi svedka (§ 203) — strana teda nie je povinná vypovedať o skutočnostiach, ktoré sú chránené zákonom stanovenou alebo štátom uznanou povinnosťou mlčanlivosti, obdobne ako svedok.
+
+## Druhý oddiel — Výsluch svedka
+
+### § 196 — Nariadenie výsluchu svedka
+
+> **§ 196**
+>
+> *(1) Súd môže na návrh nariadiť výsluch svedka.*
+>
+> *(2) Ak súd nariadi výsluch podľa odseku 1, každá fyzická osoba je povinná dostaviť sa na predvolanie na súd a vypovedať ako svedok. Súd svedka poučí o jeho povinnosti vypovedať pravdu a nič nezamlčovať, o trestnoprávnych následkoch krivej výpovede a o jeho práve odoprieť výpoveď.*
+>
+> *(3) Súd môže výnimočne z dôvodov hospodárnosti svedkovi uložiť, aby na otázky odpovedal písomne; tým nie je dotknutá povinnosť podľa odseku 2. Zároveň svedka poučí o jeho povinnosti vypovedať pravdu a nič nezamlčovať, o trestnoprávnych následkoch krivej výpovede a o jeho práve odoprieť výpoveď. Trovy spojené s písomnou výpoveďou svedka znáša strana, ktorá jeho výsluch navrhla.*
+
+**Výklad:**
+
+Výsluch svedka je na rozdiel od výsluchu strany štandardným dôkazným prostriedkom, ktorý súd nariaďuje na návrh strany. Odsek 2 zakotvuje všeobecnú svedeckú povinnosť každej fyzickej osoby — dostaviť sa na predvolanie a vypovedať; ide o verejnoprávnu povinnosť, ktorá sa vzťahuje na kohokoľvek, koho súd na výsluch predvolá. Súčasťou nariadenia výsluchu je aj poučenie svedka o povinnosti vypovedať pravdivo a úplne, o trestnoprávnych následkoch krivej výpovede a o práve výpoveď za zákonom stanovených podmienok odoprieť (§ 201).
+
+Odsek 3 z dôvodov hospodárnosti umožňuje výnimočne nahradiť ústny výsluch písomnou odpoveďou svedka na otázky, pričom aj vtedy zostáva zachovaná povinnosť dostaviť sa (ak by to súd napriek tomu vyžadoval) a musí byť dodržané rovnaké poučenie ako pri ústnom výsluchu. Trovy spojené s písomnou výpoveďou svedka znáša strana, ktorá výsluch navrhla — týmto pravidlom sa zaťaženie nákladov spája s procesnou iniciatívou strany, ktorá dôkaz navrhla.
+
+### § 197 — Návrh na výsluch svedka
+
+> **§ 197**
+>
+> *(1) Ak strana navrhne výsluch svedka, zabezpečí jeho prítomnosť na pojednávaní; o tejto skutočnosti vopred upovedomí súd a protistranu.*
+>
+> *(2) Ak nemožno postupovať podľa odseku 1, požiada strana súd o predvolanie svedka. V návrhu na výsluch svedka sa uvedie meno, priezvisko, prípadne dátum narodenia svedka, adresa, z ktorej možno svedka predvolať, a označenie skutočností, ktoré majú byť výsluchom svedka preukázané. Ak nie je adresa svedka strane známa, súd svedka predvolá z adresy evidovanej v registri obyvateľov Slovenskej republiky.*
+
+**Výklad:**
+
+Ustanovenie uprednostňuje procesne rýchlejší postup, keď strana, ktorá výsluch svedka navrhuje, sama zabezpečí jeho prítomnosť na pojednávaní, pričom o tom vopred upovedomí súd a protistranu — tento postup šetrí čas aj náklady spojené s formálnym predvolávaním. Ak takýto postup nie je možný (napríklad svedok dobrovoľne nepríde), strana požiada súd o predvolanie, pričom návrh musí obsahovať identifikačné údaje svedka a adresu, z ktorej ho možno predvolať, ako aj označenie skutočností, ktoré majú byť jeho výsluchom preukázané — ide o konkretizáciu dôkazného návrhu nevyhnutnú na to, aby súd mohol posúdiť jeho účelnosť podľa § 185.
+
+Ak strane nie je adresa svedka známa, zákon rieši aj túto situáciu — súd svedka predvolá z adresy evidovanej v registri obyvateľov Slovenskej republiky, čím sa zabraňuje tomu, aby návrh na výsluch stroskotal len na neznalosti adresy.
+
+### § 198 — Predvolanie svedka
+
+> **§ 198**
+>
+> *(1) Ak súd svedka predvolá, v predvolaní označí strany a predmet konania.*
+>
+> *(2) Ak nemožno svedka predvolať z adresy označenej stranou, súd ho predvolá z adresy evidovanej v registri obyvateľov Slovenskej republiky.*
+>
+> *(3) Ak sa nepodarí prítomnosť svedka zabezpečiť, súd návrh na výsluch svedka zamietne.*
+
+**Výklad:**
+
+Predvolanie svedka musí obsahovať označenie strán a predmetu konania, aby sa svedok mohol pripraviť a aby vedel, v akej veci má vypovedať. Odsek 2 nadväzuje na § 197 ods. 2 a rieši prípad, keď sa svedka nepodarí predvolať z adresy uvedenej stranou — súd v takom prípade siahne k adrese evidovanej v registri obyvateľov, čo je subsidiárny zdroj adries slúžiaci na zvýšenie úspešnosti doručovania predvolania.
+
+Odsek 3 upravuje procesný dôsledok situácie, keď sa napriek uvedeným postupom nepodarí prítomnosť svedka na súde zabezpečiť — súd v takom prípade návrh na výsluch svedka zamietne. Ide o pragmatické riešenie, ktoré zabraňuje neprimeranému predlžovaniu konania v situácii, keď je vykonanie dôkazu výsluchom svedka fakticky nemožné.
+
+### § 199 — Prítomnosť svedka na pojednávaní
+
+> **§ 199**
+>
+> *(1) Súd dbá, aby výpoveď svedka nebola ovplyvnená jeho prítomnosťou na pojednávaní. Každého svedka súd vyslúchne samostatne, v neprítomnosti svedkov, ktorých ešte nevyslúchol.*
+>
+> *(2) Svedkovia, ktorých výpovede si odporujú, môžu byť vyslúchnutí spoločne.*
+
+**Výklad:**
+
+Účelom tohto ustanovenia je zabezpečiť vierohodnosť a nezávislosť svedeckej výpovede tým, že sa zamedzí ovplyvňovaniu svedkov navzájom. Základným pravidlom preto je individuálny výsluch každého svedka mimo prítomnosti tých svedkov, ktorí ešte neboli vypočutí — svedok tak nemá možnosť prispôsobiť svoju výpoveď tomu, čo už vypovedali iní.
+
+Odsek 2 pripúšťa výnimku pre situáciu, keď si výpovede viacerých svedkov navzájom odporujú — v takom prípade môže byť účelné vykonať tzv. konfrontáciu, teda spoločný výsluch, ktorý umožňuje objasniť a odstrániť rozpory priamou konfrontáciou tvrdení jednotlivých svedkov pred súdom.
+
+### § 200 — Postup pred výsluchom svedka
+
+> **§ 200**
+>
+> *(1) Pred výsluchom svedka zistí súd jeho totožnosť. Súd zistí najmä meno a priezvisko, dátum narodenia, adresu trvalého pobytu svedka a jeho vzťah k stranám. Iné údaje o svedkovi súd zistí, ak možno predpokladať, že tieto údaje budú potrebné na konanie.*
+>
+> *(2) Po vykonaní úkonov podľa odseku 1 súd svedka poučí o jeho práve na svedočné.*
+
+**Výklad:**
+
+Pred samotným výsluchom musí súd overiť totožnosť svedka a zistiť jeho vzťah k stranám sporu, čo má význam nielen procesný (overenie, či vypovedá skutočne predvolaná osoba), ale aj dôkazný — vzťah svedka k stranám (napríklad príbuzenský, pracovný alebo iný) môže byť relevantný pri hodnotení vierohodnosti jeho výpovede podľa § 191. Zákon ponecháva súdu priestor zistiť aj ďalšie údaje, ak možno predpokladať ich potrebnosť pre konanie.
+
+Odsek 2 ukladá súdu povinnosť poučiť svedka o jeho práve na svedočné, teda o nároku na náhradu hotových výdavkov a ušlého zárobku spojených so svedeckou výpoveďou — týmto poučením sa realizuje ochrana svedka ako osoby, ktorá plní zákonnú povinnosť dostaviť sa a vypovedať, no nemá byť touto povinnosťou finančne poškodená.
+
+### § 201 — Odopretie výpovede svedka
+
+> **§ 201**
+>
+> *(1) Svedok môže odoprieť výpoveď len vtedy, ak by výpoveďou spôsobil nebezpečenstvo trestného stíhania sebe alebo blízkym osobám alebo ak by výpoveďou porušil spovedné tajomstvo alebo tajomstvo informácie, ktorá mu bola zverená ako osobe poverenej pastoračnou starostlivosťou ústne alebo písomne pod podmienkou zachovať mlčanlivosť.*
+>
+> *(2) Svedok je povinný oznámiť odopretie výpovede bezodkladne po tom, ako sa o povinnosti svedčiť dozvedel. Dôvody odopretia výpovede musí preukázať; o dôvodnosti odopretia výpovede rozhoduje súd.*
+
+**Výklad:**
+
+Ustanovenie taxatívne vymedzuje dva dôvody, pre ktoré môže svedok odoprieť výpoveď: nebezpečenstvo trestného stíhania jeho samého alebo osôb jemu blízkych, a ochranu spovedného tajomstva alebo tajomstva informácie zverenej osobe poverenej pastoračnou starostlivosťou pod podmienkou mlčanlivosti. Mimo týchto dvoch dôvodov svedok odoprieť výpoveď nemôže — právo odoprieť výpoveď teda nie je všeobecné, ale úzko viazané na ochranu proti sebaobvineniu (a obvineniu blízkych osôb) a na ochranu určitých foriem dôverného duchovného vzťahu.
+
+Odsek 2 stanovuje procesný postup uplatnenia tohto práva — svedok musí odopretie oznámiť bezodkladne, hneď ako sa o povinnosti svedčiť dozvie, a musí preukázať dôvody, pre ktoré výpoveď odopiera. O tom, či sú uvedené dôvody dôvodné, rozhoduje súd — svedok teda nemôže výpoveď odoprieť len na základe vlastného tvrdenia bez toho, aby súd posúdil opodstatnenosť takéhoto postupu.
+
+### § 202 — Postup pri výsluchu svedka
+
+> **§ 202**
+>
+> *(1) Súd vyzve svedka, aby súvisle opísal všetko, čo vie o predmete výsluchu. Následne môžu svedkovi klásť otázky strany, súd a so súhlasom súdu aj iné subjekty prítomné na pojednávaní.*
+>
+> *(2) Svedkovi sa nesmú klásť otázky, ktoré navádzajú na odpoveď, otázky klamlivé, otázky nesúvisiace s predmetom konania ani otázky, ktoré by obsahovali skutočnosti, ktoré sa majú zistiť až z jeho výpovede.*
+
+**Výklad:**
+
+Výsluch svedka má dvojfázovú štruktúru: najprv svedok súvisle, vlastnými slovami opíše všetko, čo o predmete výsluchu vie, bez usmerňovania otázkami — táto fáza má zabezpečiť čo najautentickejšiu a najmenej ovplyvnenú výpoveď. Až následne môžu byť svedkovi kladené otázky, a to zo strany strán, súdu, a so súhlasom súdu aj inými prítomnými subjektmi (napríklad znalcom).
+
+Odsek 2 stanovuje limity prípustných otázok — zakázané sú sugestívne (navádzajúce) otázky, klamlivé otázky, otázky nesúvisiace s predmetom konania, ako aj tzv. kapciózne otázky, ktoré by v sebe obsahovali skutočnosti, ktoré sa majú teprve zistiť z výpovede svedka. Účelom tohto obmedzenia je zachovať spontánnosť a vierohodnosť svedeckej výpovede a zabrániť jej deformácii nevhodným kladením otázok.
+
+### § 203 — Zachovávanie mlčanlivosti pri výpovedi svedka
+
+> **§ 203**
+>
+> *(1) Svedok je pri svojej výpovedi povinný zachovávať mlčanlivosť o údajoch chránených podľa osobitného predpisu a inú zákonom ustanovenú alebo štátom uznanú povinnosť mlčanlivosti. Svedok je povinný oznámiť zákaz výpovede bezodkladne po tom, ako sa o povinnosti svedčiť dozvedel. Dôvody zákazu výpovede musí preukázať; o dôvodnosti zákazu výpovede rozhoduje súd.*
+>
+> *(2) Výsluch svedka, ktorý je pri svojej výpovedi povinný zachovávať mlčanlivosť, možno vykonať len vtedy, ak svedka na podnet súdu oslobodil od povinnosti mlčanlivosti príslušný orgán alebo ten, v koho záujme má túto povinnosť. To platí primerane i tam, kde sa vykonáva dôkaz inak ako výsluchom.*
+
+**Výklad:**
+
+Toto ustanovenie treba odlišovať od práva odoprieť výpoveď podľa § 201 — kým odopretie výpovede je právom svedka, ktoré môže, ale nemusí uplatniť, zákaz výpovede z dôvodu mlčanlivosti je jeho povinnosťou, ktorú musí rešpektovať bez ohľadu na svoju vôľu. Ide o prípady, keď je svedok viazaný povinnosťou mlčanlivosti chránenou osobitným predpisom (napríklad bankové tajomstvo, daňové tajomstvo, lekárske tajomstvo) alebo inou zákonom ustanovenou či štátom uznanou povinnosťou. Rovnako ako pri § 201, svedok musí zákaz výpovede bezodkladne oznámiť a preukázať jeho dôvody, pričom o dôvodnosti rozhoduje súd.
+
+Odsek 2 upravuje spôsob, akým možno prekonať takto existujúcu prekážku výsluchu — svedka možno vypočuť len vtedy, ak ho od mlčanlivosti oslobodí príslušný orgán alebo osoba, v koho záujme povinnosť mlčanlivosti existuje, a to na podnet súdu. Toto ustanovenie má širší dosah, než len na výsluch svedka — zákon naň výslovne odkazuje aj pri výsluchu strany (§ 195 ods. 4), pri informačnej povinnosti (§ 190), pri súčinnosti pri znaleckom dokazovaní (§ 210) a pri obhliadke (§ 211), čím sa vytvára jednotný režim ochrany mlčanlivosti naprieč rôznymi dôkaznými prostriedkami. Odsek 2 druhá veta navyše výslovne rozširuje tento režim aj na dokazovanie inými prostriedkami než výsluchom (napríklad listinou obsahujúcou chránené údaje).
+
+## Tretí oddiel — Listina
+
+### § 204 — Vykonanie dôkazu listinou
+
+> **§ 204**
+>
+> *Dôkaz listinou sa vykoná tak, že súd listinu alebo jej časť prečíta alebo oznámi jej obsah; to neplatí, ak ide o listinu, ktorej odpis bol strane sporu v priebehu konania doručený a ak listina alebo jej obsah neboli protistranou spochybnené.*
+
+**Výklad:**
+
+Základným spôsobom vykonania dôkazu listinou je jej prečítanie alebo oznámenie jej obsahu na pojednávaní, čím sa realizuje zásada ústnosti a bezprostrednosti aj vo vzťahu k listinným dôkazom — strany sa tak s obsahom listiny oboznamujú priamo pred súdom.
+
+Zákon však pripúšťa výnimku z tejto zásady pre procesnú hospodárnosť: ak bol odpis listiny strane už v priebehu konania doručený (teda strana mala možnosť sa s jej obsahom vopred oboznámiť) a zároveň listina alebo jej obsah neboli protistranou spochybnené, netreba ju na pojednávaní čítať alebo oznamovať jej obsah — v takomto prípade formálne prečítanie listiny stráca svoj účel, keďže obsah je stranám známy a nesporný.
+
+### § 205 — Verejné listiny
+
+> **§ 205**
+>
+> *Listiny vydané orgánmi verejnej moci v medziach ich právomoci, ako aj listiny, ktoré sú osobitným predpisom vyhlásené za verejné, potvrdzujú pravdivosť toho, čo sa v nich osvedčuje alebo potvrdzuje, ak nie je dokázaný opak.*
+
+**Výklad:**
+
+Ustanovenie priznáva verejným listinám osobitnú dôkaznú silu formou vyvrátiteľnej domnienky pravdivosti — platí, že to, čo verejná listina osvedčuje alebo potvrdzuje, je pravdivé, pokiaľ nie je dokázaný opak. Táto zvýšená dôkazná sila sa vzťahuje na dve kategórie listín: listiny vydané orgánmi verejnej moci v medziach ich právomoci (napríklad rozhodnutia, osvedčenia, výpisy z registrov) a listiny, ktoré osobitný predpis výslovne vyhlasuje za verejné (napríklad notárske zápisnice).
+
+Ide o výnimku zo zásady voľného hodnotenia dôkazov podľa § 191 ods. 2, ktorá inak pripúšťa spochybnenie vierohodnosti akéhokoľvek dôkazu — pri verejných listinách zákon naopak stanovuje domnienku pravdivosti, ktorú môže vyvrátiť len ten, kto unesie dôkazné bremeno preukázania opaku. Do doby, kým sa tak nestane, súd vychádza z obsahu verejnej listiny ako z preukázanej skutočnosti.
+
+## Štvrtý oddiel — Odborné vyjadrenie a znalecké dokazovanie
+
+### § 206 — Odborné vyjadrenie
+
+> **§ 206**
+>
+> *Ak je potrebné posudzovať skutočnosti, na ktoré treba odborné znalosti, súd na návrh vyžiada odborné vyjadrenie od odborne spôsobilej osoby.*
+
+**Výklad:**
+
+Odborné vyjadrenie je dôkazný prostriedok slúžiaci na objasnenie skutočností vyžadujúcich odborné znalosti, ktoré presahujú bežné (laické) vedomosti súdu, avšak nedosahujú takú mieru zložitosti, aby si vyžadovali plnohodnotné znalecké dokazovanie podľa § 207. Súd ho vyžiada od odborne spôsobilej osoby, a to výlučne na návrh strany.
+
+Toto ustanovenie treba vnímať v spojení s nasledujúcim § 207 ods. 1, ktorý znalecké dokazovanie nariaďuje až vtedy, keď pre zložitosť posudzovaných otázok postup podľa § 206 nepostačuje — odborné vyjadrenie je teda voči znaleckému dokazovaniu subsidiárnym a jednoduchším, procesne menej náročným dôkazným prostriedkom.
+
+### § 207 — Znalecké dokazovanie
+
+> **§ 207**
+>
+> *(1) Ak rozhodnutie závisí od posúdenia skutočností, na ktoré treba vedecké poznatky, a pre zložitosť posudzovaných otázok nepostačuje postup podľa § 206, súd na návrh nariadi znalecké dokazovanie a ustanoví znalca. Ak súd ustanovil viacerých znalcov, môžu vypracovať spoločný posudok.*
+>
+> *(2) V písomnom znaleckom posudku znalec odpovie na položené otázky; nevyjadruje sa k právnemu posúdeniu veci.*
+>
+> *(3) Návrh na nariadenie znaleckého dokazovania znaleckým ústavom je prípustný len v obzvlášť závažných prípadoch vyžadujúcich si osobitné vedecké posúdenie, alebo ak závery znalcov sú v zrejmom rozpore.*
+
+**Výklad:**
+
+Znalecké dokazovanie sa nariaďuje na návrh strany, a to len vtedy, ak rozhodnutie závisí od posúdenia skutočností vyžadujúcich vedecké poznatky a jednoduchší postup formou odborného vyjadrenia (§ 206) pre zložitosť veci nepostačuje. Súd v takom prípade ustanoví znalca; ak ustanoví znalcov viacero, môžu na základe dohody vypracovať spoločný posudok, čo umožňuje procesnú hospodárnosť pri viacodborových alebo mimoriadne rozsiahlych otázkach.
+
+Odsek 2 vymedzuje obsahový a funkčný rámec znaleckého posudku — znalec vo svojom písomnom posudku odpovedá na položené (skutkové, odborné) otázky, avšak nevyjadruje sa k právnemu posúdeniu veci. Táto hranica je zásadná: právne posúdenie je výlučnou doménou súdu a znalec nesmie svojím posudkom túto právomoc suplovať, aj keby sa odborná otázka právnemu posúdeniu blížila.
+
+Odsek 3 zavádza prísnejšiu podmienku prípustnosti pre osobitný typ znaleckého dokazovania — znaleckým ústavom. Takýto návrh je prípustný len výnimočne, v obzvlášť závažných prípadoch vyžadujúcich si osobitné vedecké posúdenie, alebo ak sú závery (individuálnych) znalcov v zrejmom rozpore, ktorý nemožno inak odstrániť — znalecký ústav tak slúži ako mimoriadny prostriedok na riešenie mimoriadne náročných alebo sporných odborných otázok.
+
+### § 208 — Vykonanie znaleckého dokazovania
+
+> **§ 208**
+>
+> *(1) Znalecký posudok sa vyhotovuje písomne, ak súd nerozhodne inak.*
+>
+> *(2) Písomný znalecký posudok súd doručí stranám; v odôvodnených prípadoch ich len upovedomí o predložení znaleckého posudku znalcom.*
+>
+> *(3) Ak je to účelné, môže súd znalca vyslúchnuť o skutočnostiach uvádzaných v znaleckom posudku.*
+
+**Výklad:**
+
+Predpokladanou formou znaleckého posudku je forma písomná, pokiaľ súd nerozhodne o inom spôsobe jeho vyhotovenia (napríklad ústny posudok priamo na pojednávaní pri jednoduchších otázkach). Písomný posudok súd spravidla doručuje stranám, aby sa s ním mohli oboznámiť a vyjadriť sa k nemu, čo je predpokladom rešpektovania zásady kontradiktórnosti; v odôvodnených prípadoch (napríklad pri rozsiahlosti posudku alebo z dôvodov hospodárnosti) postačuje, že súd strany len upovedomí o jeho predložení, bez toho, aby im ho priamo doručoval.
+
+Odsek 3 dáva súdu možnosť, ak to považuje za účelné, znalca k obsahu posudku vypočuť — týmto spôsobom môžu strany aj súd klásť znalcovi doplňujúce otázky a objasniť prípadné nejasnosti alebo rozpory v písomnom posudku priamo pri jeho ústnom vysvetlení.
+
+### § 209 — Súkromný znalecký posudok
+
+> **§ 209**
+>
+> *(1) Súkromný znalecký posudok je znalecký posudok predložený stranou bez toho, aby znalecké dokazovanie nariadil súd.*
+>
+> *(2) Ak je spolu so žalobou predložený súkromný znalecký posudok, ktorý má všetky zákonom predpísané náležitosti a obsahuje doložku o tom, že znalec si je vedomý následkov vedome nepravdivého znaleckého posudku, postupuje sa pri vykonávaní tohto dôkazu akoby išlo o znalecký posudok súdom ustanoveného znalca.*
+>
+> *(3) Ak sa súkromný znalecký posudok vyhotovuje v priebehu konania, súd umožní znalcovi nahliadnuť do spisu alebo sa inak oboznámiť s informáciami potrebnými na vypracovanie znaleckého posudku.*
+
+**Výklad:**
+
+Súkromný znalecký posudok je posudok, ktorý si strana obstará sama, bez toho, aby znalecké dokazovanie nariadil súd — ide teda o dôkazný prostriedok iniciovaný a financovaný stranou mimo procesného postupu podľa § 207. Zákon mu za splnenia osobitných podmienok priznáva porovnateľné procesné postavenie ako znaleckému posudku vypracovanému súdom ustanoveným znalcom.
+
+Táto rovnocennosť sa uplatní podľa odseku 2 vtedy, ak je súkromný znalecký posudok predložený spolu so žalobou, má všetky zákonom predpísané náležitosti a obsahuje doložku o vedomí znalca o následkoch vedome nepravdivého posudku — splnenie týchto formálnych aj obsahových požiadaviek posudok kvalifikačne približuje posudku znalca ustanoveného súdom a s dôkazom sa pri jeho vykonávaní zaobchádza rovnako.
+
+Odsek 3 rieši situáciu, keď sa súkromný znalecký posudok vyhotovuje priebežne počas už prebiehajúceho konania — súd v takom prípade umožní znalcovi nahliadnuť do súdneho spisu alebo sa inak oboznámiť s informáciami potrebnými na vypracovanie posudku, čím sa znalcovi pri príprave súkromného posudku vytvárajú obdobné podmienky, aké by mal znalec ustanovený súdom.
+
+### § 210 — Súčinnosť strán a tretích osôb
+
+> **§ 210**
+>
+> *Strane, prípadne aj inej osobe môže súd uložiť, aby sa dostavila k znalcovi, predložila mu potrebné veci, podala mu potrebné vysvetlenia, podrobila sa lekárskemu vyšetreniu, prípadne krvnej skúške, alebo aby niečo vykonala, alebo znášala, ak je to na účely znaleckého dokazovania potrebné. Ustanovenie o zachovávaní mlčanlivosti pri výpovedi svedka podľa § 203 sa použije primerane.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje širokú povinnosť súčinnosti pri znaleckom dokazovaní, ktorá sa môže vzťahovať tak na stranu sporu, ako aj na inú osobu. Rozsah tejto povinnosti je demonštratívne, no pomerne konkrétne vymedzený — dostaviť sa k znalcovi, predložiť mu potrebné veci, podať potrebné vysvetlenia, podrobiť sa lekárskemu vyšetreniu či krvnej skúške, prípadne niečo vykonať alebo znášať, ak je to na účely znaleckého dokazovania potrebné. Uloženie tejto povinnosti je vždy viazané na účelnosť vo vzťahu ku konkrétnemu znaleckému dokazovaniu.
+
+Rovnako ako pri iných dôkazných prostriedkoch (§ 195 ods. 4, § 190) aj tu zákon odkazuje na primerané použitie ustanovenia o mlčanlivosti pri výpovedi svedka (§ 203) — osoba, ktorej je súčinnosť uložená, tak nie je povinná poskytnúť súčinnosť v rozsahu, v akom by tým porušila zákonom ustanovenú alebo štátom uznanú povinnosť mlčanlivosti, pokiaľ od nej nebola oslobodená spôsobom podľa § 203 ods. 2.
+
+## Piaty oddiel — Obhliadka
+
+### § 211 — Obhliadka
+
+> **§ 211**
+>
+> *(1) Obhliadka veci, ktorú možno dopraviť na súd, sa vykoná na pojednávaní.*
+>
+> *(2) Obhliadka veci, ktorú nemožno dopraviť na súd, sa vykonáva na mieste. Súd na ňu predvolá tých, ktorí sa predvolávajú na pojednávanie.*
+>
+> *(3) Kto má vec, ktorá má byť predmetom obhliadky, je povinný ju na vyzvanie súdu predložiť alebo sprístupniť. Vo výzve ho súd poučí, že ak vec nepredloží alebo nesprístupní, môže mu byť uložená poriadková pokuta. Ustanovenie o odopretí výpovede svedka podľa § 201 a o zachovávaní mlčanlivosti pri výpovedi svedka podľa § 203 sa použije primerane.*
+
+**Výklad:**
+
+Obhliadka je dôkazný prostriedok, ktorým súd priamo, vlastným zmyslovým vnímaním, zisťuje vlastnosti alebo stav veci. Miesto jej vykonania závisí od prenosnosti predmetu obhliadky: vec, ktorú možno dopraviť na súd, sa obhliada na pojednávaní, čím sa zachováva ústnosť a bezprostrednosť dokazovania; vec, ktorú dopraviť nemožno (napríklad nehnuteľnosť alebo rozsiahle technické zariadenie), sa obhliada priamo na mieste, pričom súd na túto obhliadku predvolá tie isté osoby, ktoré by inak boli predvolávané na pojednávanie.
+
+Odsek 3 zakotvuje povinnosť súčinnosti pri obhliadke, obdobnú edičnej povinnosti podľa § 189 — kto má vec, ktorá má byť predmetom obhliadky, je na vyzvanie súdu povinný ju predložiť alebo sprístupniť, s výslovným poučením o riziku uloženia poriadkovej pokuty pri nesplnení tejto povinnosti. Zákon aj tu odkazuje na primerané použitie ustanovení o práve odoprieť výpoveď (§ 201) a o mlčanlivosti (§ 203) — povinná osoba tak môže za rovnakých podmienok ako svedok odmietnuť súčinnosť pri obhliadke, ak by ňou spôsobila nebezpečenstvo trestného stíhania sebe alebo blízkym osobám, porušila spovedné tajomstvo, alebo ak by tým porušila zákonom ustanovenú alebo štátom uznanú povinnosť mlčanlivosti bez toho, aby od nej bola oslobodená.

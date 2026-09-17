@@ -1,0 +1,299 @@
+# Druhá časť, Prvá a Druhá hlava — Postup súdu po začatí konania, Predbežné prejednanie sporu (§ 156 – § 172)
+
+> **Téma kapitoly:** Táto časť komentára sa venuje úvodným ustanoveniam Druhej časti Civilného sporového poriadku upravujúcej konanie v prvej inštancii. Prvá hlava zachytáva okamih začatia konania a základné procesné povinnosti súdu (poučovacia povinnosť, skúmanie procesných podmienok, prerušenie konania, spojenie vecí, doručovanie žaloby a vyjadrení), Druhá hlava upravuje inštitút predbežného prejednania sporu vrátane následkov neprítomnosti strán.
+
+---
+
+## Prvá hlava — Postup súdu po začatí konania
+
+### § 156 — Začatie konania
+
+> **§ 156**
+>
+> Konanie sa začína doručením žaloby alebo doručením návrhu na nariadenie neodkladného opatrenia alebo zabezpečovacieho opatrenia súdu.
+
+**Výklad:**
+
+Ustanovenie určuje okamih, ktorým sa civilné sporové konanie začína. Rozhodujúcou skutočnosťou nie je podanie žaloby (napríklad na pošte) ani jej zapísanie do registra súdu, ale okamih jej doručenia súdu. Rovnaké pravidlo platí aj pre návrh na nariadenie neodkladného alebo zabezpečovacieho opatrenia — aj v týchto prípadoch sa konanie začína doručením návrhu súdu.
+
+Presné určenie momentu začatia konania má viacero praktických dôsledkov. Od tohto okamihu plynú procesné lehoty, posudzuje sa prekážka začatého konania (litispendencia) podľa § 159, a taktiež sa od neho odvíja posudzovanie miestnej a vecnej príslušnosti súdu, ako aj procesnej spôsobilosti strán a ďalších procesných podmienok podľa § 161.
+
+Ustanovenie tým zjednocuje okamih začatia konania bez ohľadu na to, či ide o žalobu vo veci samej, alebo o návrh smerujúci k dočasnej úprave pomerov strán (neodkladné opatrenie) či k zabezpečeniu budúceho výkonu rozhodnutia (zabezpečovacie opatrenie). Vo všetkých troch prípadoch je určujúci výlučne moment doručenia príslušného podania súdu.
+
+### § 157 — Zásada rýchlosti a hospodárnosti konania
+
+> **§ 157**
+>
+> *(1) Súd postupuje v konaní tak, aby sa mohlo rozhodnúť rýchlo a hospodárne, spravidla na jedinom pojednávaní s prihliadnutím na povahu konania.*
+>
+> *(2) Ak súd vyzve stranu, aby sa vyjadrila o určitom návrhu, ktorý sa týka postupu a vedenia konania, môže pripojiť doložku, že ak sa strana v určitej lehote nevyjadrí, bude sa predpokladať, že nemá námietky.*
+
+**Výklad:**
+
+Odsek 1 formuluje procesnú zásadu rýchlosti a hospodárnosti konania ako vodiaci princíp postupu súdu po začatí konania. Zákon výslovne preferuje koncentráciu konania do jediného pojednávania, pričom táto preferencia sa uplatňuje „spravidla" a „s prihliadnutím na povahu konania" — teda nejde o absolutnú povinnosť, ale o smerovanie, od ktorého sa možno odchýliť tam, kde to povaha veci vyžaduje (napríklad zložitejšie spory vyžadujúce dokazovanie vo viacerých fázach).
+
+Odsek 2 upravuje osobitný procesný nástroj — takzvanú fikciu nenamietania. Ak súd vyzve stranu, aby sa vyjadrila k návrhu týkajúcemu sa postupu a vedenia konania (teda k procesným, nie meritórnym otázkam), môže spojiť túto výzvu s doložkou, že márne uplynutie lehoty na vyjadrenie sa bude vykladať tak, že strana nemá voči návrhu námietky. Tento nástroj slúži na urýchlenie procesných rozhodnutí a zabraňuje tomu, aby nečinnosť strany blokovala plynulý priebeh konania.
+
+Rozsah pôsobnosti odseku 2 je obmedzený výlučne na otázky postupu a vedenia konania — nemožno ho použiť na vyjadrenia týkajúce sa veci samej alebo skutkových tvrdení.
+
+### § 158 — Oznamovacia povinnosť voči protimonopolnému úradu
+
+> **§ 158**
+>
+> Súd bezodkladne oznámi protimonopolnému úradu začatie konania, ak sa v ňom použijú predpisy o ochrane hospodárskej súťaže. Ak sa začne konanie, v ktorom sa použijú čl. 101 a 102 Zmluvy o fungovaní Európskej únie, súd bezodkladne oznámi začatie konania protimonopolnému úradu a Komisii.
+
+**Výklad:**
+
+Ustanovenie zakotvuje osobitnú informačnú povinnosť súdu smerom k Protimonopolnému úradu Slovenskej republiky, a to v prípadoch, keď sa v konaní aplikujú predpisy o ochrane hospodárskej súťaže. Povinnosť je koncipovaná ako bezodkladná, čo zdôrazňuje jej naliehavosť a väzbu na začiatok konania.
+
+Ak sa v konaní aplikujú priamo čl. 101 a 102 Zmluvy o fungovaní Európskej únie (zákaz dohôd obmedzujúcich hospodársku súťaž a zákaz zneužitia dominantného postavenia), rozširuje sa oznamovacia povinnosť súdu aj voči Európskej komisii. Toto pravidlo reflektuje mechanizmus spolupráce národných súdov s orgánmi Európskej únie zodpovednými za presadzovanie súťažného práva, ktorý má zabezpečiť jednotnú aplikáciu súťažných pravidiel v rámci vnútorného trhu.
+
+Ustanovenie tak plní funkciu procesnej súčinnosti medzi všeobecným súdnictvom a špecializovanými orgánmi ochrany hospodárskej súťaže, umožňujúc týmto orgánom sledovať súdne konania, v ktorých sa rieši aplikácia súťažného práva.
+
+### § 159 — Prekážka začatého konania
+
+> **§ 159**
+>
+> Začatie konania bráni tomu, aby o tom istom spore prebiehalo na súde iné konanie. Ak na súde prebieha o tom istom spore iné konanie, súd zastaví konanie, ktoré sa začalo neskôr.
+
+**Výklad:**
+
+Ustanovenie upravuje klasický procesný inštitút prekážky začatého konania (litispendencie). Účelom pravidla je zabrániť tomu, aby súdy súbežne prejednávali a rozhodovali o tom istom spore, čo by mohlo viesť k rozporným rozhodnutiam a k neefektívnemu vynakladaniu procesných prostriedkov.
+
+Kritériom totožnosti sporu je zhoda predmetu konania a strán, pričom zákon nerozlišuje, či ide o konanie na tom istom alebo inom súde — dôraz je položený na totožnosť sporu ako takého. Riešenie kolízie je jednoznačné: prednosť má konanie, ktoré sa začalo skôr (v zmysle § 156, teda podľa okamihu doručenia žaloby súdu), zatiaľ čo konanie začaté neskôr súd zastaví.
+
+Toto pravidlo úzko nadväzuje na § 156, keďže presné určenie okamihu začatia konania je nevyhnutným predpokladom pre posúdenie, ktoré z dvoch (alebo viacerých) súbežne prebiehajúcich konaní o tom istom spore má byť zastavené.
+
+### § 160 — Všeobecná poučovacia povinnosť
+
+> **§ 160**
+>
+> **Všeobecná poučovacia povinnosť**
+>
+> *(1) Súd poskytuje stranám poučenia o ich procesných právach a povinnostiach v rozsahu ustanovenom týmto zákonom.*
+>
+> *(2) Súd vždy poučí strany o ich práve zvoliť si advokáta a o možnosti obrátiť sa na Centrum právnej pomoci.*
+>
+> *(3) Poučovaciu povinnosť podľa odsekov 1 a 2 súd nemá, ak je*
+>
+> *a) stranou štát, štátny orgán alebo právnická osoba a osoba, ktorá za ňu koná, alebo jej zamestnanec, alebo člen, ktorý za ňu koná, má vysokoškolské právnické vzdelanie druhého stupňa alebo fyzická osoba, ktorá má vysokoškolské právnické vzdelanie druhého stupňa,*
+>
+> *b) strana zastúpená advokátom, právnickou osobou založenou alebo zriadenou na ochranu spotrebiteľa, odborovou organizáciou alebo fyzickou osobu, ktorá má vysokoškolské právnické vzdelanie druhého stupňa.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje všeobecnú poučovaciu povinnosť súdu voči stranám konania. Odsek 1 vymedzuje jej základný rozsah — súd poučuje strany o ich procesných právach a povinnostiach, ale iba v rozsahu, ktorý zákon výslovne ustanovuje; nejde teda o neobmedzenú poradenskú povinnosť súdu, ale o poučenia viazané na konkrétne zákonné ustanovenia.
+
+Odsek 2 stanovuje osobitné, kvalifikovane formulované poučenie, ktoré musí súd poskytnúť „vždy" — teda bez výnimky vyplývajúcej z odseku 3 — a to o práve strany zvoliť si advokáta a o možnosti obrátiť sa na Centrum právnej pomoci. Textácia „vždy" naznačuje, že aj keď je táto povinnosť systematicky zaradená do rovnakého paragrafu ako všeobecná poučovacia povinnosť, výnimky podľa odseku 3 sa formálne vzťahujú aj na poučenie podľa odseku 2 (odsek 3 výslovne odkazuje na „odseky 1 a 2").
+
+Odsek 3 vymedzuje okruh subjektov, voči ktorým súd poučovaciu povinnosť nemá, pretože sa u nich predpokladá dostatočná právna erudícia alebo kvalifikované právne zastúpenie. Ide jednak o štát, štátne orgány a právnické osoby, za ktoré koná osoba s vysokoškolským právnickým vzdelaním druhého stupňa (alebo o fyzickú osobu, ktorá sama takéto vzdelanie má), jednak o strany zastúpené advokátom, právnickou osobou na ochranu spotrebiteľa, odborovou organizáciou alebo osobou s právnickým vzdelaním druhého stupňa. Spoločným menovateľom výnimiek je predpoklad, že strana alebo jej zástupca disponuje odbornými právnickými znalosťami, vďaka ktorým poučovacia funkcia súdu stráca svoje opodstatnenie.
+
+### § 161 — Skúmanie procesných podmienok
+
+> **§ 161**
+>
+> **Skúmanie procesných podmienok**
+>
+> *(1) Ak tento zákon neustanovuje inak, súd kedykoľvek počas konania prihliada na to, či sú splnené podmienky, za ktorých môže konať a rozhodnúť (ďalej len "procesné podmienky").*
+>
+> *(2) Ak ide o nedostatok procesnej podmienky, ktorý nemožno odstrániť, súd konanie zastaví.*
+>
+> *(3) Ak ide o nedostatok procesnej podmienky, ktorý možno odstrániť, súd urobí vhodné opatrenia na jeho odstránenie. Pritom spravidla môže pokračovať v konaní, ale nesmie vydať rozhodnutie, ktorým sa konanie končí. Ak sa nepodarí nedostatok procesnej podmienky odstrániť, súd konanie zastaví.*
+
+**Výklad:**
+
+Ustanovenie upravuje kontinuálnu povinnosť súdu skúmať existenciu procesných podmienok, teda predpokladov, za splnenia ktorých môže súd v konaní konať a rozhodnúť vo veci. Odsek 1 stanovuje, že táto povinnosť trvá „kedykoľvek počas konania" — nejde teda o jednorazové preskúmanie na začiatku konania, ale o priebežnú povinnosť súdu, ktorá pretrváva až do jeho skončenia, pokiaľ zákon neustanoví inak.
+
+Zákon rozlišuje medzi dvoma kategóriami nedostatkov procesných podmienok podľa toho, či sú odstrániteľné. Ak ide o neodstrániteľný nedostatok (odsek 2), súd nemá inú možnosť než konanie zastaviť — v takom prípade totiž chýba základný predpoklad pre meritórne konanie a rozhodnutie.
+
+Pri odstrániteľnom nedostatku (odsek 3) zákon ukladá súdu povinnosť urobiť vhodné opatrenia smerujúce k jeho odstráneniu. Počas tohto procesu môže súd spravidla pokračovať v konaní, avšak s dôležitým obmedzením — nesmie vydať rozhodnutie, ktorým sa konanie končí (teda rozhodnutie vo veci samej alebo iné konanie ukončujúce rozhodnutie), kým nedostatok pretrváva. Ak sa napriek prijatým opatreniam nepodarí nedostatok odstrániť, nastupuje rovnaký následok ako pri neodstrániteľnom nedostatku — súd konanie zastaví.
+
+Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu umožňuje reagovať primerane povahe zisteného nedostatku — buď okamžitým zastavením konania, alebo pokusom o nápravu s odloženým zastavením ako krajným riešením v prípade neúspechu.
+
+### Prerušenie konania
+
+### § 162 — Dôvody prerušenia konania
+
+> **§ 162**
+>
+> *(1) Súd konanie preruší, ak*
+>
+> *a) rozhodnutie závisí od otázky, ktorú nie je v tomto konaní oprávnený riešiť,*
+>
+> *b) pred rozhodnutím vo veci dospel k záveru, že sú splnené podmienky na konanie o súlade právnych predpisov; v tom prípade podá Ústavnému súdu Slovenskej republiky (ďalej len "ústavný súd") návrh na začatie konania,*
+>
+> *c) podal návrh na začatie prejudiciálneho konania pred Súdnym dvorom Európskej únie podľa medzinárodnej zmluvy, ktorou je Slovenská republika viazaná; uznesenie o návrhu na začatie prejudiciálneho konania súd bezodkladne doručí ministerstvu spravodlivosti.*
+>
+> *(2) Súd konanie preruší aj bez návrhu; v takom prípade pred vydaním uznesenia o prerušení konania upovedomí strany a dá im možnosť vyjadriť sa k dôvodom prerušenia konania.*
+>
+> *(3) O zamietnutí návrhu na prerušenie konania súd rozhodne spolu s rozhodnutím vo veci samej.*
+
+**Výklad:**
+
+Ustanovenie upravuje obligatórne dôvody prerušenia konania, teda situácie, v ktorých súd musí konanie prerušiť. Odsek 1 vymenúva tri dôvody. Prvým je existencia predbežnej otázky, o ktorej súd v danom konaní nie je oprávnený rozhodnúť (písmeno a). Druhým je záver súdu, že sú splnené podmienky na konanie o súlade právnych predpisov pred Ústavným súdom Slovenskej republiky — v tomto prípade súd zároveň podáva ústavnému súdu návrh na začatie konania o súlade právnych predpisov (písmeno b). Tretím dôvodom je podanie návrhu na začatie prejudiciálneho konania pred Súdnym dvorom Európskej únie, pričom uznesenie o takomto návrhu súd bezodkladne doručuje ministerstvu spravodlivosti (písmeno c).
+
+Odsek 2 zdôrazňuje, že súd preruší konanie z uvedených dôvodov aj bez návrhu strany, teda ex officio. Zákon však chráni procesné postavenie strán tým, že pred vydaním uznesenia o prerušení konania musia byť strany upovedomené a musí im byť daná možnosť vyjadriť sa k dôvodom prerušenia — ide o prejav zásady kontradiktórnosti konania, ktorá sa uplatňuje aj pri procesných rozhodnutiach s významným dopadom na priebeh konania.
+
+Odsek 3 rieši procesný postup pre prípad, že súd návrh strany na prerušenie konania zamietne — o takomto zamietnutí rozhoduje spolu s rozhodnutím vo veci samej, teda nie samostatným, oddelene napadnuteľným rozhodnutím v priebehu konania.
+
+### § 163 — Prerušenie konania na návrh strán a pokračovanie v konaní
+
+> **§ 163**
+>
+> *(1) Ak strany zhodne navrhnú prerušenie konania alebo zhodne navrhnú odročenie pojednávania, súd konanie preruší najmenej na tri mesiace.*
+>
+> *(2) Ak je konanie prerušené, súd v ňom pokračuje na návrh ktorejkoľvek strany. Ak sa návrh na pokračovanie v konaní nepodá do šiestich mesiacov od právoplatnosti uznesenia o prerušení konania, súd konanie zastaví.*
+
+**Výklad:**
+
+Odsek 1 upravuje fakultatívne, dispozitívne prerušenie konania na zhodný návrh oboch strán, či už ide priamo o návrh na prerušenie konania, alebo o zhodný návrh na odročenie pojednávania. Zákon v tomto prípade stanovuje minimálnu dĺžku prerušenia — najmenej tri mesiace — čím zabraňuje tomu, aby sa inštitút zneužíval na krátkodobé odklady bez skutočného účelu (napríklad na účely mimosúdneho vyjednávania medzi stranami).
+
+Odsek 2 upravuje mechanizmus pokračovania v prerušenom konaní — k nemu dochádza na návrh ktorejkoľvek strany, teda postačuje iniciatíva jednej z nich (na rozdiel od zhodného návrhu potrebného na prerušenie podľa odseku 1). Zákon zároveň stanovuje lehotu, do ktorej musí byť takýto návrh podaný — šesť mesiacov od právoplatnosti uznesenia o prerušení konania. Márnym uplynutím tejto lehoty nastupuje sankčný následok v podobe zastavenia konania súdom. Toto pravidlo motivuje strany k aktívnemu udržiavaniu konania a zabraňuje jeho neurčitému „zamrznutiu".
+
+### § 164 — Fakultatívne prerušenie konania
+
+> **§ 164**
+>
+> Ak súd neurobí iné vhodné opatrenia, môže konanie prerušiť, ak prebieha súdne alebo správne konanie, v ktorom sa rieši otázka, ktorá môže mať význam pre rozhodnutie súdu, alebo ak súd dal na také konanie podnet.
+
+**Výklad:**
+
+Ustanovenie upravuje ďalší, tentokrát fakultatívny dôvod prerušenia konania, ktorý dopĺňa obligatórne dôvody podľa § 162. Súd môže (nie musí) konanie prerušiť, ak súbežne prebieha iné súdne alebo správne konanie, v ktorom sa rieši otázka relevantná pre rozhodnutie v prejednávanej veci, alebo dokonca ak sám súd dal podnet na začatie takéhoto iného konania.
+
+Zákon zdôrazňuje subsidiárnu povahu tohto dôvodu formuláciou „ak súd neurobí iné vhodné opatrenia" — prerušenie konania tak predstavuje až krajnú možnosť pre prípad, že súd nezvolí iný, menej invazívny procesný postup na vyriešenie predbežnej otázky. Na rozdiel od § 162 ods. 1 písm. a), kde ide o obligatórne prerušenie pri otázke, ktorú súd nie je oprávnený riešiť, tu ide o fakultatívne prerušenie pri otázke, ktorá môže mať význam pre rozhodnutie, hoci ju súd riešiť oprávnený môže byť (napríklad ako otázku predbežnú v rámci vlastného posúdenia).
+
+### § 165 — Pokračovanie v prerušenom konaní a plynutie lehôt
+
+> **§ 165**
+>
+> *(1) Len čo odpadne prekážka, pre ktorú sa konanie prerušilo, pokračuje súd v konaní i bez návrhu.*
+>
+> *(2) Ak je konanie prerušené, nevykonávajú sa procesné úkony; plynúce procesné lehoty sa prerušujú. Ak sa v konaní pokračuje, začínajú lehoty plynúť znova.*
+
+**Výklad:**
+
+Odsek 1 dopĺňa mechanizmus pokračovania v prerušenom konaní upravený v § 163 ods. 2 o ďalší prípad — súd pokračuje v konaní aj bez návrhu strany, len čo odpadne prekážka, ktorá bola dôvodom prerušenia. Ide o logický dôsledok skutočnosti, že účel prerušenia konania (napríklad vyriešenie predbežnej otázky v inom konaní) bol naplnený, a preto niet dôvodu, aby konanie zostávalo prerušené aj naďalej, kým strana nepodá príslušný návrh.
+
+Odsek 2 upravuje účinky prerušenia konania na procesné úkony a lehoty. Počas prerušenia konania sa nevykonávajú procesné úkony a plynúce procesné lehoty sa prerušujú — teda nezanikajú, ale ich plynutie sa zastavuje. Po pokračovaní v konaní tieto lehoty začínajú plynúť znova od začiatku (nie pokračovaním od miesta, kde sa zastavili). Toto pravidlo chráni procesné postavenie strán tak, aby prerušenie konania neviedlo k neprimeranému skráteniu ich možností reagovať na jednotlivé procesné úkony.
+
+### § 166 — Spojenie vecí
+
+> **§ 166**
+>
+> **Spojenie vecí**
+>
+> *(1) V záujme hospodárnosti konania súd spojí na spoločné konanie také konania, ktoré sa pred ním začali a skutkovo spolu súvisia alebo sa týkajú tých istých strán. Ak boli také konania pridelené viacerým sudcom toho istého súdu, rozhodne o spojení konaní ten sudca, u ktorého sa začalo konanie skôr.*
+>
+> *(2) Ak sa v žalobe uvádzajú veci, ktoré sa na spojenie nehodia, alebo ak odpadnú dôvody, pre ktoré súd konania spojil, súd môže niektorú vec vylúčiť na samostatné konanie.*
+
+**Výklad:**
+
+Odsek 1 zakotvuje inštitút spojenia vecí na spoločné konanie, ktorého účelom je procesná hospodárnosť. Podmienkou spojenia je, že ide o konania, ktoré sa začali pred tým istým súdom a ktoré buď skutkovo súvisia, alebo sa týkajú tých istých strán — postačuje splnenie jednej z týchto dvoch alternatívnych podmienok. Ustanovenie zároveň rieši kompetenčnú otázku pre prípad, že jednotlivé konania boli pridelené rôznym sudcom toho istého súdu — o spojení rozhoduje ten sudca, ktorému bolo skôr začaté konanie pridelené, čím sa predchádza kompetenčným sporom medzi sudcami.
+
+Odsek 2 upravuje opačný postup — vylúčenie veci na samostatné konanie. K nemu môže dôjsť v dvoch situáciách: buď ak sa v žalobe uvádzajú viaceré veci, ktoré sa na spoločné prejednanie nehodia (napríklad pre svoju odlišnú povahu alebo komplikáciu, ktorú by spoločné konanie spôsobovalo), alebo dodatočne, ak odpadnú dôvody, pre ktoré súd predtým konania spojil. Ide teda o flexibilný nástroj, ktorý umožňuje súdu priebežne prispôsobovať procesné usporiadanie vecí aktuálnym potrebám hospodárnosti a efektívnosti konania.
+
+### § 167 — Doručenie žaloby a vyjadrení
+
+> **§ 167**
+>
+> **Doručenie žaloby a vyjadrení**
+>
+> *(1) Ak súd neodmietol žalobu podľa § 129 alebo nerozhodol o zastavení konania, doručí žalobu spolu s prílohami žalovanému do vlastných rúk.*
+>
+> *(2) Spolu s doručením žaloby súd žalovaného vyzve, aby sa v lehote určenej súdom k žalobe písomne vyjadril, a ak uplatnený nárok v celom rozsahu neuzná, uviedol vo vyjadrení rozhodujúce skutočnosti na svoju obranu, pripojil listiny, na ktoré sa odvoláva, a označil dôkazy na preukázanie svojich tvrdení.*
+>
+> *(3) Ak žalovaný uplatnený nárok v celom rozsahu neuzná alebo súd neurobí iné vhodné opatrenia, súd doručí vyjadrenie žalovaného žalobcovi do vlastných rúk a umožní mu vyjadriť sa v lehote určenej súdom. Žalobca uvedie ďalšie skutočnosti a označí dôkazy na preukázanie svojich tvrdení; na neskôr predložené a označené skutočnosti a dôkazy súd nemusí prihliadnuť. Súd poučí žalobcu o následkoch sudcovskej koncentrácie konania.*
+>
+> *(4) Ak súd neurobí iné vhodné opatrenia, doručí vyjadrenie žalobcu podľa odseku 3 žalovanému do vlastných rúk a umožní mu, aby sa k nemu vyjadril v lehote určenej súdom. Žalovaný uvedie ďalšie skutočnosti a označí dôkazy na svoju obranu; na neskôr predložené a označené skutočnosti a dôkazy súd nemusí prihliadnuť. Súd poučí žalovaného o následkoch sudcovskej koncentrácie konania.*
+
+**Výklad:**
+
+Ustanovenie upravuje procesný sled doručovania žaloby a vzájomných vyjadrení strán po začatí konania, ktorý predstavuje kľúčovú fázu prípravy sporu na rozhodnutie. Odsek 1 stanovuje predpoklad doručenia žaloby žalovanému — súd tak urobí len vtedy, ak žalobu neodmietol podľa § 129 a ani nerozhodol o zastavení konania; doručenie sa vykonáva do vlastných rúk žalovaného spolu s prílohami žaloby.
+
+Odsek 2 spája doručenie žaloby s výzvou žalovanému na písomné vyjadrenie v súdom určenej lehote. Zákon kladie na obsah vyjadrenia kvalifikované požiadavky pre prípad, že žalovaný neuzná nárok v celom rozsahu — musí uviesť rozhodujúce skutočnosti na svoju obranu, pripojiť listiny, na ktoré sa odvoláva, a označiť dôkazy na preukázanie svojich tvrdení. Ide o prejav zásady sudcovskej koncentrácie konania, ktorá tlačí strany k tomu, aby svoje skutkové a dôkazné tvrdenia predkladali čo najskôr.
+
+Odsek 3 upravuje ďalší krok — doručenie vyjadrenia žalovaného žalobcovi, ku ktorému dôjde buď ak žalovaný neuznal nárok v celom rozsahu, alebo ak súd neurobí iné vhodné opatrenia. Žalobca dostáva možnosť reagovať v určenej lehote uvedením ďalších skutočností a označením dôkazov. Zákon výslovne upravuje sankčný následok oneskorenia — na neskôr predložené a označené skutočnosti a dôkazy súd nemusí prihliadnuť — a ukladá súdu povinnosť poučiť žalobcu o následkoch sudcovskej koncentrácie konania.
+
+Odsek 4 zrkadlovo upravuje ďalšie kolo výmeny vyjadrení — doručenie vyjadrenia žalobcu žalovanému s obdobnou možnosťou reakcie, rovnakým sankčným následkom oneskorenia a rovnakou poučovacou povinnosťou súdu, tentokrát voči žalovanému. Postupné kolá vzájomných vyjadrení tak vytvárajú štruktúrovaný rámec kontradiktórnej výmeny skutkových tvrdení a dôkazných návrhov ešte pred (prípadným) predbežným prejednaním sporu alebo pojednávaním, pričom formulácia „ak súd neurobí iné vhodné opatrenia" v odsekoch 3 a 4 ponecháva súdu procesnú diskréciu prispôsobiť tento postup okolnostiam konkrétneho prípadu.
+
+---
+
+## Druhá hlava — Predbežné prejednanie sporu
+
+### § 168 — Nariadenie predbežného prejednania sporu
+
+> **§ 168**
+>
+> *(1) Ak súd nerozhodne inak, nariadi pred prvým pojednávaním predbežné prejednanie sporu.*
+>
+> *(2) Ak nie je ustanovené inak, vzťahujú sa na predbežné prejednanie sporu ustanovenia o pojednávaní.*
+
+**Výklad:**
+
+Odsek 1 zavádza inštitút predbežného prejednania sporu ako procesný krok predchádzajúci prvému pojednávaniu vo veci samej. Zákon formuluje nariadenie predbežného prejednania ako pravidlo („ak súd nerozhodne inak"), od ktorého sa súd môže odchýliť vlastným rozhodnutím — ide teda o dispozitívne pravidlo ponechávajúce súdu procesnú voľnosť posúdiť, či je v konkrétnom prípade predbežné prejednanie sporu účelné.
+
+Odsek 2 subsidiárne odkazuje na ustanovenia o pojednávaní, ktoré sa na predbežné prejednanie sporu použijú, ak nie je v tejto hlave ustanovené inak. Predbežné prejednanie sporu tak procesne nadväzuje na všeobecnú úpravu pojednávania, pričom táto hlava upravuje len jeho osobitosti (predvolanie, priebeh, následky neprítomnosti).
+
+### § 169 — Predvolanie na predbežné prejednanie sporu
+
+> **§ 169**
+>
+> **Predvolanie na predbežné prejednanie sporu**
+>
+> *(1) Na predbežné prejednanie sporu súd predvolá strany, ich zástupcov, prípadne iné osoby, ktoré môžu prispieť k splneniu účelu predbežného prejednania.*
+>
+> *(2) Predvolanie na predbežné prejednanie sa doručuje do vlastných rúk.*
+
+**Výklad:**
+
+Odsek 1 vymedzuje okruh osôb, ktoré súd na predbežné prejednanie sporu predvoláva — sú to predovšetkým strany a ich zástupcovia, no zákon umožňuje súdu predvolať aj ďalšie osoby, ktorých účasť môže prispieť k naplneniu účelu tohto procesného inštitútu (napríklad k zisteniu procesných podmienok alebo k pokusu o zmier). Táto formulácia dáva súdu širokú diskréciu prispôsobiť okruh predvolaných osôb konkrétnym potrebám prejednávanej veci.
+
+Odsek 2 stanovuje kvalifikovaný spôsob doručovania predvolania — do vlastných rúk, čo zodpovedá významu tohto procesného úkonu a väzbe na sankčné následky neprítomnosti upravené v § 172, ktoré predpokladajú riadne a včasné predvolanie.
+
+### § 170 — Priebeh predbežného prejednania sporu
+
+> **§ 170**
+>
+> **Priebeh predbežného prejednania sporu**
+>
+> *(1) Na predbežnom prejednaní sporu súd v súčinnosti so stranami zistí, či sú splnené procesné podmienky, prípadne prijme opatrenia na odstránenie zistených nedostatkov.*
+>
+> *(2) Ak je to možné a účelné, súd sa pokúsi o vyriešenie sporu zmierom, prípadne stranám odporučí, aby sa o zmier pokúsili mediáciou.*
+
+**Výklad:**
+
+Odsek 1 vymedzuje prvú z hlavných funkcií predbežného prejednania sporu — overenie splnenia procesných podmienok v súčinnosti so stranami, nadväzujúce na všeobecnú povinnosť súdu skúmať procesné podmienky podľa § 161. Ak súd pri tomto prejednaní zistí nedostatky, prijme opatrenia na ich odstránenie, čo zodpovedá mechanizmu upravenému v § 161 ods. 3 pre odstrániteľné nedostatky procesných podmienok.
+
+Odsek 2 upravuje druhú funkciu predbežného prejednania — zmierovaciu. Súd sa, pokiaľ je to možné a účelné, pokúsi o vyriešenie sporu zmierom, prípadne stranám odporučí využitie mediácie ako alternatívneho spôsobu riešenia sporu. Formulácia „ak je to možné a účelné" ponecháva súdu diskréciu posúdiť, či povaha konkrétneho sporu a postoj strán umožňujú zmierovací pokus, alebo či je vhodnejšie postúpiť priamo k príprave pojednávania podľa § 171.
+
+### § 171 — Príprava pojednávania a rozhodnutie na predbežnom prejednaní
+
+> **§ 171**
+>
+> *(1) Ak sa spor nepodarilo vyriešiť zmierom, súd uloží stranám povinnosti potrebné na dosiahnutie účelu konania, najmä v súvislosti s prípravou pojednávania. Zároveň určí, ktoré skutkové tvrdenia sú medzi stranami sporné, ktoré skutkové tvrdenia považuje za nesporné, ktoré dôkazy vykoná a ktoré dôkazy nevykoná. Súd tiež uvedie svoje predbežné právne posúdenie veci a predpokladaný termín pojednávania.*
+>
+> *(2) Ak je to možné a účelné, súd môže na predbežnom prejednaní rozhodnúť vo veci samej.*
+
+**Výklad:**
+
+Odsek 1 upravuje postup súdu pre prípad, že sa spor na predbežnom prejednaní nepodarilo vyriešiť zmierom. Súd v takom prípade preberá aktívnu riadiacu úlohu prípravy pojednávania — ukladá stranám potrebné procesné povinnosti, vymedzuje sporné a nesporné skutkové tvrdenia, rozhoduje, ktoré dôkazy vykoná a ktoré nevykoná, a napokon oznamuje svoje predbežné právne posúdenie veci spolu s predpokladaným termínom pojednávania. Ide o výrazný prejav zásady koncentrácie a transparentnosti konania — strany tak už pred samotným pojednávaním poznajú okruh sporných otázok, rozsah dokazovania a predbežný právny náhľad súdu, čo im umožňuje efektívnejšie sa na pojednávanie pripraviť.
+
+Odsek 2 dopĺňa možnosť, aby súd v prípade, že je to možné a účelné, rozhodol vo veci samej priamo na predbežnom prejednaní, bez potreby nariaďovať samostatné pojednávanie. Táto možnosť je prejavom zásady hospodárnosti konania podľa § 157 ods. 1 a uplatní sa najmä tam, kde skutkový stav veci nevyžaduje ďalšie dokazovanie na samostatnom pojednávaní.
+
+### § 172 — Následky neprítomnosti strán
+
+> **§ 172**
+>
+> **Následky neprítomnosti strán**
+>
+> *(1) Ak sa žalobca bez vážneho dôvodu nedostaví na predbežné prejednanie sporu, hoci bol riadne a včas predvolaný a bol dodržaný postup podľa § 167, súd môže rozhodnúť o žalobe rozsudkom pre zmeškanie; primerane sa použije ustanovenie § 278. O tomto následku musí byť žalobca poučený v predvolaní na predbežné prejednanie. To neplatí, ak sú splnené podmienky na zastavenie konania, odmietnutie žaloby alebo zamietnutie žaloby.*
+>
+> *(2) Ak sa žalovaný bez vážneho dôvodu nedostaví na predbežné prejednanie sporu, hoci bol riadne a včas predvolaný a bol dodržaný postup podľa § 167, súd môže rozhodnúť o žalobe rozsudkom pre zmeškanie; primerane sa použije ustanovenie § 274. O tomto následku musí byť žalovaný poučený v predvolaní na predbežné prejednanie. To neplatí, ak sú splnené podmienky na zastavenie konania, odmietnutie žaloby alebo zamietnutie žaloby.*
+
+**Výklad:**
+
+Ustanovenie upravuje sankčné procesné následky neospravedlnenej neprítomnosti strán na predbežnom prejednaní sporu, a to symetricky pre žalobcu (odsek 1) aj pre žalovaného (odsek 2). Spoločnými predpokladmi pre uplatnenie tohto následku sú: neprítomnosť bez vážneho dôvodu, riadne a včasné predvolanie strany a dodržanie postupu doručovania žaloby a vyjadrení podľa § 167.
+
+Pri splnení uvedených predpokladov môže súd rozhodnúť o žalobe rozsudkom pre zmeškanie, pričom sa primerane použijú ustanovenia upravujúce rozsudok pre zmeškanie — pri neprítomnosti žalobcu ustanovenie § 278, pri neprítomnosti žalovaného ustanovenie § 274 (uvedené paragrafy nie sú súčasťou tejto časti textu a komentár k nim je predmetom výkladu na inom mieste). Zákon vyžaduje, aby strana bola o tomto možnom následku výslovne poučená už v samotnom predvolaní na predbežné prejednanie — ide o dôležitú garanciu, ktorá podmieňuje uplatnenie sankčného následku splnením informačnej povinnosti súdu.
+
+Obe ustanovenia napokon zhodne vylučujú použitie rozsudku pre zmeškanie v prípadoch, keď sú splnené podmienky na zastavenie konania, odmietnutie žaloby alebo zamietnutie žaloby — v takých prípadoch má prednosť procesné riešenie zodpovedajúce skutočnému stavu veci pred sankčným rozhodnutím vo veci samej založeným na neprítomnosti strany.

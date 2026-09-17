@@ -1,0 +1,391 @@
+# Štvrtá časť, Prvá hlava — Odvolanie, II. (§ 373 – § 396)
+
+> **Téma kapitoly:** Táto časť upravuje postup súdu prvej inštancie po podaní odvolania a nadväzujúce konanie na odvolacom súde — jeho viazanosť rozsahom, dôvodmi a skutkovým stavom, dokazovanie a pojednávanie pred odvolacím súdom. Ďalej upravuje jednotlivé typy rozhodnutí odvolacieho súdu (odmietnutie, potvrdenie, zmena, zrušenie odvolaním napadnutého rozhodnutia), ich formu a náležitosti odôvodnenia, ako aj viazanosť súdu prvej inštancie právnym názorom odvolacieho súdu po zrušení rozhodnutia a trovy odvolacieho konania.
+
+---
+
+### § 373 — Úkony súdu prvej inštancie po podaní odvolania
+
+> **§ 373**
+>
+> *(1) Ak odvolanie obsahuje odstrániteľné vady, súd prvej inštancie vyzve odvolateľa, aby chýbajúce náležitosti doplnil, a poučí ho o následkoch neodstránenia vád odvolania. Súd nevyzýva na doplnenie odvolacích dôvodov.*
+>
+> *(2) Po odstránení vád podľa odseku 1 súd prvej inštancie rozhodne o vyrubení súdneho poplatku za podané odvolanie a o návrhoch na oslobodenie od súdneho poplatku.*
+>
+> *(3) Odvolanie doručí súd prvej inštancie ostatným subjektom, a ak odvolanie smeruje proti rozhodnutiu vo veci samej, vyzve ich, aby sa k odvolaniu vyjadrili, a určí na vyjadrenie lehotu nie kratšiu ako desať dní.*
+>
+> *(4) Prostriedky procesného útoku alebo prostriedky procesnej obrany, ktoré neboli uplatnené pred súdom prvej inštancie, možno uplatniť za splnenia podmienok podľa § 366 najneskôr v lehote na vyjadrenie k odvolaniu.*
+
+**Výklad:**
+
+Ustanovenie upravuje sled úkonov, ktoré súd prvej inštancie vykoná po tom, čo mu bolo doručené odvolanie, ešte pred jeho predložením odvolaciemu súdu. Prvým krokom je posúdenie formálnej bezchybnosti odvolania — ak odvolanie trpí odstrániteľnými vadami, súd vyzve odvolateľa na ich odstránenie a poučí ho o následkoch, ak tak neurobí. Zákon výslovne vylučuje, aby súd vyzýval na doplnenie odvolacích dôvodov — ide o vecnú argumentáciu odvolania, ktorej absencia alebo nedostatočnosť nie je odstrániteľnou vadou v zmysle tohto ustanovenia, ale posudzuje sa až v rámci meritórneho rozhodovania o odvolaní.
+
+Odsek 2 upravuje poplatkovú agendu — o vyrubení súdneho poplatku za odvolanie a o prípadných návrhoch na oslobodenie od poplatku rozhoduje súd prvej inštancie, a to až po odstránení vád podľa odseku 1, teda vo chvíli, keď je už zrejmé, že odvolanie je spôsobilé na prejednanie.
+
+Odsek 3 zakotvuje princíp kontradiktórnosti odvolacieho konania už v jeho prvej fáze: súd prvej inštancie doručí odvolanie ostatným subjektom konania, pričom ak odvolanie smeruje proti rozhodnutiu vo veci samej, vyzve ich na vyjadrenie a určí na to lehotu, ktorá nesmie byť kratšia ako desať dní. Pri odvolaniach proti iným rozhodnutiam (typicky uzneseniam) zákon výzvu na vyjadrenie neukladá ako povinnosť, iba doručenie.
+
+Odsek 4 upravuje časový limit pre uplatnenie nových prostriedkov procesného útoku alebo obrany v odvolacom konaní — tie možno uplatniť len za podmienok podľa § 366 a najneskôr v lehote určenej na vyjadrenie k odvolaniu. Ide o prejav zásady koncentrácie konania, ktorá sa v odvolacom konaní premieta do prísnejšieho obmedzenia, než aké platí pred súdom prvej inštancie.
+
+### § 374 — Vyjadrenie odvolateľa a protistrany
+
+> **§ 374**
+>
+> *(1) Súd prvej inštancie doručí odvolateľovi vyjadrenie k odvolaniu a umožní mu vyjadriť sa k nemu najneskôr v lehote desať dní od doručenia.*
+>
+> *(2) K vyjadreniu odvolateľa podľa odseku 1 môže protistrana podať vyjadrenie v lehote desať dní od jej doručenia.*
+>
+> *(3) Podania podľa odsekov 1 a 2 doručí súd prvej inštancie ostatným subjektom. Ďalšie podania strán sa doručujú, len ak je to potrebné na zachovanie práva na spravodlivý proces.*
+
+**Výklad:**
+
+Ustanovenie nadväzuje na § 373 ods. 3 a rozvíja výmenu procesných podaní medzi stranami pred predložením veci odvolaciemu súdu. Ak sa k odvolaniu vyjadrila protistrana, súd doručí toto vyjadrenie odvolateľovi a umožní mu naň reagovať, a to v desaťdňovej lehote od doručenia. Ide o realizáciu práva na kontradiktórne konanie, aby odvolateľ mal možnosť reagovať na argumentáciu, ktorou protistrana bráni napadnuté rozhodnutie.
+
+Odsek 2 umožňuje protistrane ešte raz reagovať na vyjadrenie odvolateľa, opäť v lehote desať dní od doručenia. Zákon tak pripúšťa dvojkolovú výmenu vyjadrení, čím sa má zabezpečiť, aby obe strany mali rovnocennú možnosť vyjadriť sa k argumentom druhej strany.
+
+Odsek 3 ukladá súdu prvej inštancie povinnosť doručiť tieto podania aj ostatným subjektom konania (nielen protistrane), avšak ďalšie, nadväzujúce podania strán sa doručujú už len vtedy, ak je to potrebné na zachovanie práva na spravodlivý proces. Zákon tak bráni neobmedzenému reťazeniu vzájomných reakcií strán a súčasne ponecháva súdu priestor na uváženie, kedy je ďalšia výmena podaní procesne nevyhnutná.
+
+### § 375 — Odvolanie proti neprípustnému uzneseniu
+
+> **§ 375**
+>
+> *Ak odvolanie smeruje proti uzneseniu, proti ktorému nie je prípustné, odvolanie sa predloží odvolaciemu súdu až po vydaní rozhodnutia vo veci samej.*
+
+**Výklad:**
+
+Ustanovenie rieši procesnú situáciu, keď je podané odvolanie proti uzneseniu, ktoré samo osebe nie je (samostatne) odvolaním napadnuteľné. V takom prípade sa odvolanie nepredkladá odvolaciemu súdu bezodkladne, ale súd prvej inštancie ho predloží odvolaciemu súdu až spolu s odvolaním proti rozhodnutiu vo veci samej, resp. po tom, čo bolo rozhodnutie vo veci samej vydané.
+
+Zmyslom tohto pravidla je zabrániť predčasnému a samostatnému preskúmavaniu čiastkových procesných rozhodnutí odvolacím súdom, kým sa vec ešte len prejednáva pred súdom prvej inštancie — takéto uznesenia sa preskúmajú spoločne s meritórnym rozhodnutím, čo zodpovedá logike, že ich prípadná vadnosť sa posudzuje v kontexte s výsledkom celého konania.
+
+### § 376 — Autoremedúra
+
+> **§ 376**
+>
+> *Ak bolo podané odvolanie proti uzneseniu, súd prvej inštancie môže uznesenie zrušiť, ak odvolaniu v celom rozsahu vyhovie a z uznesenia nenadobudla doposiaľ práva iná osoba ako odvolateľ.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje inštitút autoremedúry — možnosť súdu prvej inštancie sám zrušiť svoje uznesenie napadnuté odvolaním, bez toho, aby vec musela byť predložená odvolaciemu súdu. Ide o výnimku z pravidla, že o odvolaní rozhoduje nadriadený súd; jej účelom je procesná ekonómia v prípadoch, keď je zrejmé, že odvolaniu treba vyhovieť.
+
+Zákon stanovuje dve kumulatívne podmienky: súd môže pristúpiť k autoremedúre iba vtedy, ak odvolaniu vyhovie v celom rozsahu (čiastočné vyhovenie autoremedúru nepripúšťa), a súčasne z napadnutého uznesenia nenadobudla doposiaľ práva žiadna iná osoba než samotný odvolateľ. Druhá podmienka chráni práva tretích osôb, ktoré sa mohli na uznesenie spoľahnúť — ak by už z uznesenia vznikli práva niekomu inému, autoremedúra by tieto práva mohla poškodiť, a preto je v takom prípade vylúčená.
+
+### § 377 — Predloženie veci odvolaciemu súdu
+
+> **§ 377**
+>
+> *Po vykonaní úkonov podľa § 373 až 375 predloží súd prvej inštancie bezodkladne vec odvolaciemu súdu.*
+
+**Výklad:**
+
+Ustanovenie uzatvára fázu konania pred súdom prvej inštancie po podaní odvolania. Po tom, čo súd prvej inštancie vykonal úkony podľa § 373 (odstránenie vád, poplatková agenda, doručenie odvolania a výzva na vyjadrenie), § 374 (výmena vyjadrení medzi stranami) a posúdil prípadnú aplikáciu § 375 (odvolanie proti neprípustnému uzneseniu), je povinný bezodkladne predložiť vec odvolaciemu súdu.
+
+Požiadavka bezodkladnosti zdôrazňuje, že súd prvej inštancie nemá dôvod so spisom po vykonaní uvedených úkonov ďalej zotrvávať — jeho úloha v tejto fáze je ukončená a ďalšie rozhodovanie prináleží odvolaciemu súdu. Ide o vyjadrenie zásady rýchlosti konania aj v odvolacom štádiu.
+
+### § 378 — Konanie na odvolacom súde
+
+> **§ 378**
+>
+> *(1) Na konanie na odvolacom súde sa primerane použijú ustanovenia o konaní pred súdom prvej inštancie, ak tento zákon neustanovuje inak.*
+>
+> *(2) Na odvolacie konanie sa nepoužije ustanovenie o pristúpení subjektov.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje princíp primeranej subsidiárnej aplikácie ustanovení o konaní pred súdom prvej inštancie aj na konanie pred odvolacím súdom. To znamená, že pokiaľ Prvá hlava Štvrtej časti neupravuje odvolacie konanie odchylne alebo osobitne, uplatnia sa všeobecné pravidlá platné pre konanie na prvom stupni (napr. o dokazovaní, doručovaní, rozhodovaní), avšak s prihliadnutím na osobitosti odvolacieho štádia (princíp „primeranosti").
+
+Odsek 2 stanovuje výnimku z tejto subsidiarity — inštitút pristúpenia subjektov (rozšírenie okruhu strán konania o ďalšieho účastníka počas konania) sa v odvolacom konaní nepoužije. Dôvodom je, že odvolacie konanie je viazané na predmet a rozsah, v akom bola vec už prejednaná a rozhodnutá pred súdom prvej inštancie, a pripustenie nových subjektov by narušilo túto väzbu a rozšírilo by predmet odvolacieho konania nad rámec pôvodne prejednávanej veci.
+
+### § 379 — Viazanosť rozsahom odvolania
+
+> **§ 379**
+>
+> *Odvolací súd je rozsahom odvolania viazaný okrem prípadov, ak*
+>
+> *a) od rozhodnutia o napadnutom výroku závisí výrok, ktorý odvolaním nebol dotknutý,*
+>
+> *b) ide o nerozlučné spoločenstvo podľa § 77 a odvolanie podal len niektorý zo subjektov,*
+>
+> *c) určitý spôsob usporiadania vzťahu medzi stranami vyplýva z osobitného predpisu.*
+
+**Výklad:**
+
+Základným pravidlom je viazanosť odvolacieho súdu rozsahom odvolania — odvolací súd preskúmava napadnuté rozhodnutie iba v rozsahu, v akom bolo odvolaním napadnuté, a nezasahuje do výrokov, ktoré odvolateľ nenapadol. Ide o prejav dispozičnej zásady v odvolacom konaní — strana svojím odvolaním sama vymedzuje, čo má byť predmetom preskúmania.
+
+Zákon však stanovuje tri výnimky, v ktorých odvolací súd môže (resp. musí) prekročiť rozsah vymedzený odvolaním. Prvou je situácia, keď je jeden výrok obsahovo závislý od druhého — ak rozhodnutie o napadnutom výroku ovplyvní aj výrok, ktorý odvolaním výslovne dotknutý nebol, musí odvolací súd posúdiť aj tento nedotknutý, ale závislý výrok, inak by hrozila vnútorná rozpornosť rozhodnutia.
+
+Druhou výnimkou je prípad nerozlučného spoločenstva podľa § 77, keď procesné postavenie viacerých subjektov je natoľko prepojené, že rozhodnutie musí byť voči všetkým jednotné — ak teda odvolanie podal len niektorý z týchto subjektov, účinky prieskumu sa napriek tomu vzťahujú na všetkých.
+
+Treťou výnimkou je prípad, keď určitý spôsob usporiadania vzťahu medzi stranami vyplýva priamo z osobitného predpisu — v takom prípade viazanosť rozsahom odvolania ustupuje kogentnej úprave hmotného práva, ktorá vyžaduje jednotné usporiadanie vzťahu bez ohľadu na rozsah, v akom bolo rozhodnutie napadnuté.
+
+### § 380 — Viazanosť odvolacími dôvodmi
+
+> **§ 380**
+>
+> *(1) Odvolací súd je odvolacími dôvodmi viazaný.*
+>
+> *(2) Na vady, ktoré sa týkajú procesných podmienok, prihliadne odvolací súd, aj keď neboli v odvolacích dôvodoch uplatnené.*
+
+**Výklad:**
+
+Ustanovenie zakotvuje druhú zložku viazanosti odvolacieho súdu — popri viazanosti rozsahom odvolania (§ 379) je odvolací súd viazaný aj konkrétnymi dôvodmi, ktoré odvolateľ v odvolaní uplatnil. Odvolací súd teda spravidla neposudzuje napadnuté rozhodnutie zo všetkých myslených hľadísk, ale iba z hľadísk, ktoré odvolateľ výslovne namietol.
+
+Odsek 2 stanovuje výnimku pre vady týkajúce sa procesných podmienok — tie odvolací súd zohľadní vždy, aj keby ich odvolateľ v odvolacích dôvodoch neuplatnil. Dôvodom je, že procesné podmienky (napr. právomoc, príslušnosť, spôsobilosť byť účastníkom konania) sú predpokladom, na ktorom stojí celé konanie, a ich existenciu musí súd skúmať z úradnej povinnosti bez ohľadu na to, čo strany namietajú.
+
+### § 381 — Neviazanosť odvolacím návrhom
+
+> **§ 381**
+>
+> *Odvolací súd nie je viazaný odvolacím návrhom.*
+
+**Výklad:**
+
+Ustanovenie dopĺňa systematiku viazanosti odvolacieho súdu (§ 379 a § 380) o pravidlo týkajúce sa konkrétneho návrhu, ktorým sa odvolateľ v odvolaní domáha určitého výsledku odvolacieho konania (napr. zrušenia alebo zmeny rozhodnutia určitým spôsobom). Na rozdiel od rozsahu odvolania a odvolacích dôvodov, ktorými je odvolací súd viazaný, samotným návrhom, ako má odvolací súd rozhodnúť, viazaný nie je.
+
+Odvolací súd tak môže v medziach rozsahu a dôvodov odvolania rozhodnúť inak, než aké konkrétne rozhodnutie odvolateľ navrhoval — napríklad namiesto navrhovaného zrušenia môže rozhodnutie zmeniť, ak sú na to splnené zákonné podmienky.
+
+### § 382 — Povinnosť upozorniť strany na iné právne posúdenie
+
+> **§ 382**
+>
+> *Ak má odvolací súd za to, že sa na vec vzťahuje ustanovenie všeobecne záväzného právneho predpisu, ktoré pri doterajšom rozhodovaní veci nebolo použité a je pre rozhodnutie veci rozhodujúce, vyzve strany, aby sa k možnému použitiu tohto ustanovenia vyjadrili.*
+
+**Výklad:**
+
+Ustanovenie chráni právo strán na spravodlivý proces v situácii, keď odvolací súd dospeje k záveru, že vec treba posúdiť podľa ustanovenia všeobecne záväzného právneho predpisu, ktoré doteraz v konaní použité nebolo, a toto ustanovenie je pre rozhodnutie rozhodujúce (teda mení právny základ, na ktorom má byť vec posúdená).
+
+V takom prípade zákon ukladá odvolaciemu súdu, aby strany o možnom použití tohto ustanovenia informoval a umožnil im sa k nemu vyjadriť. Ide o prejav zákazu prekvapivých rozhodnutí — strany majú mať možnosť reagovať na právne posúdenie, s ktorým doteraz v konaní nepočítali, skôr než na jeho základe odvolací súd rozhodne.
+
+### § 383 — Viazanosť skutkovým stavom
+
+> **§ 383**
+>
+> *Odvolací súd je viazaný skutkovým stavom tak, ako ho zistil súd prvej inštancie okrem prípadov, ak dokazovanie zopakuje alebo doplní.*
+
+**Výklad:**
+
+Ustanovenie upravuje tretiu zložku viazanosti odvolacieho súdu — viazanosť skutkovým stavom zisteným súdom prvej inštancie. Odvolacie konanie tak v zásade nie je určené na opakované, samostatné zisťovanie skutkového stavu, ale na právne preskúmanie skutkových záverov, ku ktorým dospel súd prvej inštancie.
+
+Výnimka nastáva vtedy, ak odvolací súd sám dokazovanie zopakuje alebo doplní — v takom prípade prestáva byť viazaný pôvodnými skutkovými zisteniami v rozsahu, v akom dokazovanie sám vykonal, a skutkový stav si utvára na základe vlastného dokazovania. Toto pravidlo priamo nadväzuje na § 384, ktorý upravuje podmienky, za akých môže odvolací súd dokazovanie zopakovať alebo doplniť.
+
+### § 384 — Dokazovanie na odvolacom súde
+
+> **§ 384**
+>
+> *(1) Ak má odvolací súd za to, že súd prvej inštancie dospel na základe vykonaných dôkazov k nesprávnym skutkovým zisteniam, dokazovanie v potrebnom rozsahu zopakuje sám.*
+>
+> *(2) Odvolací súd môže doplniť dokazovanie vykonaním ďalších dôkazov navrhnutých stranou, ak ich nevykonal súd prvej inštancie, hoci ich strana navrhla.*
+>
+> *(3) Odvolací súd môže doplniť dokazovanie za podmienok uvedených v § 366.*
+>
+> *(4) Aj bez návrhu môže odvolací súd vykonať dôkazy na zistenie, či sú splnené procesné podmienky.*
+
+**Výklad:**
+
+Ustanovenie upravuje štyri samostatné situácie, v ktorých odvolací súd dokazovanie vykonáva alebo dopĺňa. Odsek 1 sa týka prípadu, keď odvolací súd považuje skutkové zistenia súdu prvej inštancie za nesprávne napriek tomu, že vychádzajú z vykonaných dôkazov — v takom prípade odvolací súd dokazovanie v potrebnom rozsahu zopakuje sám, aby si utvoril vlastný, správny skutkový záver.
+
+Odsek 2 rieši opačnú situáciu — súd prvej inštancie dôkaz, ktorý strana navrhla, vôbec nevykonal. Odvolací súd môže takýto dôkaz sám vykonať a dokazovanie tak doplniť o dôkazy, ktoré chýbali.
+
+Odsek 3 odkazuje na podmienky uvedené v § 366, ktoré upravujú koncentráciu konania a možnosť uplatnenia nových skutočností a dôkazov — aj v odvolacom konaní teda platí, že dokazovanie možno doplniť len za týchto zákonom vymedzených podmienok, s výnimkou dôkazov, ktoré súd prvej inštancie navrhnuté nevykonal (odsek 2), a s výnimkou procesných podmienok (odsek 4).
+
+Odsek 4 napokon umožňuje odvolaciemu súdu vykonať dôkazy z vlastnej iniciatívy, teda aj bez návrhu strany, ak ide o zistenie, či sú splnené procesné podmienky — to zodpovedá už uvedenej zásade (§ 380 ods. 2), že procesné podmienky skúma súd z úradnej povinnosti nezávisle od dôvodov a návrhov strán.
+
+### § 385 — Pojednávanie
+
+> **§ 385**
+>
+> *(1) Na prejednanie odvolania nariadi odvolací súd pojednávanie vždy, ak je potrebné zopakovať alebo doplniť dokazovanie alebo to vyžaduje dôležitý verejný záujem.*
+>
+> *(2) Ak odvolací súd nariadi pojednávanie, na jeho začiatku podá predseda alebo poverený člen senátu správu o doterajšom priebehu konania. Potom sa vyjadria strany a iné subjekty konania a prednesú svoje návrhy.*
+
+**Výklad:**
+
+Ustanovenie upravuje predpoklady, za ktorých odvolací súd nariadi pojednávanie. Nariadenie pojednávania je obligatórne v dvoch prípadoch — ak je potrebné zopakovať alebo doplniť dokazovanie (čo priamo súvisí s § 383 a § 384) a ak si to vyžaduje dôležitý verejný záujem. Mimo týchto prípadov zákon nariadenie pojednávania odvolaciemu súdu neukladá, čo umožňuje rozhodovanie o odvolaní bez pojednávania tam, kde nie je potrebné vykonávať dokazovanie ani nejde o vec verejného záujmu.
+
+Odsek 2 upravuje priebeh pojednávania — na jeho začiatku predseda senátu alebo poverený člen senátu podá správu o doterajšom priebehu konania (zhrnutie doterajšieho stavu veci), po ktorej sa vyjadria strany a ostatné subjekty konania a prednesú svoje návrhy. Ide o štruktúru zodpovedajúcu účelu pojednávania — oboznámenie sa s doterajším stavom veci a následné vyjadrenie strán, prípadne vykonanie doplneného dokazovania.
+
+---
+
+#### Rozhodnutie o odvolaní
+
+### § 386 — Odmietnutie odvolania
+
+> **§ 386**
+>
+> *Odvolací súd odmietne odvolanie, ak*
+>
+> *a) bolo podané oneskorene,*
+>
+> *b) bolo podané neoprávnenou osobou,*
+>
+> *c) smeruje proti rozhodnutiu, proti ktorému nie je odvolanie prípustné, alebo*
+>
+> *d) nemá náležitosti podľa § 363, ak pre vady odvolania nemožno v odvolacom konaní pokračovať.*
+
+**Výklad:**
+
+Ustanovenie otvára úpravu jednotlivých typov rozhodnutí odvolacieho súdu a upravuje prípady, v ktorých odvolací súd odvolanie odmietne, teda sa jeho obsahom vecne nezaoberá. Ide o štyri dôvody, ktoré majú spoločný znak — všetky sa týkajú neprípustnosti alebo procesnej nespôsobilosti samotného odvolania, nie nesprávnosti napadnutého rozhodnutia.
+
+Prvým dôvodom je oneskorenosť odvolania, teda jeho podanie po uplynutí zákonnej lehoty. Druhým je podanie odvolania neoprávnenou osobou, teda osobou, ktorá nie je oprávnená odvolanie podať. Tretím je smerovanie odvolania proti rozhodnutiu, proti ktorému odvolanie nie je vôbec prípustné. Štvrtým dôvodom je nedostatok náležitostí odvolania podľa § 363, avšak iba za podmienky, že pre tieto vady nemožno v odvolacom konaní pokračovať — teda ide o také vady, ktoré neboli, resp. nemohli byť odstránené postupom podľa § 373 ods. 1 a bránia meritórnemu prejednaniu odvolania.
+
+### § 387 — Potvrdenie rozhodnutia súdu prvej inštancie
+
+> **§ 387**
+>
+> *(1) Odvolací súd rozhodnutie súdu prvej inštancie potvrdí, ak je vo výroku vecne správne.*
+>
+> *(2) Ak sa odvolací súd v celom rozsahu stotožňuje s odôvodnením napadnutého rozhodnutia, môže sa v odôvodnení obmedziť len na skonštatovanie správnosti dôvodov napadnutého rozhodnutia, prípadne doplniť na zdôraznenie správnosti napadnutého rozhodnutia ďalšie dôvody.*
+>
+> *(3) Odvolací súd sa v odôvodnení musí zaoberať aj podstatnými vyjadreniami strán prednesenými v konaní na súde prvej inštancie, ak sa s nimi nevysporiadal v odôvodnení rozhodnutia súd prvej inštancie. Odvolací súd sa musí v odôvodnení vysporiadať s podstatnými tvrdeniami uvedenými v odvolaní.*
+
+**Výklad:**
+
+Odsek 1 stanovuje základné kritérium pre potvrdenie napadnutého rozhodnutia — vecná správnosť výroku. Rozhodujúca je teda správnosť výroku ako takého, nie nevyhnutne bezchybnosť celého odôvodnenia — rozhodnutie možno potvrdiť aj vtedy, keď je jeho odôvodnenie čiastočne nesprávne alebo neúplné, pokiaľ je samotný výrok vecne správny.
+
+Odsek 2 umožňuje odvolaciemu súdu zjednodušené odôvodnenie potvrdzujúceho rozhodnutia — ak sa v celom rozsahu stotožňuje s odôvodnením napadnutého rozhodnutia, môže sa obmedziť na skonštatovanie správnosti jeho dôvodov, prípadne ich doplniť ďalšími dôvodmi na zdôraznenie správnosti. Táto možnosť zjednodušeného odôvodnenia však nie je bezpodmienečná — je limitovaná odsekom 3.
+
+Odsek 3 totiž ukladá odvolaciemu súdu povinnosť vysporiadať sa v odôvodnení s podstatnými vyjadreniami strán prednesenými pred súdom prvej inštancie, pokiaľ sa s nimi nevysporiadal už súd prvej inštancie, a súčasne sa musí vysporiadať s podstatnými tvrdeniami uvedenými priamo v odvolaní. Zjednodušené odôvodnenie podľa odseku 2 teda nezbavuje odvolací súd povinnosti reagovať na podstatnú argumentáciu strán, ktorá doteraz v konaní nebola vyriešená.
+
+### § 388 — Zmena rozhodnutia súdu prvej inštancie
+
+> **§ 388**
+>
+> *Odvolací súd rozhodnutie súdu prvej inštancie zmení, ak nie sú splnené podmienky na jeho potvrdenie, ani na jeho zrušenie.*
+
+**Výklad:**
+
+Ustanovenie definuje zmenu rozhodnutia ako rezíduálnu kategóriu vo vzťahu k potvrdeniu (§ 387) a zrušeniu (§ 389) — odvolací súd rozhodnutie zmení vtedy, ak nie sú splnené podmienky ani na jeho potvrdenie (teda výrok nie je vecne správny), ani na jeho zrušenie (teda nie je daný niektorý z dôvodov uvedených v § 389).
+
+Systematika § 387 až § 389 tak vytvára uzavretý okruh troch možných výsledkov meritórneho rozhodovania odvolacieho súdu o napadnutom rozhodnutí — potvrdenie, zmenu alebo zrušenie — pričom zmena predstavuje riešenie pre prípady, keď vecná nesprávnosť rozhodnutia nedosahuje intenzitu, ktorá by vyžadovala jeho zrušenie podľa taxatívne vymedzených dôvodov v § 389.
+
+### § 389 — Zrušenie rozhodnutia súdu prvej inštancie
+
+> **§ 389**
+>
+> *(1) Odvolací súd rozhodnutie súdu prvej inštancie zruší, len ak*
+>
+> *a) neboli splnené procesné podmienky,*
+>
+> *b) súd nesprávnym procesným postupom znemožnil strane, aby uskutočňovala jej patriace procesné práva v takej miere, že došlo k porušeniu práva na spravodlivý proces, ak tento nedostatok nemožno napraviť v konaní pred odvolacím súdom,*
+>
+> *c) súd prvej inštancie v dôsledku nesprávneho právneho posúdenia veci nevykonal navrhované dôkazy, ak nie je účelné doplniť dokazovanie odvolacím súdom, alebo*
+>
+> *d) nejde o rozhodnutie vo veci samej a dôvody, pre ktoré bolo vydané, zanikli alebo ak také dôvody neexistovali.*
+>
+> *(2) Ak sú dané odvolacie dôvody podľa § 365 ods. 2, odvolací súd zruší odvolaním napadnuté rozhodnutie vo veci samej a zároveň zruší aj právoplatné uznesenie, ktoré rozhodnutiu vo veci samej predchádzalo.*
+
+**Výklad:**
+
+Ustanovenie taxatívne vymenúva dôvody, pre ktoré odvolací súd napadnuté rozhodnutie zruší — slovo „len" v úvodnej vete odseku 1 zdôrazňuje, že mimo týchto štyroch dôvodov nemôže odvolací súd pristúpiť k zrušeniu, ale musí zvoliť potvrdenie alebo zmenu.
+
+Prvým dôvodom je nesplnenie procesných podmienok. Druhým je závažné porušenie procesných práv strany súdom prvej inštancie dosahujúce intenzitu porušenia práva na spravodlivý proces, avšak iba za predpokladu, že tento nedostatok nemožno napraviť už v konaní pred odvolacím súdom — ak náprava možná je (napríklad zopakovaním úkonu priamo v odvolacom konaní), k zrušeniu sa nepristúpi. Tretím dôvodom je nevykonanie navrhovaných dôkazov súdom prvej inštancie v dôsledku nesprávneho právneho posúdenia veci, opäť len vtedy, ak nie je účelnejšie, aby dokazovanie doplnil priamo odvolací súd (porov. § 384 ods. 1 a 2). Štvrtým dôvodom je situácia, keď nejde o rozhodnutie vo veci samej a dôvody, pre ktoré bolo vydané, medzičasom zanikli alebo vôbec neexistovali.
+
+Odsek 2 upravuje osobitný prípad previazaný s dôvodmi dovolania podľa § 365 ods. 2 — ak sú dané tieto odvolacie dôvody, odvolací súd nezruší len samotné odvolaním napadnuté rozhodnutie vo veci samej, ale zároveň zruší aj právoplatné uznesenie, ktoré rozhodnutiu vo veci samej predchádzalo. Ide teda o prípad, keď vadnosť konania siaha až k skoršiemu, už právoplatnému uzneseniu, ktoré je nutné zrušiť spolu s rozhodnutím vo veci samej, aby bola náprava komplexná.
+
+### § 390 — Rozhodnutie odvolacieho súdu vo veci samej
+
+> **§ 390**
+>
+> *Odvolací súd sám rozhodne vo veci, ak*
+>
+> *a) rozhodnutie súdu prvej inštancie bolo už raz odvolacím súdom zrušené, vec bola vrátená na ďalšie konanie a nové rozhodnutie a*
+>
+> *b) odvolací súd koná a rozhoduje o odvolaní proti novému rozhodnutiu súdu prvej inštancie.*
+
+**Výklad:**
+
+Ustanovenie upravuje výnimočnú situáciu, keď namiesto zrušenia rozhodnutia a vrátenia veci súdu prvej inštancie (§ 391) rozhodne vo veci samej priamo odvolací súd. Ide o kumulatívne splnenie dvoch podmienok — po prvé, rozhodnutie súdu prvej inštancie v tej istej veci už bolo raz odvolacím súdom zrušené a vec bola vrátená na ďalšie konanie a nové rozhodnutie, a po druhé, odvolací súd teraz koná a rozhoduje o odvolaní proti tomuto novému (druhému) rozhodnutiu súdu prvej inštancie.
+
+Ustanovenie tak reaguje na opakované zlyhanie súdu prvej inštancie vydať v tej istej veci rozhodnutie, ktoré by v odvolacom konaní obstálo — namiesto ďalšieho (opätovného) vrátenia veci na nižší stupeň zákon v takom prípade predpokladá, že vo veci rozhodne priamo odvolací súd, čím sa má zamedziť ďalšiemu predlžovaniu konania opakovaným vracaním veci.
+
+### § 391 — Postup po zrušení rozhodnutia; viazanosť právnym názorom
+
+> **§ 391**
+>
+> *(1) Ak odvolací súd zruší rozhodnutie, môže podľa povahy veci vrátiť vec súdu prvej inštancie na ďalšie konanie a nové rozhodnutie, prerušiť konanie, schváliť zmier, zastaviť konanie alebo postúpiť vec orgánu, do ktorého právomoci vec patrí.*
+>
+> *(2) Ak bolo rozhodnutie zrušené a ak bola vec vrátená na ďalšie konanie a nové rozhodnutie, súd prvej inštancie je viazaný právnym názorom odvolacieho súdu.*
+>
+> *(3) Ak odvolací súd zruší rozhodnutie súdu prvej inštancie a vráti mu vec na ďalšie konanie a nové rozhodnutie, je povinný v odôvodnení rozhodnutia uviesť aj to, ako má súd prvej inštancie vo veci ďalej postupovať.*
+
+**Výklad:**
+
+Odsek 1 vymenúva možné procesné postupy odvolacieho súdu po zrušení rozhodnutia, medzi ktorými si odvolací súd volí podľa povahy veci — vrátenie veci súdu prvej inštancie na ďalšie konanie a nové rozhodnutie, prerušenie konania, schválenie zmieru, zastavenie konania alebo postúpenie veci orgánu, do ktorého právomoci vec patrí. Zrušenie rozhodnutia tak samo osebe neznamená automaticky vrátenie veci na nižší stupeň — je to len jedna z viacerých možností, ktoré má odvolací súd k dispozícii.
+
+Odsek 2 zakotvuje kľúčovú zásadu viazanosti právnym názorom — ak bola vec vrátená súdu prvej inštancie na ďalšie konanie a nové rozhodnutie, je súd prvej inštancie viazaný právnym názorom, ktorý vyslovil odvolací súd. Táto väzba je nevyhnutná pre funkčnosť inštančného systému — bez nej by mohlo dochádzať k opakovanému vydávaniu rozhodnutí vychádzajúcich z rovnakého nesprávneho právneho posúdenia a k nekonečnému kolobehu medzi stupňami súdnej sústavy.
+
+Odsek 3 ukladá odvolaciemu súdu procesnú povinnosť, ktorá viazanosť právnym názorom podľa odseku 2 reálne umožňuje — v odôvodnení rozhodnutia, ktorým zrušil rozhodnutie súdu prvej inštancie a vrátil mu vec na ďalšie konanie, musí uviesť, ako má súd prvej inštancie vo veci ďalej postupovať. Bez tohto konkrétneho usmernenia by záväzný právny názor zostal abstraktný a jeho praktická aplikácia súdom prvej inštancie by bola sťažená.
+
+### § 392 — Forma rozhodnutia odvolacieho súdu
+
+> **§ 392**
+>
+> *Odvolací súd rozhoduje rozsudkom, ak potvrdzuje rozsudok alebo mení rozsudok; inak rozhoduje uznesením.*
+
+**Výklad:**
+
+Ustanovenie upravuje formu, akou odvolací súd rozhoduje o odvolaní, pričom forma je odvodená od formy napadnutého rozhodnutia a od povahy rozhodnutia odvolacieho súdu. Ak odvolací súd potvrdzuje alebo mení rozsudok súdu prvej inštancie, rozhoduje sám tiež rozsudkom — forma rozhodnutia odvolacieho súdu tak kopíruje formu meritórneho rozhodnutia, ktoré je predmetom prieskumu.
+
+Vo všetkých ostatných prípadoch (napríklad pri odmietnutí odvolania podľa § 386, pri zrušení rozhodnutia podľa § 389, ako aj pri rozhodovaní o odvolaní proti uzneseniu) rozhoduje odvolací súd uznesením. Pravidlo tak zjednocuje formu rozhodnutia odvolacieho súdu s formou rozhodnutia, ktorého sa vecne týka, resp. s procesnou povahou samotného rozhodnutia odvolacieho súdu.
+
+### § 393 — Náležitosti písomného vyhotovenia rozhodnutia
+
+> **§ 393**
+>
+> *(1) Odvolací súd v písomnom vyhotovení rozhodnutia uvedie označenie súdu, mená a priezviská sudcov rozhodujúcich vo veci, presné označenie strán a ich zástupcov, iných subjektov, označenie prejednávanej veci, výrok, odôvodnenie, poučenie o prípustnosti dovolania, lehote na podanie dovolania, o náležitostiach dovolania a povinnom zastúpení advokátom v dovolacom konaní, deň a miesto vyhlásenia.*
+>
+> *(2) V odôvodnení rozhodnutia odvolací súd uvedie stručný obsah napadnutého rozhodnutia, podstatné zhrnutie skutkových tvrdení a právnych argumentov strán v odvolacom konaní, prípadne ďalších subjektov, ktoré dôkazy v odvolacom konaní vykonal a ako ich vyhodnotil, zistený skutkový stav a právne posúdenie veci, prípadne odkáže na ustálenú rozhodovaciu prax; ustanovenia § 387 ods. 2 a 3 tým nie sú dotknuté. Odôvodnenie rozhodnutia senátu obsahuje aj pomer hlasov, akým bolo rozhodnutie prijaté.*
+>
+> *(3) Ak sa súd odkloní od ustálenej rozhodovacej praxe, odôvodnenie rozhodnutia obsahuje aj dôkladné odôvodnenie tohto odklonu.*
+>
+> *(4) Jednotlivé odseky odôvodnenia rozhodnutia sa označujú arabskými číslicami.*
+
+**Výklad:**
+
+Odsek 1 vymenúva formálne náležitosti písomného vyhotovenia rozhodnutia odvolacieho súdu — identifikačné údaje (súd, sudcovia, strany a ich zástupcovia, iné subjekty, predmet konania), samotný výrok, odôvodnenie a poučenie o prípustnosti dovolania vrátane lehoty, náležitostí a povinného zastúpenia advokátom v dovolacom konaní, ako aj deň a miesto vyhlásenia. Ide o štandardné náležitosti, ktoré majú zabezpečiť identifikovateľnosť a preskúmateľnosť rozhodnutia a zároveň informovať strany o ich ďalších procesných možnostiach (dovolanie).
+
+Odsek 2 podrobne špecifikuje obsah odôvodnenia — stručný obsah napadnutého rozhodnutia, zhrnutie skutkových tvrdení a právnych argumentov strán (a prípadne ďalších subjektov) prednesených v odvolacom konaní, prehľad vykonaných dôkazov a ich vyhodnotenie, zistený skutkový stav a právne posúdenie veci, prípadne odkaz na ustálenú rozhodovaciu prax. Táto úprava sa výslovne nedotýka možnosti zjednodušeného odôvodnenia podľa § 387 ods. 2 a 3 pri potvrdzujúcom rozhodnutí — obe úpravy teda pôsobia popri sebe. Ak rozhoduje senát, odôvodnenie musí obsahovať aj pomer hlasov, akým bolo rozhodnutie prijaté, čo súvisí s možnosťou odlišného stanoviska podľa § 394.
+
+Odsek 3 ukladá zvýšenú odôvodňovaciu povinnosť v prípade, že sa súd odkloní od ustálenej rozhodovacej praxe — v takom prípade musí odôvodnenie obsahovať dôkladné odôvodnenie tohto odklonu. Ide o prejav princípu predvídateľnosti súdneho rozhodovania a právnej istoty — odklon od ustálenej praxe nemá byť arbitrárny, ale musí byť transparentne a presvedčivo zdôvodnený.
+
+Odsek 4 stanovuje formálnu požiadavku na číslovanie jednotlivých odsekov odôvodnenia arabskými číslicami, čo uľahčuje orientáciu v rozhodnutí a odkazovanie naň (napríklad v prípadnom dovolaní).
+
+### § 394 — Odlišné stanovisko a podpisovanie rozhodnutia
+
+> **§ 394**
+>
+> *(1) Ak rozhodnutie odvolacieho súdu nebolo prijaté jednomyseľne, sudca, ktorý nesúhlasí s väčšinovým rozhodnutím odvolacieho senátu alebo s jeho odôvodnením, má právo, aby sa jeho odlišné stanovisko pripojilo k rozhodnutiu a aby sa doručilo stranám.*
+>
+> *(2) Písomné vyhotovenie rozhodnutia podpisujú všetci členovia senátu. Ak rozhodnutie nemôže podpísať predseda senátu alebo iný člen senátu, podpíšu ho zvyšní členovia senátu; dôvod sa na písomnom vyhotovení poznamená.*
+
+**Výklad:**
+
+Odsek 1 upravuje inštitút odlišného stanoviska (tzv. dissent) sudcu senátu odvolacieho súdu, ktorý nesúhlasí buď so samotným väčšinovým rozhodnutím, alebo len s jeho odôvodnením. Takýto sudca má právo, aby sa jeho odlišné stanovisko pripojilo k rozhodnutiu a doručilo sa stranám — ide o transparentnosť rozhodovacieho procesu senátu a súčasne o väzbu na povinnosť podľa § 393 ods. 2 uviesť v odôvodnení pomer hlasov, akým bolo rozhodnutie prijaté.
+
+Odsek 2 upravuje podpisovanie písomného vyhotovenia rozhodnutia, ktoré v zásade podpisujú všetci členovia senátu. Ak niektorý z nich (predseda senátu alebo iný člen) podpísať rozhodnutie nemôže, podpíšu ho zostávajúci členovia senátu, pričom dôvod, pre ktorý chýbajúci podpis nie je možný, sa na písomnom vyhotovení poznamená. Ide o pragmatické riešenie situácií, keď z objektívnych dôvodov (napríklad neprítomnosť) nemôže rozhodnutie podpísať niektorý z členov senátu, ktorý sa na jeho prijatí podieľal.
+
+### § 395 — Doručenie rozhodnutia o odvolaní
+
+> **§ 395**
+>
+> *Súd prvej inštancie doručí rozhodnutie o odvolaní, ak ho nedoručí odvolací súd priamo.*
+
+**Výklad:**
+
+Ustanovenie upravuje subsidiárnu právomoc súdu prvej inštancie doručiť rozhodnutie o odvolaní stranám a ostatným subjektom konania, a to pre prípad, že rozhodnutie nedoručí priamo samotný odvolací súd. Ide o praktické pravidlo reagujúce na to, že spis sa po rozhodnutí odvolacieho súdu spravidla vracia späť súdu prvej inštancie (najmä ak vec nebola vybavená právoplatne priamo na odvolacom súde), a je preto účelné, aby doručenie zabezpečil súd, ktorý má bezprostredne k dispozícii spis a je najbližšie k stranám konania.
+
+### § 396 — Trovy odvolacieho konania
+
+> **§ 396**
+>
+> *(1) Ustanovenia o trovách konania pred súdom prvej inštancie sa použijú aj na odvolacie konanie.*
+>
+> *(2) Ak odvolací súd zmení rozhodnutie, rozhodne aj o nároku na náhradu trov konania na súde prvej inštancie.*
+>
+> *(3) Ak odvolací súd zruší rozhodnutie a ak vráti vec súdu prvej inštancie na ďalšie konanie, rozhodne o náhrade trov súd prvej inštancie v novom rozhodnutí o veci.*
+
+**Výklad:**
+
+Odsek 1 zakotvuje subsidiárnu aplikáciu všeobecných ustanovení o trovách konania pred súdom prvej inštancie aj na odvolacie konanie — zákon tak nevytvára samostatný, komplexný režim trov pre odvolacie konanie, ale vychádza z toho, že sa naň primerane vzťahujú pravidlá platné pre konanie na prvom stupni.
+
+Odsek 2 rieši osobitnú situáciu, keď odvolací súd rozhodnutie zmení (§ 388) — v takom prípade rozhoduje odvolací súd nielen o trovách vlastného odvolacieho konania, ale aj o nároku na náhradu trov konania, ktoré vznikli už na súde prvej inštancie. Dôvodom je, že zmenou rozhodnutia sa mení aj úspech vo veci, od ktorého sa výsledok o trovách odvíja, a preto musí byť o trovách oboch stupňov rozhodnuté jednotne, priamo odvolacím súdom.
+
+Odsek 3 naopak upravuje situáciu, keď odvolací súd rozhodnutie zruší a vec vráti súdu prvej inštancie na ďalšie konanie (§ 389, § 391) — v takom prípade o náhrade trov (vrátane trov odvolacieho konania) rozhodne až súd prvej inštancie, a to v novom rozhodnutí o veci. Logika je opačná než pri zmene rozhodnutia — keďže vec sa vracia na ďalšie konanie, konečný výsledok, od ktorého závisí posúdenie úspechu vo veci, ešte nie je známy, a preto je namieste, aby o trovách rozhodol až súd prvej inštancie spolu s novým meritórnym rozhodnutím.

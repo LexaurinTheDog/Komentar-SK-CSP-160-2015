@@ -1,0 +1,301 @@
+# Štvrtá časť, Tretia hlava — Dovolanie, I. (§ 419 – § 439)
+
+> **Téma kapitoly:** Táto hlava upravuje mimoriadny opravný prostriedok proti právoplatným rozhodnutiam odvolacieho súdu — dovolanie. Zakotvuje dôvody prípustnosti dovolania (procesné vady podľa § 420, otázky zásadného právneho významu podľa § 421), okruh subjektov oprávnených dovolanie podať, lehotu a náležitosti dovolania, dovolacie dôvody a postup súdu prvej inštancie i dovolacieho súdu (Najvyššieho súdu SR) pri jeho vybavovaní.
+
+---
+
+### § 419 — Prípustnosť dovolania
+
+> **§ 419**
+>
+> Proti rozhodnutiu odvolacieho súdu je prípustné dovolanie, ak to zákon pripúšťa.
+
+**Výklad:**
+
+Ustanovenie vyjadruje základnú zásadu, že dovolanie je mimoriadnym opravným prostriedkom, ktorý je prípustný len vtedy, ak to zákon výslovne ustanovuje (princíp taxatívnosti dôvodov prípustnosti). Nejde teda o všeobecne prípustný opravný prostriedok proti akémukoľvek rozhodnutiu odvolacieho súdu, ale o prostriedok výnimočný, viazaný na splnenie zákonom presne vymedzených podmienok.
+
+Konkrétne dôvody prípustnosti dovolania sú upravené v nasledujúcich ustanoveniach — § 420 (procesné vady konania) a § 421 (otázky zásadného právneho významu). Mimo týchto dôvodov dovolanie prípustné nie je, a to ani vtedy, ak by dovolateľ namietal vecnú nesprávnosť rozhodnutia z iných dôvodov.
+
+Účelom tejto koncepcie je zabezpečiť, aby Najvyšší súd Slovenskej republiky ako dovolací súd plnil predovšetkým zjednocujúcu a nápravnú funkciu vo vzťahu k zásadným právnym otázkam a najzávažnejším procesným vadám, a nie funkciu ďalšej riadnej opravnej inštancie.
+
+### § 420 — Dovolanie z dôvodu procesných vád (zmätočnostné dôvody)
+
+> **§ 420**
+>
+> Dovolanie je prípustné proti každému rozhodnutiu odvolacieho súdu vo veci samej alebo ktorým sa konanie končí, ak
+>
+> a) sa rozhodlo vo veci, ktorá nepatrí do právomoci súdov,
+>
+> b) ten, kto v konaní vystupoval ako strana, nemal procesnú subjektivitu,
+>
+> c) strana nemala spôsobilosť samostatne konať pred súdom v plnom rozsahu a nekonal za ňu zákonný zástupca alebo procesný opatrovník,
+>
+> d) v tej istej veci sa už prv právoplatne rozhodlo alebo v tej istej veci sa už prv začalo konanie,
+>
+> e) rozhodoval vylúčený sudca alebo nesprávne obsadený súd, alebo
+>
+> f) súd nesprávnym procesným postupom znemožnil strane, aby uskutočňovala jej patriace procesné práva v takej miere, že došlo k porušeniu práva na spravodlivý proces.
+
+**Výklad:**
+
+Toto ustanovenie upravuje tzv. zmätočnostné dôvody prípustnosti dovolania — ide o taxatívny výpočet najzávažnejších procesných vád, ktoré bez ohľadu na hodnotu sporu alebo povahu veci zakladajú prípustnosť dovolania proti rozhodnutiu odvolacieho súdu vo veci samej alebo rozhodnutiu, ktorým sa konanie končí. Spoločným znakom všetkých vád je, že spochybňujú samotnú legitimitu konania alebo jeho výsledku natoľko závažným spôsobom, že ich náprava musí byť možná bez ohľadu na inak platné obmedzenia prípustnosti dovolania.
+
+Písmená a) až d) postihujú vady týkajúce sa právomoci súdu, procesnej subjektivity a spôsobilosti strany samostatne konať pred súdom, ako aj prekážku už rozhodnutej veci (rei iudicatae) či prekážku začatého konania (litispendencie). Písmeno e) chráni požiadavku zákonného sudcu a riadneho obsadenia súdu. Písmeno f) je najširšie formulovaným dôvodom — postihuje akýkoľvek nesprávny procesný postup súdu, ktorý strane znemožnil realizáciu jej procesných práv v takej miere, že došlo k porušeniu práva na spravodlivý proces; ide o dôvod, ktorý v praxi zachytáva široké spektrum procesných pochybení nespadajúcich pod písmená a) až e).
+
+Na rozdiel od dovolania podľa § 421 nie je prípustnosť dovolania z dôvodov podľa § 420 obmedzená hodnotou predmetu sporu ani inými kvantitatívnymi kritériami — tieto vady zakladajú prípustnosť dovolania vždy, keď sa vyskytnú v rozhodnutí odvolacieho súdu vo veci samej alebo v rozhodnutí, ktorým sa konanie končí.
+
+Dovolací dôvod zodpovedajúci tejto prípustnosti je upravený v § 431 — dovolanie podľa § 420 možno odôvodniť iba tvrdením, že v konaní došlo k niektorej z vád uvedených v tomto ustanovení.
+
+### § 421 — Dovolanie z dôvodu zásadného právneho významu
+
+> **§ 421**
+>
+> (1) Dovolanie je prípustné proti rozhodnutiu odvolacieho súdu, ktorým sa potvrdilo alebo zmenilo rozhodnutie súdu prvej inštancie, ak rozhodnutie odvolacieho súdu záviselo od vyriešenia právnej otázky,
+>
+> a) pri ktorej riešení sa odvolací súd odklonil od ustálenej rozhodovacej praxe dovolacieho súdu,
+>
+> b) ktorá v rozhodovacej praxi dovolacieho súdu ešte nebola vyriešená alebo
+>
+> c) je dovolacím súdom rozhodovaná rozdielne.
+>
+> (2) Dovolanie v prípadoch uvedených v odseku 1 nie je prípustné, ak odvolací súd rozhodol o odvolaní proti uzneseniu podľa § 357 písm. a) až n).
+
+**Výklad:**
+
+Ustanovenie zakotvuje druhý základný okruh dôvodov prípustnosti dovolania — tzv. dovolanie pre zásadný právny význam. Na rozdiel od § 420 sa neviaže na procesné vady, ale na materiálnu (zjednocujúcu) funkciu dovolacieho súdu vo vzťahu k výkladu a aplikácii práva. Prípustnosť je podmienená tým, že rozhodnutie odvolacieho súdu (ktorým sa potvrdilo alebo zmenilo rozhodnutie prvej inštancie) záviselo od vyriešenia právnej otázky spĺňajúcej niektorý z troch kvalifikačných znakov.
+
+Odsek 1 písm. a) postihuje situáciu, keď sa odvolací súd pri riešení právnej otázky odklonil od ustálenej rozhodovacej praxe dovolacieho súdu — ide o zabezpečenie jednoty a predvídateľnosti súdneho rozhodovania. Písmeno b) sa týka právnych otázok, ktoré dovolací súd doposiaľ vo svojej rozhodovacej praxi nevyriešil — teda otázok novej, doposiaľ neriešenej právnej problematiky. Písmeno c) postihuje stav, keď dovolací súd sám rozhoduje rovnakú právnu otázku rozdielne, teda existuje vnútorná nejednotnosť jeho vlastnej judikatúry, ktorú treba zjednotiť.
+
+Odsek 2 vylučuje prípustnosť dovolania podľa odseku 1 vo vzťahu k odvolaniam proti taxatívne vymenovaným uzneseniam podľa § 357 písm. a) až n) — ide spravidla o procesné uznesenia, pri ktorých zákonodarca nepovažoval za účelné pripustiť dovolanie z dôvodu zásadného právneho významu.
+
+Dovolací dôvod zodpovedajúci prípustnosti podľa § 421 je upravený v § 432 — spočíva výlučne v nesprávnom právnom posúdení veci. Prípustnosť dovolania podľa tohto ustanovenia je ďalej limitovaná hodnotovými hranicami podľa § 422.
+
+### § 422 — Vylúčenie dovolania pri nízkej hodnote peňažného plnenia
+
+> **§ 422**
+>
+> (1) Dovolanie podľa § 421 ods. 1 nie je prípustné, ak
+>
+> a) napadnutý výrok odvolacieho súdu o peňažnom plnení neprevyšuje desaťnásobok minimálnej mzdy; na príslušenstvo sa neprihliada,
+>
+> b) napadnutý výrok odvolacieho súdu o peňažnom plnení v sporoch s ochranou slabšej strany neprevyšuje dvojnásobok minimálnej mzdy; na príslušenstvo sa neprihliada,
+>
+> c) je predmetom dovolacieho konania len príslušenstvo pohľadávky a výška príslušenstva v čase začatia dovolacieho konania neprevyšuje sumu podľa písmen a) a b).
+>
+> (2) Na určenie výšky minimálnej mzdy v prípadoch uvedených v odseku 1 je rozhodujúci deň podania žaloby na súde prvej inštancie.
+
+**Výklad:**
+
+Ustanovenie zavádza hodnotový cenzus, ktorý ďalej obmedzuje prípustnosť dovolania podľa § 421 (dovolanie pre zásadný právny význam) — pri sporoch o peňažné plnenie nízkej hodnoty sa dovolanie nepripúšťa bez ohľadu na to, či ide o právne otázky spĺňajúce kritériá podľa § 421 ods. 1. Zmyslom je odbremenenie dovolacieho súdu od bagateľných vecí a sústredenie jeho kapacít na veci väčšieho spoločenského a ekonomického významu.
+
+Písmeno a) stanovuje všeobecnú hranicu vo výške desaťnásobku minimálnej mzdy, písmeno b) zavádza miernejšiu (nižšiu) hranicu dvojnásobku minimálnej mzdy pre spory s ochranou slabšej strany, čo reflektuje osobitnú ochranu poskytovanú tejto kategórii sporov aj v rovine prístupu k dovolaciemu súdu. Písmeno c) rieši situáciu, keď je predmetom dovolacieho konania výlučne príslušenstvo pohľadávky (napr. úroky z omeškania) — v takom prípade sa hranica prípustnosti posudzuje podľa výšky tohto príslušenstva v čase začatia dovolacieho konania, a nie podľa istiny.
+
+Odsek 2 určuje rozhodný okamih pre stanovenie výšky minimálnej mzdy — je ním deň podania žaloby na súde prvej inštancie, čím sa zabraňuje kolísaniu hraníc prípustnosti dovolania v dôsledku postupného zvyšovania minimálnej mzdy počas dlhotrvajúceho konania.
+
+Toto obmedzenie sa vzťahuje výlučne na dovolanie podľa § 421 — na dovolanie z dôvodu procesných vád podľa § 420 sa hodnotový cenzus neuplatňuje.
+
+### § 423 — Vylúčenie dovolania proti dôvodom rozhodnutia
+
+> **§ 423**
+>
+> Dovolanie len proti dôvodom rozhodnutia nie je prípustné.
+
+**Výklad:**
+
+Ustanovenie vyjadruje zásadu, že predmetom dovolacieho prieskumu môže byť len výrok rozhodnutia, nie samotné odôvodnenie (dôvody) rozhodnutia izolovane od výroku. Dovolanie smerujúce výlučne proti argumentácii alebo právnym záverom uvedeným v odôvodnení, bez toho, aby sa dovolateľ domáhal zmeny alebo zrušenia výroku, je neprípustné.
+
+Zmyslom pravidla je, že dovolacie konanie má slúžiť náprave nesprávnych alebo vadných výrokov, ktorými sa zasahuje do práv strán, nie akademickému preskúmaniu právnych úvah súdu, ktoré samy osebe nezakladajú ujmu na právach dovolateľa, pokiaľ výrok zostáva pre neho priaznivý alebo neutrálny.
+
+### § 424 — § 426 — Subjekty oprávnené podať dovolanie
+
+> **§ 424**
+>
+> Dovolanie môže podať strana, v ktorej neprospech bolo rozhodnutie vydané.
+>
+> **§ 425**
+>
+> Dovolanie môže podať intervenient, ak spolu so stranou, na ktorej vystupoval, tvoril nerozlučné spoločenstvo podľa § 77.
+>
+> **§ 426**
+>
+> Prokurátor môže podať dovolanie, ak sa konanie začalo jeho žalobou alebo ak do konania vstúpil.
+
+**Výklad:**
+
+Táto skupina ustanovení vymedzuje okruh subjektov aktívne legitimovaných na podanie dovolania. Základným nositeľom tohto oprávnenia je strana konania, avšak len tá, v ktorej neprospech bolo rozhodnutie vydané (§ 424) — dovolanie teda nemôže podať strana, ktorej bolo rozhodnutím v celom rozsahu vyhovené, keďže jej subjektívne práva neboli rozhodnutím dotknuté.
+
+§ 425 rozširuje okruh oprávnených subjektov o intervenienta, avšak len za podmienky, že spolu so stranou, na ktorej vystupoval, tvoril nerozlučné spoločenstvo podľa § 77. Ide o logický dôsledok postavenia intervenienta v takomto nerozlučnom spoločenstve, keď jeho procesné postavenie je fakticky postavené na roveň postaveniu strany.
+
+§ 426 priznáva oprávnenie podať dovolanie prokurátorovi, avšak výlučne v prípadoch, keď sa konanie začalo jeho žalobou alebo keď do už prebiehajúceho konania vstúpil — teda len tam, kde prokurátor už predtým vykonával svoje procesné oprávnenia participovať na konaní vo verejnom záujme.
+
+### § 427 — Lehota na podanie dovolania
+
+> **§ 427**
+>
+> (1) Dovolanie sa podáva v lehote dvoch mesiacov od doručenia rozhodnutia odvolacieho súdu oprávnenému subjektu na súde, ktorý rozhodoval v prvej inštancii. Ak bolo vydané opravné uznesenie, lehota plynie znovu od doručenia opravného uznesenia len v rozsahu vykonanej opravy.
+>
+> (2) Dovolanie je podané včas aj vtedy, ak bolo v lehote podané na príslušnom odvolacom alebo dovolacom súde.
+
+**Výklad:**
+
+Ustanovenie upravuje dvojmesačnú lehotu na podanie dovolania, ktorá plynie od doručenia rozhodnutia odvolacieho súdu oprávnenému subjektu. Dovolanie sa podľa odseku 1 podáva na súde, ktorý rozhodoval v prvej inštancii, čo zodpovedá koncepcii, podľa ktorej súd prvej inštancie vykonáva úkony predchádzajúce postúpeniu veci dovolaciemu súdu (pozri § 436 a § 437).
+
+Veta druhá odseku 1 rieši osobitnú situáciu vydania opravného uznesenia — lehota v takom prípade plynie znovu, avšak len v rozsahu vykonanej opravy, čo znamená, že dovolanie podané po vydaní opravného uznesenia môže smerovať len proti tej časti rozhodnutia, ktorej sa oprava týkala; vo zvyšku zostáva pôvodná lehota nedotknutá.
+
+Odsek 2 zavádza pravidlo priazne pre dovolateľa — dovolanie je podané včas aj vtedy, ak bolo v zákonnej lehote podané omylom na príslušnom odvolacom alebo priamo na dovolacom súde namiesto súdu prvej inštancie. Ide o výnimku zo všeobecnej zásady viazanosti miesta podania, ktorá chráni dovolateľa pred stratou práva len z dôvodu formálneho pochybenia pri určení miestne (funkčne) príslušného súdu na podanie.
+
+### § 428 — Náležitosti dovolania
+
+> **§ 428**
+>
+> V dovolaní sa popri všeobecných náležitostiach podania uvedie, proti ktorému rozhodnutiu smeruje, v akom rozsahu sa toto rozhodnutie napáda, z akých dôvodov sa rozhodnutie považuje za nesprávne (dovolacie dôvody) a čoho sa dovolateľ domáha (dovolací návrh).
+
+**Výklad:**
+
+Ustanovenie dopĺňa všeobecné náležitosti podania (upravené v ustanoveniach o podaniach vo všeobecnosti) o osobitné náležitosti, ktoré musí obsahovať dovolanie ako mimoriadny opravný prostriedok. Ide o štyri kumulatívne požadované náležitosti: označenie napadnutého rozhodnutia, vymedzenie rozsahu napadnutia (celý výrok alebo jeho časť), uvedenie dovolacích dôvodov (t. j. konkrétneho vymedzenia, prečo sa rozhodnutie považuje za nesprávne) a formulácia dovolacieho návrhu (petitu), čoho sa dovolateľ domáha.
+
+Riadne vymedzenie dovolacích dôvodov má osobitný význam vzhľadom na prísne požiadavky kladené na ich obsah v § 431 až § 433 — nedostatočné alebo formálne vymedzenie dôvodov môže viesť k vadám dovolania, ktoré je potrebné odstrániť postupom podľa § 436, prípadne k neúspechu dovolania vo veci samej.
+
+### § 429 — Povinné zastúpenie advokátom
+
+> **§ 429**
+>
+> (1) Dovolateľ musí byť v dovolacom konaní zastúpený advokátom. Dovolanie a iné podania dovolateľa musia byť spísané advokátom.
+>
+> (2) Povinnosť podľa odseku 1 neplatí, ak je
+>
+> a) dovolateľom fyzická osoba, ktorá má vysokoškolské právnické vzdelanie druhého stupňa,
+>
+> b) dovolateľom právnická osoba a jej zamestnanec alebo člen, ktorý za ňu koná má vysokoškolské právnické vzdelanie druhého stupňa,
+>
+> c) dovolateľ v sporoch s ochranou slabšej strany podľa druhej hlavy tretej časti tohto zákona zastúpený osobou založenou alebo zriadenou na ochranu spotrebiteľa, osobou oprávnenou na zastupovanie podľa predpisov o rovnakom zaobchádzaní a o ochrane pred diskrimináciou alebo odborovou organizáciou a ak ich zamestnanec alebo člen, ktorý za ne koná má vysokoškolské právnické vzdelanie druhého stupňa.
+
+**Výklad:**
+
+Ustanovenie zakotvuje tzv. advokátsky (kvalifikačný) monopol v dovolacom konaní — dovolateľ musí byť zastúpený advokátom a aj samotné dovolanie a ďalšie podania dovolateľa musia byť spísané advokátom. Zmyslom tejto požiadavky je zabezpečiť odbornú (kvalifikovanú) úroveň dovolania vzhľadom na jeho mimoriadnu povahu a prísne formálne aj obsahové nároky kladené na jeho náležitosti a dovolacie dôvody.
+
+Odsek 2 upravuje výnimky z tejto povinnosti. Písmená a) a b) sa týkajú prípadov, keď dovolateľ sám (fyzická osoba), respektíve osoba konajúca za dovolateľa (právnická osoba) disponuje vysokoškolským právnickým vzdelaním druhého stupňa — v takom prípade odpadá dôvod pre povinné zastúpenie, keďže požadovaná odborná spôsobilosť je zaručená priamo osobou dovolateľa alebo osobou zaň konajúcou.
+
+Písmeno c) upravuje osobitnú výnimku pre spory s ochranou slabšej strany (druhá hlava tretej časti zákona) — dovolateľ v takýchto sporoch nemusí byť zastúpený advokátom, ak je zastúpený kvalifikovanou osobou založenou alebo zriadenou na ochranu spotrebiteľa, osobou oprávnenou na zastupovanie podľa predpisov o rovnakom zaobchádzaní, alebo odborovou organizáciou, pričom aj v tomto prípade sa vyžaduje, aby zamestnanec alebo člen tejto osoby konajúci za ňu mal vysokoškolské právnické vzdelanie druhého stupňa. Ide o prejav osobitnej procesnej ochrany poskytovanej slabšej strane sporu.
+
+### § 430 — Rozšírenie rozsahu napadnutia rozhodnutia
+
+> **§ 430**
+>
+> Rozsah, v akom sa rozhodnutie napáda, môže dovolateľ rozšíriť len do uplynutia lehoty na podanie dovolania.
+
+**Výklad:**
+
+Ustanovenie časovo obmedzuje možnosť dovolateľa rozšíriť rozsah napadnutia rozhodnutia (t. j. rozšíriť dovolanie napríklad aj na výroky, ktoré pôvodne napadnuté neboli) len do uplynutia zákonnej dvojmesačnej lehoty na podanie dovolania podľa § 427. Po uplynutí tejto lehoty už rozsah napadnutia rozhodnutia rozšíriť nemožno, čím sa zabezpečuje právna istota protistrany, pokiaľ ide o definitívny rozsah, v akom je rozhodnutie dovolaním napádané.
+
+Obdobné pravidlo časového obmedzenia zákon uplatňuje aj vo vzťahu k zmene a doplneniu dovolacích dôvodov (§ 434).
+
+### § 431 — § 432 — Dovolacie dôvody
+
+> **§ 431**
+>
+> (1) Dovolanie prípustné podľa § 420 možno odôvodniť iba tým, že v konaní došlo k vade uvedenej v tomto ustanovení.
+>
+> (2) Dovolací dôvod sa vymedzí tak, že dovolateľ uvedie, v čom spočíva táto vada.
+>
+> **§ 432**
+>
+> (1) Dovolanie prípustné podľa § 421 možno odôvodniť iba tým, že rozhodnutie spočíva v nesprávnom právnom posúdení veci.
+>
+> (2) Dovolací dôvod sa vymedzí tak, že dovolateľ uvedie právne posúdenie veci, ktoré pokladá za nesprávne, a uvedie, v čom spočíva nesprávnosť tohto právneho posúdenia.
+
+**Výklad:**
+
+Tieto ustanovenia väzobne dopĺňajú úpravu prípustnosti dovolania podľa § 420 a § 421 o konkrétne vymedzenie dovolacích dôvodov, ktorými možno dovolanie v jednotlivých prípadoch odôvodniť — dovolacie dôvody sú teda striktne viazané na dôvod, na základe ktorého je dovolanie prípustné, a nemožno ich medzi sebou zamieňať alebo kombinovať mimo tejto väzby.
+
+§ 431 sa vzťahuje na dovolanie prípustné pre procesné vady podľa § 420 — jediným prípustným dôvodom je tvrdenie, že v konaní došlo k niektorej z vád vymenovaných v § 420 písm. a) až f), pričom dovolateľ musí konkrétne uviesť, v čom táto vada spočíva (odsek 2). Nepostačuje teda všeobecné alebo paušálne tvrdenie o existencii vady bez jej konkrétneho vymedzenia.
+
+§ 432 sa vzťahuje na dovolanie prípustné pre zásadný právny význam podľa § 421 — jediným prípustným dôvodom je nesprávne právne posúdenie veci. Odsek 2 kladie na dovolateľa požiadavku kvalifikovaného vymedzenia tohto dôvodu — musí uviesť konkrétne právne posúdenie, ktoré pokladá za nesprávne, a zároveň vysvetliť, v čom spočíva nesprávnosť tohto posúdenia. Skutkové námietky (napr. nesprávne zistený skutkový stav alebo hodnotenie dôkazov) teda dovolacím dôvodom podľa § 432 byť nemôžu — dovolací súd je viazaný skutkovým stavom zisteným v konaní pred súdmi nižšej inštancie a preskúmava výlučne správnosť právneho posúdenia.
+
+### § 433 — Vylúčenie odkazu na skoršie podania
+
+> **§ 433**
+>
+> Dovolací dôvod nemožno vymedziť tak, že dovolateľ poukáže na svoje podania pred súdom prvej inštancie alebo pred odvolacím súdom.
+
+**Výklad:**
+
+Ustanovenie zakotvuje zákaz vymedzenia dovolacieho dôvodu formou odkazu (referencie) na skoršie podania dovolateľa učinené v konaní pred súdom prvej inštancie alebo pred odvolacím súdom. Dovolací dôvod musí byť vymedzený samostatne a konkrétne priamo v dovolaní, a to spôsobom zodpovedajúcim požiadavkám § 431 ods. 2, resp. § 432 ods. 2.
+
+Zmyslom tohto pravidla je zabrániť formálnemu a obsahovo nedostatočnému vymedzeniu dovolacích dôvodov, keďže dovolacie konanie sa svojou povahou zásadne líši od konania pred súdmi nižších inštancií (najmä pri dovolaní podľa § 432, kde je predmetom prieskumu výlučne správnosť právneho posúdenia, nie skutkové zistenia) — argumentácia uplatnená v skorších štádiách konania nemusí zodpovedať špecifickým nárokom kladeným na vymedzenie dovolacieho dôvodu.
+
+### § 434 — § 435 — Zmena dovolacích dôvodov a zákaz nových prostriedkov procesného útoku a obrany
+
+> **§ 434**
+>
+> Dovolacie dôvody možno meniť a dopĺňať len do uplynutia lehoty na podanie dovolania.
+>
+> **§ 435**
+>
+> V dovolaní nemožno uplatňovať nové prostriedky procesného útoku a prostriedky procesnej obrany okrem skutočností a dôkazov na preukázanie prípustnosti a včasnosti podaného dovolania.
+
+**Výklad:**
+
+§ 434 nadväzuje na obdobné pravidlo podľa § 430 (rozšírenie rozsahu napadnutia rozhodnutia) a časovo obmedzuje možnosť meniť a dopĺňať dovolacie dôvody len do uplynutia lehoty na podanie dovolania podľa § 427. Po jej uplynutí je vecný a dôvodový rámec dovolania definitívne uzavretý.
+
+§ 435 zakotvuje zákaz uplatňovania nových prostriedkov procesného útoku a obrany v dovolaní — dovolacie konanie tak nemôže slúžiť na doplnenie skutkových tvrdení alebo dôkazov nad rámec toho, čo bolo predmetom konania pred súdmi nižšej inštancie, čo zodpovedá povahe dovolania ako opravného prostriedku primárne zameraného na právne posúdenie veci a procesné vady, nie na dopĺňanie skutkového základu sporu. Výnimku predstavujú skutočnosti a dôkazy smerujúce výlučne k preukázaniu prípustnosti a včasnosti podaného dovolania (napr. doklad o doručení napadnutého rozhodnutia), ktoré uplatniť možno, keďže sa netýkajú veci samej, ale procesných predpokladov samotného dovolacieho konania.
+
+### § 436 — § 437 — Úkony súdu prvej inštancie
+
+> **§ 436**
+>
+> (1) Ak má dovolanie vady podľa § 429 a dovolateľ nebol riadne o povinnosti podľa § 429 poučený v odvolacom konaní, súd prvej inštancie vyzve dovolateľa na odstránenie vád a poučí ho o následkoch neodstránenia vád dovolania.
+>
+> (2) Po odstránení vád podľa odseku 1 súd prvej inštancie rozhodne o vyrubení súdneho poplatku za podané dovolanie a o návrhoch na oslobodenie od súdneho poplatku.
+>
+> (3) Dovolanie doručí súd prvej inštancie protistrane, vyzve ju, aby sa k dovolaniu vyjadrila a určí na vyjadrenie lehotu nie kratšiu ako desať dní. Na neskôr podané vyjadrenie sa neprihliada.
+>
+> (4) Ak sa protistrana vyjadrí k dovolaniu v lehote podľa odseku 3, vyjadrenie sa doručí dovolateľovi.
+>
+> **§ 437**
+>
+> Po uplynutí lehôt podľa § 436 ods. 3 predloží súd prvej inštancie bezodkladne vec dovolaciemu súdu na rozhodnutie o dovolaní.
+
+**Výklad:**
+
+Táto skupina ustanovení upravuje prípravné úkony, ktoré vykonáva súd prvej inštancie predtým, ako je vec predložená dovolaciemu súdu. Ide o logické nadviazanie na § 427 ods. 1, podľa ktorého sa dovolanie podáva práve na súde prvej inštancie.
+
+§ 436 ods. 1 upravuje osobitný postup pri vade dovolania spočívajúcej v nedostatku povinného zastúpenia advokátom podľa § 429 — súd prvej inštancie vyzve dovolateľa na odstránenie tejto vady, avšak len za predpokladu, že dovolateľ nebol o tejto povinnosti riadne poučený už v odvolacom konaní; ak poučený bol, výzva na odstránenie vady sa nevyžaduje, keďže dovolateľ mal mať možnosť sa na túto požiadavku vopred pripraviť.
+
+Odsek 2 zveruje súdu prvej inštancie právomoc rozhodnúť o vyrubení súdneho poplatku za dovolanie a o návrhoch na oslobodenie od súdneho poplatku, čo predstavuje ekonomickú (poplatkovú) stránku prípravy veci na rozhodnutie dovolacím súdom.
+
+Odseky 3 a 4 upravujú kontradiktórnosť dovolacieho konania už v štádiu pred súdom prvej inštancie — dovolanie sa doručí protistrane s výzvou na vyjadrenie v lehote najmenej desať dní, pričom na oneskorené vyjadrenie sa neprihliada (prekluzívna povaha lehoty), a prípadné vyjadrenie protistrany sa doručí dovolateľovi, čím sa zabezpečuje obojstranná informovanosť strán o procesných stanoviskách.
+
+§ 437 stanovuje povinnosť súdu prvej inštancie bezodkladne po uplynutí lehôt podľa § 436 ods. 3 predložiť vec dovolaciemu súdu — ide o poslednú fázu činnosti súdu prvej inštancie v dovolacom konaní, ktorou sa vec definitívne odovzdáva do právomoci Najvyššieho súdu Slovenskej republiky.
+
+### § 438 — Konanie na dovolacom súde
+
+> **§ 438**
+>
+> (1) Na konanie na dovolacom súde sa primerane použijú ustanovenia o konaní pred súdom prvej inštancie, ak tento zákon neustanovuje inak.
+>
+> (2) Na dovolacie konanie sa nepoužijú ustanovenia o pristúpení subjektov, o zmene a späťvzatí žaloby a o vzájomnej žalobe.
+
+**Výklad:**
+
+Ustanovenie rieši subsidiárnu aplikáciu procesných pravidiel na konanie pred dovolacím súdom. Odsek 1 zakotvuje princíp primeraného použitia ustanovení o konaní pred súdom prvej inštancie, pokiaľ hlava o dovolaní neustanovuje osobitnú úpravu — ide o legislatívno-technický spôsob, ktorým sa predchádza duplicite procesných pravidiel a zabezpečuje sa vnútorná koherencia zákona.
+
+Odsek 2 z tejto subsidiárnej aplikácie výslovne vylučuje ustanovenia o pristúpení subjektov, o zmene a späťvzatí žaloby a o vzájomnej žalobe. Vylúčenie zodpovedá povahe dovolacieho konania, ktoré je viazané na prieskum už právoplatne skončenej veci v rozsahu vymedzenom dovolaním a dovolacími dôvodmi — inštitúty smerujúce k zmene predmetu konania, okruhu strán alebo k uplatneniu nových nárokov (vzájomná žaloba) by boli s touto povahou dovolacieho konania nezlučiteľné.
+
+### § 439 — Viazanosť rozsahom dovolania
+
+> **§ 439**
+>
+> Dovolací súd je rozsahom dovolania viazaný okrem prípadov, ak
+>
+> a) od rozhodnutia o napadnutom výroku závisí výrok, ktorý dovolaním nebol dotknutý,
+>
+> b) ide o nerozlučné spoločenstvo podľa § 77 a dovolanie podal len niektorý zo subjektov,
+>
+> c) určitý spôsob usporiadania vzťahu medzi stranami vyplýva z osobitného predpisu.
+
+**Výklad:**
+
+Ustanovenie zakotvuje dispozičnú zásadu v dovolacom konaní — dovolací súd je pri svojom rozhodovaní viazaný rozsahom, v akom dovolateľ rozhodnutie odvolacieho súdu napadol (§ 428, § 430), a nemôže teda z vlastnej iniciatívy preskúmavať a meniť tie výroky, ktoré dovolaním napadnuté neboli.
+
+Zákon z tejto zásady pripúšťa tri výnimky. Písmeno a) sa týka prípadu, keď od rozhodnutia o napadnutom výroku závisí výrok, ktorý dovolaním dotknutý nebol (typicky akcesorické výroky, ktorých osud je nevyhnutne naviazaný na osud výroku vo veci samej, napr. výrok o trovách konania). Písmeno b) rieši nerozlučné procesné spoločenstvo podľa § 77 — ak dovolanie podal len niektorý zo spoločníkov, rozhodnutie dovolacieho súdu sa musí vzťahovať na všetkých, keďže vec sa musí voči všetkým nerozlučným spoločníkom rozhodnúť rovnako. Písmeno c) sa uplatní, ak spôsob usporiadania vzťahu medzi stranami vyplýva priamo z osobitného predpisu, a teda dovolací súd nemôže byť viazaný užším rozsahom dovolania, než aký tento predpis vyžaduje.

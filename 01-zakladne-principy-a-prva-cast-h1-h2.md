@@ -1,0 +1,403 @@
+# Základné princípy (Čl. 1 – Čl. 18) a Prvá časť, Prvá a Druhá hlava — Predmet zákona, Právomoc súdu (§ 1 – § 11)
+
+> **Téma kapitoly:** Základné princípy CSP (Čl. 1 – Čl. 18) nie sú len programovým vyhlásením, ale majú voči jednotlivým ustanoveniam zákona interpretačnú prednosť — ich formulácie priamo prevzali hodnoty ustálené judikatúrou Ústavného súdu SR a Európskeho súdu pre ľudské práva (právna istota, zákaz zneužitia práva, rovnosť strán, kontradiktórnosť, hospodárnosť konania) a stali sa všeobecným výkladovým korektívom celého kódexu. Na ne nadväzuje Prvá časť zákona, ktorá v Prvej hlave vymedzuje predmet úpravy CSP a v Druhej hlave upravuje právomoc súdu, vrátane vzťahu k rozhodcovskému konaniu a riešenia kompetenčných sporov medzi súdmi a inými orgánmi.
+
+---
+
+## Základné princípy
+
+### Čl. 1
+
+> **Čl. 1**
+>
+> *Spory vyplývajúce z ohrozenia alebo porušenia subjektívnych práv prejednáva a rozhoduje nezávislý a nestranný súd, ak taká právomoc nie je zákonom zverená inému orgánu.*
+
+**Výklad:**
+
+Čl. 1 formuluje základnú (a v podstate ústavnú) tézu, na ktorej stojí celý civilný proces: ochranu subjektívnych práv poskytuje spravidla nezávislý a nestranný súd. Slovné spojenie „nezávislý a nestranný" nie je štylistickou ozdobou, ale odkazom na garancie, ktoré sú inak formulované v čl. 46 ods. 1 Ústavy SR a v čl. 6 ods. 1 Dohovoru o ochrane ľudských práv a základných slobôd — CSP tak už vo svojom prvom ustanovení signalizuje, že jeho výklad sa má odvíjať od ústavných a medzinárodných štandardov spravodlivého procesu.
+
+Druhá časť vety — výhrada „ak taká právomoc nie je zákonom zverená inému orgánu" — pripúšťa, že o niektorých právnych veciach môžu (na základe osobitného zákona) rozhodovať aj iné subjekty než všeobecné súdy, napríklad rozhodcovské súdy alebo správne orgány v medziach im zverenej právomoci. Táto výhrada je premostením k Druhej hlave (§ 3 až § 11), ktorá právomoc súdu podrobnejšie vymedzuje.
+
+### Čl. 2
+
+> **Čl. 2**
+>
+> *(1) Ochrana ohrozených alebo porušených práv a právom chránených záujmov musí byť spravodlivá a účinná tak, aby bol naplnený princíp právnej istoty.*
+>
+> *(2) Právna istota je stav, v ktorom každý môže legitímne očakávať, že jeho spor bude rozhodnutý v súlade s ustálenou rozhodovacou praxou najvyšších súdnych autorít; ak takej ustálenej rozhodovacej praxe niet, aj stav, v ktorom každý môže legitímne očakávať, že jeho spor bude rozhodnutý spravodlivo.*
+>
+> *(3) Ak sa spor na základe prihliadnutia na prípadné skutkové a právne osobitosti prípadu rozhodne inak, každý má právo na dôkladné a presvedčivé odôvodnenie tohto odklonu.*
+
+**Výklad:**
+
+Čl. 2 zavádza legálnu definíciu právnej istoty, ktorá je v CSP kľúčovým interpretačným pojmom. Odsek 1 stanovuje požiadavku na spravodlivosť a účinnosť ochrany práv; odsek 2 túto požiadavku konkretizuje ako legitímne očakávanie strany, že jej spor bude rozhodnutý v súlade s ustálenou rozhodovacou praxou najvyšších súdnych autorít (t. j. najmä najvyššieho súdu, prípadne ústavného súdu), a ak taká prax neexistuje, aspoň očakávanie spravodlivého rozhodnutia.
+
+Odsek 3 pripúšťa odklon od doterajšej rozhodovacej praxe, ak si to vyžadujú skutkové alebo právne osobitosti konkrétneho prípadu, avšak viaže ho na zvýšenú odôvodňovaciu povinnosť súdu — odklon musí byť „dôkladne a presvedčivo" odôvodnený. Ide o vyváženie dvoch protichodných hodnôt: predvídateľnosti rozhodovania na jednej strane a individuálnej spravodlivosti v konkrétnom prípade na strane druhej. Toto ustanovenie sa premieta do celého systému opravných prostriedkov CSP, kde je nejednotnosť rozhodovacej praxe jedným z dôvodov prípustnosti dovolania.
+
+### Čl. 3
+
+> **Čl. 3**
+>
+> *(1) Každé ustanovenie tohto zákona je potrebné vykladať v súlade s Ústavou Slovenskej republiky, verejným poriadkom, princípmi, na ktorých spočíva tento zákon, s medzinárodnoprávnymi záväzkami Slovenskej republiky, ktoré majú prednosť pred zákonom, judikatúrou Európskeho súdu pre ľudské práva a Súdneho dvora Európskej únie, a to s trvalým zreteľom na hodnoty, ktoré sú nimi chránené.*
+>
+> *(2) Výklad tohto zákona nesmie protirečiť tomu, čo je v jeho slovách a vetách jasné a nepochybné. Nikto sa však nesmie dovolávať slov a viet tohto zákona proti ich účelu a zmyslu podľa odseku 1.*
+
+**Výklad:**
+
+Čl. 3 je ústrednou výkladovou normou CSP. Odsek 1 vymenúva hierarchiu výkladových hľadísk — Ústavu SR, verejný poriadok, vlastné princípy zákona, medzinárodnoprávne záväzky s prednosťou pred zákonom a judikatúru ESĽP a SDEÚ — ktoré musia byť pri výklade akéhokoľvek ustanovenia zohľadnené súčasne, nielen jednotlivo. Ide o kodifikáciu teleologického a ústavne konformného výkladu ako záväzného spôsobu aplikácie celého zákona, čo je v slovenskej procesnej kodifikácii novinkou oproti predchádzajúcemu Občianskemu súdnemu poriadku.
+
+Odsek 2 stanovuje hranicu medzi jazykovým a teleologickým výkladom: kde je text zákona jasný a nepochybný, výklad ho nesmie poprieť, no zároveň sa nikto nesmie dovolávať doslovného znenia proti účelu a zmyslu ustanovenia. Toto pravidlo má priamy praktický dosah aj v Druhej hlave tejto kapitoly — napríklad čl. 16 ods. 2 výslovne odkazuje na čl. 3 ods. 1 pri posudzovaní použiteľnosti nezákonne získaného dôkazu.
+
+### Čl. 4
+
+> **Čl. 4**
+>
+> *(1) Ak sa právna vec nedá prejednať a rozhodnúť na základe výslovného ustanovenia tohto zákona, právna vec sa posúdi podľa ustanovenia tohto alebo iného zákona, ktoré upravuje právnu vec čo do obsahu a účelu najbližšiu posudzovanej právnej veci.*
+>
+> *(2) Ak takého ustanovenia niet, súd prejedná a rozhodne právnu vec podľa normy, ktorú by zvolil, ak by bol sám zákonodarcom, a to s prihliadnutím na princípy všeobecnej spravodlivosti a princípy, na ktorých spočíva tento zákon, tak, aby výsledkom bolo rozumné usporiadanie procesných vzťahov zohľadňujúce stav a poznatky právnej náuky a ustálenú rozhodovaciu prax najvyšších súdnych autorít.*
+
+**Výklad:**
+
+Čl. 4 rieši procesnú medzeru v zákone dvojstupňovým mechanizmom. Prvým krokom (odsek 1) je analógia — súd vec posúdi podľa ustanovenia, ktoré je obsahovo a účelovo najbližšie riešenej veci, či už ide o iné ustanovenie CSP, alebo o ustanovenie iného zákona. Až keď ani takáto analogická úprava neexistuje, nastupuje druhý krok (odsek 2): súd si sám vytvorí procesné pravidlo, akoby bol zákonodarcom, avšak viazaný princípmi všeobecnej spravodlivosti a základnými princípmi CSP, s prihliadnutím na právnu náuku a ustálenú judikatúru najvyšších súdnych autorít.
+
+Ide o výslovné priznanie tvorivej (dotváracej) úlohy súdu pri výklade procesného práva v prípade medzery v zákone, čo je v kontinentálnej procesnej kodifikácii nezvyčajne otvorené ustanovenie. Súčasne však stanovuje jasné mantinely — výsledkom nesmie byť ľubovôľa, ale „rozumné usporiadanie procesných vzťahov", opreté o poznatky vedy a ustálenú prax.
+
+### Čl. 5
+
+> **Čl. 5**
+>
+> *Zjavné zneužitie práva nepožíva právnu ochranu. Súd môže v rozsahu ustanovenom v tomto zákone odmietnuť a sankcionovať procesné úkony, ktoré celkom zjavne slúžia na zneužitie práva alebo na svojvoľné a bezúspešné uplatňovanie alebo bránenie práva, alebo vedú k nedôvodným prieťahom v konaní.*
+
+**Výklad:**
+
+Čl. 5 zavádza zákaz zneužitia procesného práva ako všeobecný princíp CSP. Kritériom nie je akékoľvek zneužitie, ale zneužitie „zjavné" — teda také, ktoré je z okolností prípadu bez ďalšieho rozpoznateľné, čo má zabrániť tomu, aby sa ustanovenie stalo nástrojom pre ľubovoľné obmedzovanie procesných práv strán. Sankcia (odmietnutie úkonu, prípadne iné sankčné opatrenie) je viazaná na rozsah výslovne ustanovený zákonom — čl. 5 sám osebe nezakladá samostatnú sankčnú právomoc súdu, ale je interpretačným a legitimizačným základom pre konkrétne sankčné ustanovenia v ďalších častiach zákona.
+
+Ustanovenie výslovne postihuje tri typové situácie: zneužitie práva ako také, svojvoľné a bezúspešné uplatňovanie alebo bránenie práva, a spôsobovanie nedôvodných prieťahov v konaní — čo úzko súvisí s princípom hospodárnosti a rýchlosti konania vyjadreným ďalej v čl. 17.
+
+### Čl. 6
+
+> **Čl. 6**
+>
+> *(1) Strany sporu majú v konaní rovné postavenie spočívajúce v rovnakej miere možností uplatňovať prostriedky procesného útoku a prostriedky procesnej obrany okrem prípadu, ak povaha prejednávanej veci vyžaduje zvýšenú ochranu strany sporu s cieľom vyvažovať prirodzene nerovnovážne postavenie strán sporu.*
+>
+> *(2) Súd zohľadňuje špecifické potreby strán sporu vyplývajúce z ich zdravotného stavu a sociálneho postavenia.*
+
+**Výklad:**
+
+Čl. 6 vyjadruje princíp rovnosti strán sporu (procesnej rovnosti zbraní), doplnený o výslovnú výnimku pre prípady, keď je medzi stranami prirodzená faktická nerovnováha (typicky spotrebiteľské, pracovnoprávne alebo iné spory s tzv. slabšou stranou) — vtedy zákon pripúšťa zvýšenú ochranu znevýhodnenej strany práve s cieľom rovnosť reálne dosiahnuť, nie ju len formálne deklarovať. Táto koncepcia sa ďalej rozvíja v Tretej časti CSP venovanej sporom s ochranou slabšej strany.
+
+Odsek 2 zaväzuje súd zohľadňovať individuálne potreby strán vyplývajúce z ich zdravotného stavu a sociálneho postavenia — ide o procesný prejav zásady materiálnej (nie len formálnej) rovnosti, ktorý sa v praxi prejavuje napríklad pri určovaní lehôt, spôsobe komunikácie so súdom alebo pri poučovacej povinnosti.
+
+### Čl. 7
+
+> **Čl. 7**
+>
+> *(1) Súdne konanie sa zásadne začína na návrh strany sporu, pričom predmet konania určujú strany sporu postupom ustanoveným zákonom.*
+>
+> *(2) Základnou povinnosťou súdu je viesť strany sporu k zmierlivému vyriešeniu sporu.*
+
+**Výklad:**
+
+Čl. 7 ods. 1 kodifikuje dispozičnú zásadu civilného sporového konania — konanie sa začína spravidla na návrh (žalobu) strany, ktorá zároveň určuje predmet konania (petit). Slovo „zásadne" naznačuje, že zákon pripúšťa výnimky, keď sa konanie začína aj bez návrhu (napríklad v niektorých konaniach upravených osobitnými predpismi alebo v prípadoch ustanovených CSP).
+
+Odsek 2 ukladá súdu aktívnu povinnosť smerovať k zmierlivému vyriešeniu sporu — ide o vyjadrenie princípu prevencie a hospodárnosti konania, ktorý sa v CSP ďalej konkretizuje najmä pri predbežnom prejednaní sporu a inštitúte súdneho zmieru. Zmierlivé riešenie je preferovaným, hoci nie jediným prípustným výsledkom sporového konania.
+
+### Čl. 8
+
+> **Čl. 8**
+>
+> *Strany sporu sú povinné označiť skutkové tvrdenia dôležité pre rozhodnutie vo veci a podoprieť svoje tvrdenia dôkazmi, a to v súlade s princípom hospodárnosti a podľa pokynov súdu.*
+
+**Výklad:**
+
+Čl. 8 formuluje bremeno tvrdenia a dôkazné bremeno ako základnú procesnú povinnosť strán sporu. Ide o prejav prejednacej (kontradiktórnej) zásady, na ktorej CSP — na rozdiel od predchádzajúcej právnej úpravy so silnejším vyšetrovacím prvkom — dôsledne stavia: súd nezisťuje skutkový stav z vlastnej iniciatívy, ale opiera sa o skutkové tvrdenia a dôkazy predložené stranami.
+
+Povinnosť je viazaná na princíp hospodárnosti konania a na pokyny súdu, čo naznačuje, že súd má aktívnu procesnú úlohu pri usmerňovaní strán (napríklad prostredníctvom poučovacej povinnosti a inštitútu predbežného prejednania sporu), aby uplatňovanie tvrdení a dôkazov prebiehalo účelne a bez zbytočných prieťahov.
+
+### Čl. 9
+
+> **Čl. 9**
+>
+> *Strany sporu majú právo sa oboznámiť s vyjadreniami, návrhmi a dôkazmi protistrany a môžu k nim vyjadriť svoje stanovisko v rozsahu, ktorý určí zákon.*
+
+**Výklad:**
+
+Čl. 9 zakotvuje princíp kontradiktórnosti konania v jeho procesnoprávnej podobe práva na vyjadrenie sa — každá strana má právo oboznámiť sa s procesnými úkonmi protistrany (vyjadreniami, návrhmi, dôkazmi) a zaujať k nim stanovisko. Ide o priamy procesný dôsledok práva na spravodlivý proces podľa čl. 46 Ústavy SR a čl. 6 Dohovoru.
+
+Rozsah tohto práva nie je neobmedzený, ale je vymedzený zákonom — CSP v jednotlivých ustanoveniach (napríklad pri doručovaní, lehotách na vyjadrenie alebo pri dokazovaní) konkretizuje, kedy a v akom rozsahu musí byť strane umožnené reagovať na procesné úkony protistrany.
+
+### Čl. 10
+
+> **Čl. 10**
+>
+> *(1) Strany sporu postupujú v konaní v súlade so zákonom a podľa pokynov súdu.*
+>
+> *(2) Súd dohliada na riadny priebeh konania, určuje lehoty a ukladá potrebné opatrenia.*
+>
+> *(3) Súd môže určiť záväzné procesné lehoty na niektoré procesné úkony.*
+
+**Výklad:**
+
+Čl. 10 vymedzuje procesné vedenie konania súdom (tzv. Prozessleitung) ako protiváhu dispozičnej a prejednacej zásady vyjadrenej v predchádzajúcich článkoch. Súd nie je pasívnym arbitrom, ale aktívne dohliada na priebeh konania, určuje lehoty a ukladá opatrenia potrebné na jeho riadny priebeh; strany sú povinné postupovať v súlade so zákonom a rešpektovať pokyny súdu.
+
+Odsek 3 osobitne zdôrazňuje oprávnenie súdu určiť záväzné procesné lehoty na niektoré úkony — na rozdiel od zákonných lehôt ide o lehoty stanovené súdom v konkrétnom konaní, čo posilňuje jeho riadiacu úlohu pri predchádzaní prieťahom (v súlade s princípom hospodárnosti podľa čl. 17).
+
+### Čl. 11
+
+> **Čl. 11**
+>
+> *(1) Úkony strán sporu sa posudzujú s prihliadnutím na ich obsah.*
+>
+> *(2) Pri posudzovaní obsahu úkonov strán sporu sa predpokladá, že každá fyzická osoba konajúca ako strana sporu alebo za stranu sporu má rozumové schopnosti na úrovni priemerne spôsobilej osoby schopnej vnímať a posúdiť v styku so súdom zmysel a účel konania, ako i jazykové vyjadrenie právnych noriem obsiahnutých v tomto zákone.*
+>
+> *(3) Kto sa v styku so súdom alebo verejne prihlási k určitej profesijnej odbornosti, považuje sa za schopného konať s náležitou znalosťou veci spojenou s touto odbornosťou.*
+>
+> *(4) Súd pri rozhodovaní berie do úvahy len skutočnosti, ktoré vyšli najavo v tomto konaní, ak nejde o skutočnosti všeobecne známe alebo o skutočnosti ustanovené zákonom.*
+
+**Výklad:**
+
+Čl. 11 ods. 1 stanovuje zásadu materiálneho (obsahového), nie formálneho posudzovania procesných úkonov strán — rozhodujúci je obsah úkonu, nie jeho formálne označenie. Odsek 2 k tomu dopĺňa vyvrátiteľnú domnienku štandardnej rozumovej spôsobilosti fyzickej osoby vnímať zmysel konania a jazyk zákona, čím zákon stanovuje istý „objektivizovaný" štandard, voči ktorému sa posudzuje zrozumiteľnosť procesných úkonov a poučení.
+
+Odsek 3 zavádza zvýšený štandard očakávanej znalosti pre osoby, ktoré sa v styku so súdom alebo verejne prihlásia k profesijnej odbornosti (napríklad advokáti alebo iní kvalifikovaní zástupcovia) — od takejto osoby sa očakáva konanie s náležitou odbornou znalosťou. Odsek 4 napokon vyjadruje zásadu koncentrácie skutkového základu rozhodnutia na konkrétne konanie — súd vychádza len zo skutočností, ktoré vyšli najavo v danom konaní, s výnimkou všeobecne známych skutočností (notoriet) a skutočností ustanovených priamo zákonom.
+
+### Čl. 12
+
+> **Čl. 12**
+>
+> *Na prejednanie veci sa nariaďuje ústne pojednávanie, ak zákon neustanovuje inak.*
+
+**Výklad:**
+
+Čl. 12 vyjadruje zásadu ústnosti civilného sporového konania ako pravidlo, od ktorého sa zákon môže odchýliť len výslovným ustanovením (napríklad pri niektorých skrátených konaniach alebo rozhodovaní bez pojednávania podľa osobitných ustanovení CSP). Ústnosť pojednávania súvisí s bezprostrednosťou dokazovania a s právom strán byť osobne vypočuté súdom, ktorý o ich veci rozhoduje.
+
+### Čl. 13
+
+> **Čl. 13**
+>
+> *(1) Strany sporu konajú v styku so súdom osobne, ak zákon neustanovuje inak. Strany sporu môžu konať aj prostredníctvom zástupcu; napriek zastúpeniu môže súd stranu sporu vyslúchnuť, ak je to potrebné a možné.*
+>
+> *(2) Zákon ustanoví, kedy je zastúpenie povinné a v ktorých prípadoch je strana sporu povinná byť zastúpená advokátom.*
+
+**Výklad:**
+
+Čl. 13 ods. 1 stanovuje ako pravidlo osobné konanie strany, pripúšťa však aj zastúpenie — pričom osobné zastúpenie nevylučuje, aby súd stranu napriek tomu vypočul, ak je to pre rozhodnutie potrebné a súčasne to je možné. Ide o vyváženie procesnej autonómie strany voliť si formu účasti na konaní s potrebou súdu získať pre rozhodnutie relevantné skutkové poznatky priamo od strany.
+
+Odsek 2 odkazuje na ďalšie ustanovenia zákona, ktoré stanovujú prípady povinného zastúpenia, vrátane povinného právneho zastúpenia advokátom — typicky v konaniach s vyššou odbornou náročnosťou alebo v konaniach pred najvyššími súdnymi inštanciami (čo je podrobnejšie upravené v Piatej hlave Prvej časti CSP o stranách a zastúpení).
+
+### Čl. 14
+
+> **Čl. 14**
+>
+> *Pojednávanie prebieha zásadne verejne, ak zákon neustanovuje inak; verejnosť môže byť z konania vylúčená len zo závažných dôvodov ustanovených zákonom.*
+
+**Výklad:**
+
+Čl. 14 zakotvuje zásadu verejnosti pojednávania, ktorá je ústavnou zárukou práva na spravodlivý proces (čl. 48 ods. 2 Ústavy SR) a súčasne prostriedkom verejnej kontroly výkonu súdnictva. Vylúčenie verejnosti je prípustné výnimočne, len zo závažných dôvodov, ktoré musia byť výslovne ustanovené zákonom (napríklad ochrana utajovaných skutočností, mravnosti, súkromia účastníkov alebo maloletých) — nejde teda o voľnú úvahu súdu, ale o viazanú právomoc.
+
+### Čl. 15
+
+> **Čl. 15**
+>
+> *(1) Dôkazy a tvrdenia strán sporu hodnotí súd podľa svojej úvahy v súlade s princípmi, na ktorých spočíva tento zákon.*
+>
+> *(2) Žiaden dôkaz nemá predpísanú zákonnú silu.*
+
+**Výklad:**
+
+Čl. 15 zakotvuje zásadu voľného hodnotenia dôkazov — súd hodnotí vykonané dôkazy podľa svojej úvahy, nie je viazaný formálnymi dôkaznými pravidlami, avšak táto úvaha nie je ľubovoľná, lebo musí byť v súlade so základnými princípmi CSP (najmä princípom právnej istoty a spravodlivosti podľa čl. 2). Odsek 2 túto zásadu doplňuje výslovným vylúčením akejkoľvek zákonnej (formálnej) dôkaznej sily jednotlivých dôkazných prostriedkov — žiadny dôkaz teda a priori „neváži viac" než iný len na základe svojej povahy alebo pôvodu.
+
+### Čl. 16
+
+> **Čl. 16**
+>
+> *(1) Súd postupuje a rozhoduje v súlade s platnými a účinnými právnymi predpismi pri zohľadnení ich vzájomného vzťahu a v súlade so základnými princípmi tohto zákona.*
+>
+> *(2) Súd pri prejednávaní a rozhodovaní veci nezohľadňuje skutočnosti a dôkazy, ktoré boli získané v rozpore so zákonom, ibaže vykonanie dôkazu získaného v rozpore so zákonom je odôvodnené uplatnením čl. 3 ods. 1.*
+>
+> *(3) V konaní o opravnom prostriedku a v ďalšom konaní nemôže byť rozhodnuté nepriaznivejšie pre stranu, ktorá opravný prostriedok uplatnila.*
+
+**Výklad:**
+
+Čl. 16 ods. 1 vyjadruje zásadu zákonnosti postupu a rozhodovania súdu s dôrazom na systémový výklad predpisov (ich vzájomný vzťah) a väzbu na základné princípy CSP. Odsek 2 zakotvuje zásadu neprípustnosti nezákonne získaných dôkazov, pričom pripúšťa výnimku len prostredníctvom odkazu na čl. 3 ods. 1 — teda ak je použitie takého dôkazu výnimočne odôvodnené ústavne konformným a teleologickým výkladom zákona zohľadňujúcim všetky hodnoty tam vymenované. Ide o citlivé vyváženie ochrany procesnej čistoty konania a záujmu na zistení skutkového stavu.
+
+Odsek 3 kodifikuje zásadu zákazu reformationis in peius (zákazu zmeny rozhodnutia v neprospech strany, ktorá podala opravný prostriedok) v konaní o opravnom prostriedku aj v nadväzujúcom konaní. Táto zásada chráni stranu pred rizikom, že samotné podanie opravného prostriedku by pre ňu mohlo znamenať zhoršenie jej procesného postavenia, čo by inak mohlo odrádzať od využívania opravných prostriedkov.
+
+### Čl. 17
+
+> **Čl. 17**
+>
+> *Súd postupuje v konaní tak, aby vec bola čo najrýchlejšie prejednaná a rozhodnutá, predchádza zbytočným prieťahom, koná hospodárne a bez zbytočného a neprimeraného zaťažovania strán sporu a iných osôb.*
+
+**Výklad:**
+
+Čl. 17 formuluje princíp hospodárnosti a rýchlosti konania, ktorý je jedným z najčastejšie citovaných základných princípov CSP v praxi. Súd je povinný aktívne predchádzať zbytočným prieťahom a viesť konanie tak, aby nezaťažoval strany a iné osoby (napríklad svedkov) nad rámec toho, čo je nevyhnutné. Tento princíp sa priamo prepája s čl. 5 (zákaz zneužitia práva vedúceho k prieťahom) a s čl. 10 (procesné vedenie konania súdom vrátane určovania záväzných lehôt).
+
+### Čl. 18
+
+> **Čl. 18**
+>
+> *Cudzie rozhodnutia majú za podmienok ustanovených osobitným predpisom rovnaké účinky a požívajú rovnakú ochranu ako vnútroštátne rozhodnutia.*
+
+**Výklad:**
+
+Posledný, osemnásty článok Základných princípov zakotvuje zásadu rovnocennosti uznaných cudzích rozhodnutí s vnútroštátnymi rozhodnutiami, avšak výslovne za podmienok ustanovených osobitným predpisom (typicky predpismi o uznaní a výkone cudzích rozhodnutí, resp. príslušnými nariadeniami EÚ o justičnej spolupráci v civilných veciach). Ustanovenie je logickým doplnkom čl. 1 a súčasne signalizuje otvorenosť slovenského civilného procesu voči cezhraničnému rozmeru súdnej ochrany práv — čo sa následne prejavuje aj v Druhej hlave pri riešení otázok právomoci (napríklad § 7 ods. 1 vo vzťahu k uznaniu cudzieho rozhodcovského rozhodnutia).
+
+---
+
+## Prvá hlava — Predmet zákona
+
+### § 1
+
+> **§ 1**
+>
+> *Civilný sporový poriadok upravuje postup súdu, strán sporu (ďalej len "strana") a osôb zúčastnených na konaní pri prejednávaní a rozhodovaní sporov.*
+
+**Výklad:**
+
+§ 1 vymedzuje predmet úpravy CSP — ide o procesný predpis upravujúci postup troch okruhov subjektov: súdu, strán sporu (zákon zavádza legislatívnu skratku „strana") a osôb zúčastnených na konaní (tretie osoby, ktoré sa na konaní podieľajú, hoci nie sú stranami, napríklad vedľajší účastníci alebo svedkovia v širšom zmysle systematiky zákona). Predmetom je výslovne prejednávanie a rozhodovanie sporov, čím sa CSP odlišuje od Civilného mimosporového poriadku, ktorý upravuje konania nesporovej povahy.
+
+Zavedenie legislatívnej skratky „strana" namiesto skoršieho pojmu „účastník konania" (používaného Občianskym súdnym poriadkom) je terminologickou zmenou, ktorá zdôrazňuje sporový (kontradiktórny) charakter konania podľa CSP — ide vždy o spor dvoch (alebo viacerých) strán so protichodnými záujmami.
+
+### § 2
+
+> **§ 2**
+>
+> *Podľa tohto zákona sa postupuje, ak je daná právomoc súdu, pokiaľ Civilný mimosporový poriadok, Správny súdny poriadok alebo iný zákon neustanovuje inak.*
+
+**Výklad:**
+
+§ 2 vymedzuje vzťah CSP k ostatným procesným kódexom slovenského práva — CSP sa použije subsidiárne vo vzťahu k prípadom, keď je daná právomoc súdu prejednávať a rozhodovať spor, avšak len vtedy, ak sa neuplatní osobitná úprava Civilného mimosporového poriadku (pre nesporové konania), Správneho súdneho poriadku (pre správne súdnictvo) alebo iného zákona. Ide o normu vymedzujúcu pôsobnosť CSP v systéme troch samostatných procesných kódexov, ktoré nahradili pôvodný jednotný Občiansky súdny poriadok.
+
+Formulácia „ak je daná právomoc súdu" zároveň prepája toto ustanovenie s nasledujúcou Druhou hlavou, ktorá právomoc súdu podrobne vymedzuje — CSP sa teda aplikuje až po tom, čo je zistené, že vec vôbec patrí do právomoci všeobecného súdu (a nie napríklad do právomoci správneho súdu alebo iného orgánu).
+
+---
+
+## Druhá hlava — Právomoc súdu
+
+### § 3
+
+> **§ 3**
+>
+> *Súdy prejednávajú a rozhodujú súkromnoprávne spory a iné súkromnoprávne veci, ak ich podľa zákona neprejednávajú a nerozhodujú iné orgány.*
+
+**Výklad:**
+
+§ 3 stanovuje všeobecné (generálne) pravidlo právomoci súdov v sporovej agende — súdy prejednávajú súkromnoprávne spory a veci, pokiaľ zákon nezveruje ich prejednávanie inému orgánu. Ide o generálnu klauzulu právomoci, ktorá zakladá domnienku v prospech súdnej ochrany súkromných práv, ak zákon výslovne neurčuje inak — čo koresponduje s Čl. 1 Základných princípov.
+
+Rozlíšenie medzi „spormi" a „inými súkromnoprávnymi vecami" naznačuje širší záber ustanovenia, ktoré nezahŕňa len sporové konanie v užšom zmysle, ale aj ďalšie súkromnoprávne veci, ktoré môžu byť predmetom súdneho konania podľa CSP.
+
+### § 4
+
+> **§ 4**
+>
+> *Iné spory a veci prejednávajú a rozhodujú súdy, len ak to ustanovuje zákon.*
+
+**Výklad:**
+
+§ 4 dopĺňa predchádzajúce ustanovenie opačným pravidlom pre spory a veci, ktoré nemajú súkromnoprávnu povahu — tu už neplatí všeobecná domnienka právomoci súdu, ale naopak, právomoc musí byť výslovne založená zákonom. Legislatívna technika tu teda kombinuje generálnu klauzulu (pre súkromnoprávne veci, § 3) s enumeratívnym princípom (pre ostatné veci, § 4), čím vymedzuje hranice právomoci všeobecných súdov v sporovej agende voči iným orgánom verejnej moci.
+
+### Právomoc rozhodcovského súdu
+
+### § 5
+
+> **§ 5**
+>
+> *(1) Na námietku žalovaného uplatnenú najneskôr pri prvom procesnom úkone, ktorý mu patrí, súd skúma, či sa spor nemá prejednať a rozhodnúť v rozhodcovskom konaní.*
+>
+> *(2) Na námietku uplatnenú neskôr súd neprihliada.*
+
+**Výklad:**
+
+§ 5 upravuje procesný mechanizmus uplatnenia rozhodcovskej námietky — teda námietky žalovaného, že vec by mala byť namiesto súdu prejednaná v rozhodcovskom konaní na základe rozhodcovskej zmluvy medzi stranami. Zákon viaže preskúmanie tejto otázky súdom na včasné uplatnenie námietky žalovaným, a to najneskôr pri jeho prvom procesnom úkone vo veci.
+
+Odsek 2 stanovuje prekluzívny následok oneskoreného uplatnenia námietky — súd na ňu neprihliadne, čím sa (mlčky) potvrdzuje právomoc všeobecného súdu vec prejednať. Ide o vyjadrenie zásady, že rozhodcovská doložka nezakladá právomoc rozhodcovského súdu automaticky vylučujúcu súd, ale len oprávnenie žalovaného namietať ju, ktoré musí uplatniť včas — inak sa toto oprávnenie stráca.
+
+### § 6
+
+> **§ 6**
+>
+> *(1) Ak súd na námietku žalovaného uplatnenú najneskôr pri prvom procesnom úkone zistí, že spor sa má prejednať a rozhodnúť v rozhodcovskom konaní, konanie zastaví.*
+>
+> *(2) Ak bolo konanie zastavené podľa odseku 1 a ak bola v tej istej veci podaná žaloba na rozhodcovský súd do 30 dní od právoplatnosti uznesenia súdu o zastavení konania, zostávajú právne účinky pôvodnej žaloby zachované.*
+>
+> *(3) Ak bolo konanie pred rozhodcovským súdom zastavené pre nedostatok jeho právomoci alebo o nedostatku právomoci rozhodcovského súdu sa rozhodlo v konaní podľa osobitného zákona, zostávajú právne účinky žaloby podanej na rozhodcovský súd zachované, ak bude žaloba podaná do 30 dní od právoplatnosti rozhodnutia rozhodcovského súdu o zastavení rozhodcovského konania alebo od právoplatnosti rozhodnutia súdu o určení, že rozhodcovský súd nemá právomoc.*
+
+**Výklad:**
+
+§ 6 ods. 1 stanovuje procesný následok dôvodnej rozhodcovskej námietky — súd konanie zastaví, čím vec presúva do rozhodcovského konania. Odseky 2 a 3 chránia žalobcu pred stratou právnych účinkov žaloby (predovšetkým z hľadiska premlčania a iných lehôt) pri „prechode" medzi súdnym a rozhodcovským konaním a naopak, a to prostredníctvom tridsaťdňovej lehoty na podanie nadväzujúcej žaloby na príslušnom fóre.
+
+Ide o obojsmerný mechanizmus: odsek 2 rieši situáciu, keď súd postúpil vec (fakticky) do pôsobnosti rozhodcovského súdu, zatiaľ čo odsek 3 rieši opačnú situáciu, keď sa naopak preukázalo, že rozhodcovský súd právomoc nemá a vec sa má riešiť pred všeobecným súdom. V oboch prípadoch zákon zachováva kontinuitu právnych účinkov pôvodného podania, aby procesná neistota ohľadom právomoci neišla na ťarchu žalobcu, ktorý konal v dobrej viere.
+
+### § 7
+
+> **§ 7**
+>
+> *(1) Súd na námietku žalovaného neprihliadne a spor prejedná a rozhodne, ak strany vyhlásia, že na rozhodcovskej zmluve netrvajú, alebo ak uznanie cudzieho rozhodcovského rozhodnutia bolo v Slovenskej republike odopreté. Neprihliadnutie na námietku musí súd odôvodniť v rozhodnutí, ktorým sa konanie končí.*
+>
+> *(2) Podľa odseku 1 súd postupuje aj vtedy, ak zistí, že spor nemôže byť predmetom rozhodcovského konania alebo že sa rozhodcovský súd odmietol sporom zaoberať.*
+
+**Výklad:**
+
+§ 7 vymenúva okolnosti, za ktorých súd napriek uplatnenej rozhodcovskej námietke vec sám prejedná a rozhodne. Prvou skupinou dôvodov (odsek 1) je prejav vôle strán netrvať na rozhodcovskej zmluve, alebo situácia, keď bolo v Slovenskej republike odopreté uznanie cudzieho rozhodcovského rozhodnutia — v oboch prípadoch rozhodcovská cesta reálne stráca zmysel alebo funkčnosť. Zákon pritom vyžaduje, aby súd svoje neprihliadnutie na námietku výslovne odôvodnil v konečnom rozhodnutí, čím posilňuje transparentnosť a preskúmateľnosť tohto rozhodovania.
+
+Odsek 2 pridáva ďalšie dva dôvody s rovnakým procesným následkom — objektívnu nespôsobilosť sporu byť predmetom rozhodcovského konania (napríklad z dôvodu arbitrability veci) a odmietnutie rozhodcovského súdu sporom sa zaoberať. Vo všetkých týchto prípadoch by trvanie na rozhodcovskej námietke viedlo len k odopretiu spravodlivosti, preto zákon zveruje vec späť do právomoci všeobecného súdu.
+
+### § 8
+
+> **§ 8**
+>
+> *(1) Ak sa rozhodcovské konanie začalo skôr ako konanie na súde, súd konanie aj bez návrhu preruší až dovtedy, kým sa v rozhodcovskom konaní rozhodne o právomoci alebo vo veci samej.*
+>
+> *(2) Ak bolo právoplatne rozhodnuté, že spor sa má prejednať a rozhodnúť v rozhodcovskom konaní, súd konanie zastaví.*
+
+**Výklad:**
+
+§ 8 rieši koexistenciu súbežne prebiehajúceho rozhodcovského a súdneho konania v tej istej veci prostredníctvom zásady priority skôr začatého konania. Ak sa rozhodcovské konanie začalo skôr, súd konanie automaticky (aj bez návrhu strany) preruší, kým rozhodcovský súd nerozhodne buď o svojej právomoci, alebo priamo vo veci samej. Ide o prejav procesnej ekonómie a zabránenia paralelnému a potenciálne rozporuplnému rozhodovaniu o tej istej veci dvoma rôznymi fórami.
+
+Odsek 2 stanovuje konečné riešenie po tom, čo je právoplatne rozhodnuté (rozhodcovským súdom alebo súdom v konaní o tejto otázke), že vec patrí do rozhodcovského konania — súd v takom prípade konanie zastaví, čím sa spor definitívne presúva do rozhodcovskej právomoci.
+
+### Skúmanie právomoci
+
+### § 9
+
+> **§ 9**
+>
+> *Ak spor alebo vec nepatrí do právomoci súdu Slovenskej republiky, súd konanie bezodkladne zastaví.*
+
+**Výklad:**
+
+§ 9 upravuje procesný následok nedostatku medzinárodnej právomoci (právomoci súdu Slovenskej republiky ako takej, na rozdiel od vnútroštátnej príslušnosti konkrétneho súdu) — v takom prípade súd konanie bezodkladne zastaví. Skúmanie právomoci súdu SR je otázkou, ktorú súd posudzuje z úradnej povinnosti kedykoľvek počas konania, keďže ide o základnú procesnú podmienku konania.
+
+Požiadavka „bezodkladnosti" zdôrazňuje, že zistenie nedostatku právomoci nemá byť odkladané a konanie má byť ukončené hneď, ako sa táto skutočnosť preukáže — čo koresponduje s princípom hospodárnosti konania podľa čl. 17 Základných princípov.
+
+### § 10
+
+> **§ 10**
+>
+> *(1) Ak spor alebo vec patrí do právomoci iného orgánu Slovenskej republiky, súd konanie bezodkladne zastaví a spor alebo vec mu postúpi. Právne účinky spojené s podaním žaloby zostávajú zachované.*
+>
+> *(2) Ak orgán, ktorému bol spor alebo vec postúpená, s postúpením nesúhlasí, predloží spor alebo vec na rozhodnutie Najvyššiemu súdu Slovenskej republiky (ďalej len "najvyšší súd").*
+
+**Výklad:**
+
+§ 10 upravuje situáciu, keď síce ide o vec patriacu do právomoci orgánu Slovenskej republiky, avšak nie súdu, ale iného orgánu (napríklad správneho orgánu). Na rozdiel od § 9 (kde sa vec nevzťahuje k právomoci SR vôbec) tu zákon nezvolil zastavenie konania s definitívnym koncom, ale mechanizmus postúpenia veci príslušnému orgánu, pričom výslovne zachováva právne účinky spojené s pôvodným podaním žaloby — teda chráni žalobcu pred nepriaznivými dôsledkami (napríklad premlčaním) spôsobenými len tým, že sa (v dobrej viere) obrátil na nesprávny orgán.
+
+Odsek 2 rieši prípadný spor o právomoc medzi súdom a orgánom, ktorému bola vec postúpená — ak s postúpením orgán nesúhlasí, spor sa predkladá na rozhodnutie najvyššiemu súdu. Ide o predobraz mechanizmu upraveného podrobnejšie v § 11 pre kompetenčné spory medzi súdmi a inými orgánmi verejnej moci všeobecne.
+
+### § 11
+
+> **§ 11**
+>
+> *(1) Spory o právomoc medzi súdmi a inými orgánmi rozhoduje kompetenčný senát najvyššieho súdu a Najvyššieho správneho súdu Slovenskej republiky (ďalej len „najvyšší správny súd") podľa tohto zákona. Rozhodnutím kompetenčného senátu sú súdy a orgány verejnej moci viazané.*
+>
+> *(2) Kompetenčný senát je zložený z ôsmich sudcov, a to štyroch sudcov najvyššieho súdu a štyroch najvyššieho správneho súdu, ktorí si spomedzi seba volia predsedu.*
+>
+> *(3) Členov kompetenčného senátu a rovnaký počet náhradníkov určuje predseda najvyššieho súdu v rozvrhu práce najvyššieho súdu a predseda najvyššieho správneho súdu v rozvrhu práce najvyššieho správneho súdu.*
+
+**Výklad:**
+
+§ 11 upravuje inštitút kompetenčného senátu ako spoločného orgánu najvyššieho súdu a Najvyššieho správneho súdu Slovenskej republiky, ktorý rozhoduje spory o právomoc medzi súdmi a inými orgánmi verejnej moci. Jeho rozhodnutia sú záväzné nielen pre súdy, ale pre všetky dotknuté orgány verejnej moci, čo zaručuje jednotné a konečné riešenie hraničných otázok právomoci.
+
+Zloženie kompetenčného senátu z ôsmich sudcov — po štyroch z každého z oboch najvyšších súdov — s voľbou predsedu spomedzi jeho členov zabezpečuje paritné zastúpenie oboch súdnych vetiev (všeobecného a správneho súdnictva) pri rozhodovaní o hraniciach ich vzájomnej právomoci. Určovanie konkrétnych členov a náhradníkov senátu je zverené predsedom oboch najvyšších súdov prostredníctvom rozvrhu práce ich súdov, čím sa zaručuje transparentnosť a predvídateľnosť obsadenia senátu podľa všeobecných pravidiel prideľovania vecí.
+
+Znenie ustanovenia odkazujúce na Najvyšší správny súd Slovenskej republiky odráža zriadenie tohto súdu ako samostatnej súdnej inštitúcie správneho súdnictva (od roku 2021) — ide o novelizované znenie CSP reagujúce na túto zmenu súdnej sústavy, ktorá nahradila pôvodný model kompetenčných sporov riešených výlučne v rámci štruktúry najvyššieho súdu.
