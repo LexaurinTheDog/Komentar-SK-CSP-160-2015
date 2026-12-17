@@ -209,6 +209,13 @@ Ak súd po vyjadrení strán nepovažuje za potrebné vykonať ďalšie dôkazy,
 >
 > *(4) Ak súd zistí, že stranou uvedený dôvod na odročenie pojednávania nie je dôležitý, bezodkladne o tom upovedomí stranu, ktorá odročenie navrhla. Strana, ktorá navrhuje odročenie pojednávania, je povinná uviesť telefónne číslo alebo elektronickú adresu, na ktorú ju možno upovedomiť o rozhodnutí súdu o jej návrhu na odročenie pojednávania.*
 
+<a name="jud-sk-183"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 183**
+
+- *NS SR* [3Obdo/57/2020](https://www.nsud.sk/data/att/753/509051.9c7649.pdf#page=6) — 29. 9. 2020, bod 11.1 · § 183 · [karta rozhodnutia](judikatura/NS-SR-3Obdo-57-2020.md)
+  > „U osoby advokáta je s poukazom na znenie ustanovenia § 183 ods. 2 C.s.p. ospravedlniteľným dôvodom pre odročenie pojednávania v zásade len dôvod, ktorý nastal krátko pred pojednávaním, keďže vtedy nemožno od neho spravodlivo požadovať, aby si zvolil substitučného zástupcu.“
+
 **Výklad:**
 
 Odsek 1 stanovuje reštriktívny prístup k odročovaniu pojednávania — prípustné je len z dôležitých dôvodov, pričom pri návrhu strany zákon pridáva ešte prísnejšiu kumulatívnu podmienku: strana alebo jej zástupca sa z dôležitých dôvodov nemôže dostaviť a súčasne od nich nemožno spravodlivo žiadať náhradné zastúpenie na pojednávaní. Táto konštrukcia má obmedziť účelové odročovanie a podporiť koncentráciu konania.

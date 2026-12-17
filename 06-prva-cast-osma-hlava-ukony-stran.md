@@ -28,6 +28,13 @@ Odsek 2 demonštratívnym výpočtom („najmä") vymedzuje kategóriu podaní v
 >
 > *(2) Hmotnoprávny úkon strany je voči súdu účinný okamihom doručenia a voči ostatným subjektom od okamihu, keď sa o ňom v konaní dozvedeli.*
 
+<a name="jud-sk-124"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 124**
+
+- *NS SR* [2Cdo/80/2019](https://www.nsud.sk/data/att/f50/639177.af2b1d.pdf#page=3) — 30. 1. 2020, bod 12 · § 124 · [karta rozhodnutia](judikatura/NS-SR-2Cdo-80-2019.md)
+  > „Každé podanie (vrátane dovolania) posudzuje aj dovolací súd podľa jeho obsahu (§ 124 CSP) a v súlade s článkom 11 ods. 1 až 3 CSP.“
+
 **Výklad:**
 
 Zásada posudzovania podania podľa obsahu, nie podľa jeho formálneho označenia, je jedným z prejavov materiálneho poňatia civilného procesu. Súd tak nie je viazaný nesprávnym pomenovaním úkonu (napríklad ak strana podanie označí ako „vyjadrenie", hoci obsahovo ide o odvolanie) a musí skúmať, čo strana skutočne sleduje a čoho sa domáha.
@@ -47,6 +54,13 @@ Odsek 2 rieši osobitnú situáciu, keď podanie strany obsahuje aj hmotnoprávn
 > *(2) Podanie vo veci samej urobené v elektronickej podobe bez autorizácie podľa osobitného predpisu treba dodatočne doručiť v listinnej podobe alebo v elektronickej podobe autorizované podľa osobitného predpisu; ak sa dodatočne nedoručí súdu do desiatich dní, na podanie sa neprihliada. Súd na dodatočné doručenie podania nevyzýva.*
 >
 > *(3) Podanie urobené v listinnej podobe treba predložiť v potrebnom počte rovnopisov s prílohami tak, aby sa jeden rovnopis s prílohami mohol založiť do súdneho spisu a aby každý ďalší subjekt dostal jeden rovnopis s prílohami. Ak sa nepredloží potrebný počet rovnopisov a príloh, súd vyhotoví kópie podania na trovy toho, kto podanie urobil.*
+
+<a name="jud-sk-125"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 125**
+
+- *NS SR* [1Obo/19/2017](https://www.nsud.sk/data/att/c23/645977.bb40fc.pdf#page=2) — 30. 1. 2018, bod 6 · § 125 · [karta rozhodnutia](judikatura/NS-SR-1Obo-19-2017.md)
+  > „Pokiaľ ide o formu, v akej musí byť podanie urobené, aby vyvolalo zamýšľané právne účinky, ustanovenie § 125 ods. 1 CSP určuje, že podanie možno urobiť písomne, a to buď v listinnej podobe alebo v elektronickej podobe.“
 
 **Výklad:**
 
@@ -429,6 +443,13 @@ Samotný zmier však nenadobúda účinky automaticky — vyžaduje schválenie 
 > **§ 149**
 >
 > Prostriedkami procesného útoku a prostriedkami procesnej obrany sú najmä skutkové tvrdenia, popretie skutkových tvrdení protistrany, návrhy na vykonanie dôkazov, námietky k návrhom protistrany na vykonanie dôkazov a hmotnoprávne námietky.
+
+<a name="jud-sk-149"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 149**
+
+- *NS SR* [2Obdo/60/2019](https://www.nsud.sk/data/att/14f/512737.1d75d6.pdf#page=7) — 27. 5. 2020, bod 29 · § 149 · [karta rozhodnutia](judikatura/NS-SR-2Obdo-60-2019.md)
+  > „Z ustanovení § 149 až 154 C. s. p. vyplýva procesná povinnosť strany sporu tvrdiť skutkové okolnosti, z ktorých odvodzuje svoje právo a procesná povinnosť označiť dôkazy na preukázanie pravdivosti svojich tvrdení, pričom ide o základné povinnosti strany sporového konania.“
 
 **Výklad:**
 

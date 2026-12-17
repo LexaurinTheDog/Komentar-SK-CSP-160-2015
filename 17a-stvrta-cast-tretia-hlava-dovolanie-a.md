@@ -10,6 +10,13 @@
 >
 > Proti rozhodnutiu odvolacieho súdu je prípustné dovolanie, ak to zákon pripúšťa.
 
+<a name="jud-sk-419"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 419**
+
+- *NS SR* [1Obdo/56/2018](https://www.nsud.sk/data/att/84e/522772.5e38c0.pdf#page=5) — 10. 7. 2019, bod 19 · § 419 · [karta rozhodnutia](judikatura/NS-SR-1Obdo-56-2018.md)
+  > „Z ustanovenia § 419 CSP expressis verbis vyplýva, že ak zákon výslovne neuvádza, že dovolanie je proti tomu - ktorému rozhodnutiu odvolacieho súdu prípustné, tak takéto rozhodnutie nemožno úspešne napadnúť dovolaním.“
+
 **Výklad:**
 
 Ustanovenie vyjadruje základnú zásadu, že dovolanie je mimoriadnym opravným prostriedkom, ktorý je prípustný len vtedy, ak to zákon výslovne ustanovuje (princíp taxatívnosti dôvodov prípustnosti). Nejde teda o všeobecne prípustný opravný prostriedok proti akémukoľvek rozhodnutiu odvolacieho súdu, ale o prostriedok výnimočný, viazaný na splnenie zákonom presne vymedzených podmienok.
@@ -42,6 +49,9 @@ Konkrétne dôvody prípustnosti dovolania sú upravené v nasledujúcich ustano
 
 - *NS SR* [8Cdo/203/2020](https://www.nsud.sk/data/att/b92/502374.a899d8.pdf#page=6) — 27. 5. 2021, bod 13 · § 420 písm. d) · [karta rozhodnutia](judikatura/NS-SR-8Cdo-203-2020.md)
   > „totožnosť subjektov v pomere k veci už právoplatne rozhodnutej a totožnosť samotnej veci“
+
+- *NS SR* [7Cdo/13/2020](https://www.nsud.sk/data/att/624/504579.f2ad3b.pdf#page=5) — 24. 2. 2021, bod 12 · § 420 · [karta rozhodnutia](judikatura/NS-SR-7Cdo-13-2020.md)
+  > „Za vadu konania v zmysle § 420 písm. f/ CSP v žiadnom prípade nemožno považovať to, že odvolací súd neodôvodnil svoje rozhodnutie podľa predstáv strany sporu.“
 
 **Výklad:**
 
@@ -79,6 +89,9 @@ Dovolací dôvod zodpovedajúci tejto prípustnosti je upravený v § 431 — do
 
 - *NS SR* [3Cdo/18/2020](https://www.nsud.sk/data/att/f50/502358.2498c5.pdf#page=3) — 27. 5. 2021, bod 12 · § 421 ods. 1 písm. b) · [karta rozhodnutia](judikatura/NS-SR-3Cdo-18-2020.md)
   > „teda mimo akúkoľvek pochybnosť len o proces hodnotenia dôkazov“
+
+- *NS SR* [5Cdo/145/2019](https://www.nsud.sk/data/att/4a2/503648.ec1bb7.pdf#page=12) — 31. 3. 2021, bod 21 · § 421 · [karta rozhodnutia](judikatura/NS-SR-5Cdo-145-2019.md)
+  > „Účelom ustanovenia § 421 ods. 1 písm. b/ CSP je dosiahnuť vyriešenie dosiaľ ešte nevyriešenej právnej otázky a prispieť k vytvoreniu ustálenej rozhodovacej praxe.“
 
 **Výklad:**
 
@@ -140,6 +153,13 @@ Zmyslom pravidla je, že dovolacie konanie má slúžiť náprave nesprávnych a
 >
 > Prokurátor môže podať dovolanie, ak sa konanie začalo jeho žalobou alebo ak do konania vstúpil.
 
+<a name="jud-sk-424"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 424**
+
+- *NS SR* [8Cdo/75/2020](https://www.nsud.sk/data/att/b3f/638823.c2d4b4.pdf#page=3) — 18. 6. 2020, bod 13.2 · § 424 · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2020.md)
+  > „Pokiaľ stav procesnej ujmy z nejakého dôvodu pominie skôr, ako bolo dovolacím súdom rozhodnuté o podanom dovolaní, pôvodne dotknutého účastníka už ďalej nemožno považovať za subjektívne oprávneného k podaniu dovolania (§ 424 CSP).“
+
 **Výklad:**
 
 Táto skupina ustanovení vymedzuje okruh subjektov aktívne legitimovaných na podanie dovolania. Základným nositeľom tohto oprávnenia je strana konania, avšak len tá, v ktorej neprospech bolo rozhodnutie vydané (§ 424) — dovolanie teda nemôže podať strana, ktorej bolo rozhodnutím v celom rozsahu vyhovené, keďže jej subjektívne práva neboli rozhodnutím dotknuté.
@@ -189,6 +209,13 @@ Riadne vymedzenie dovolacích dôvodov má osobitný význam vzhľadom na prísn
 > b) dovolateľom právnická osoba a jej zamestnanec alebo člen, ktorý za ňu koná má vysokoškolské právnické vzdelanie druhého stupňa,
 >
 > c) dovolateľ v sporoch s ochranou slabšej strany podľa druhej hlavy tretej časti tohto zákona zastúpený osobou založenou alebo zriadenou na ochranu spotrebiteľa, osobou oprávnenou na zastupovanie podľa predpisov o rovnakom zaobchádzaní a o ochrane pred diskrimináciou alebo odborovou organizáciou a ak ich zamestnanec alebo člen, ktorý za ne koná má vysokoškolské právnické vzdelanie druhého stupňa.
+
+<a name="jud-sk-429"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 429**
+
+- *NS SR* [9Cdo/131/2021](https://www.nsud.sk/data/att/bb1/502127.5e935a.pdf#page=2) — 26. 5. 2021, bod 7 · § 429 · [karta rozhodnutia](judikatura/NS-SR-9Cdo-131-2021.md)
+  > „Právna úprava obsiahnutá v § 429 ods. 1 CSP ustanovuje osobitnú podmienku dovolacieho konania, bez splnenia ktorej dovolací súd nemôže uskutočniť meritórny dovolací prieskum. Zákon túto podmienku nestanovuje iba v prípade dovolateľov uvedených v § 429 ods. 2 CSP.“
 
 **Výklad:**
 
@@ -245,6 +272,13 @@ Tieto ustanovenia väzobne dopĺňajú úpravu prípustnosti dovolania podľa §
 >
 > Dovolací dôvod nemožno vymedziť tak, že dovolateľ poukáže na svoje podania pred súdom prvej inštancie alebo pred odvolacím súdom.
 
+<a name="jud-sk-433"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 433**
+
+- *NS SR* [1Cdo/91/2017](https://www.nsud.sk/data/att/b74/532571.7f4b6f.pdf#page=3) — 18. 12. 2018, bod 13 · § 433 · [karta rozhodnutia](judikatura/NS-SR-1Cdo-91-2017.md)
+  > „Dovolacie dôvody nemožno vymedziť poukázaním na podanie, ktoré dovolatelia urobili pred súdom prvej inštancie alebo pred odvolacím súdom (§ 433 C.s.p.).“
+
 **Výklad:**
 
 Ustanovenie zakotvuje zákaz vymedzenia dovolacieho dôvodu formou odkazu (referencie) na skoršie podania dovolateľa učinené v konaní pred súdom prvej inštancie alebo pred odvolacím súdom. Dovolací dôvod musí byť vymedzený samostatne a konkrétne priamo v dovolaní, a to spôsobom zodpovedajúcim požiadavkám § 431 ods. 2, resp. § 432 ods. 2.
@@ -260,6 +294,13 @@ Zmyslom tohto pravidla je zabrániť formálnemu a obsahovo nedostatočnému vym
 > **§ 435**
 >
 > V dovolaní nemožno uplatňovať nové prostriedky procesného útoku a prostriedky procesnej obrany okrem skutočností a dôkazov na preukázanie prípustnosti a včasnosti podaného dovolania.
+
+<a name="jud-sk-435"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 435**
+
+- *NS SR* [8Cdo/159/2020](https://www.nsud.sk/data/att/817/509406.a7c870.pdf#page=3) — 17. 9. 2020, bod 12 · § 435 · [karta rozhodnutia](judikatura/NS-SR-8Cdo-159-2020.md)
+  > „V súlade s § 435 CSP v dovolaní nemožno uplatňovať nové prostriedky procesného útoku a prostriedky procesnej obrany okrem skutočností a dôkazov na preukázanie prípustnosti a včasnosti podaného dovolania.“
 
 **Výklad:**
 

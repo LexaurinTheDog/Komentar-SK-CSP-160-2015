@@ -106,6 +106,13 @@ Odsek 2 stanovuje výnimku z tejto subsidiarity — inštitút pristúpenia subj
 >
 > *c) určitý spôsob usporiadania vzťahu medzi stranami vyplýva z osobitného predpisu.*
 
+<a name="jud-sk-379"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 379**
+
+- *NS SR* [4Cdo/186/2019](https://www.nsud.sk/data/att/f34/643646.131f9d.pdf#page=4) — 25. 9. 2019, bod 16 · § 379 · [karta rozhodnutia](judikatura/NS-SR-4Cdo-186-2019.md)
+  > „Spor o vyporiadanie bezpodielového spoluvlastníctva manželov je totiž sporom, v ktorom určitý spôsob usporiadania vzťahu medzi stranami vyplýva z osobitného predpisu, a teda prípadom, kedy odvolací súd nie je viazaný rozsahom odvolania (§ 379 písm. c/ C.s.p.).“
+
 **Výklad:**
 
 Základným pravidlom je viazanosť odvolacieho súdu rozsahom odvolania — odvolací súd preskúmava napadnuté rozhodnutie iba v rozsahu, v akom bolo odvolaním napadnuté, a nezasahuje do výrokov, ktoré odvolateľ nenapadol. Ide o prejav dispozičnej zásady v odvolacom konaní — strana svojím odvolaním sama vymedzuje, čo má byť predmetom preskúmania.
@@ -178,6 +185,13 @@ Výnimka nastáva vtedy, ak odvolací súd sám dokazovanie zopakuje alebo dopln
 >
 > *(4) Aj bez návrhu môže odvolací súd vykonať dôkazy na zistenie, či sú splnené procesné podmienky.*
 
+<a name="jud-sk-384"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 384**
+
+- *NS SR* [2Obdo/92/2020](https://www.nsud.sk/data/att/292/506028.510028.pdf#page=8) — 28. 12. 2020, bod 11 · § 384 · [karta rozhodnutia](judikatura/NS-SR-2Obdo-92-2020.md)
+  > „Ťažisko dokazovania je v konaní na súde prvej inštancie; skutkové závery tohto súdu je oprávnený dopĺňať, prípadne korigovať len odvolací súd, ktorý za tým účelom môže vykonávať dokazovanie (§ 384 C. s. p.).“
+
 **Výklad:**
 
 Ustanovenie upravuje štyri samostatné situácie, v ktorých odvolací súd dokazovanie vykonáva alebo dopĺňa. Odsek 1 sa týka prípadu, keď odvolací súd považuje skutkové zistenia súdu prvej inštancie za nesprávne napriek tomu, že vychádzajú z vykonaných dôkazov — v takom prípade odvolací súd dokazovanie v potrebnom rozsahu zopakuje sám, aby si utvoril vlastný, správny skutkový záver.
@@ -219,6 +233,13 @@ Odsek 2 upravuje priebeh pojednávania — na jeho začiatku predseda senátu al
 > *c) smeruje proti rozhodnutiu, proti ktorému nie je odvolanie prípustné, alebo*
 >
 > *d) nemá náležitosti podľa § 363, ak pre vady odvolania nemožno v odvolacom konaní pokračovať.*
+
+<a name="jud-sk-386"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 386**
+
+- *NS SR* [4Cdo/23/2019](https://www.nsud.sk/data/att/b4e/639565.b74df8.pdf#page=5) — 27. 6. 2019, bod 28 · § 386 · [karta rozhodnutia](judikatura/NS-SR-4Cdo-23-2019.md)
+  > „Odmietnutie odvolania v zmysle citovaného ustanovenia § 386 písm. d/ C.s.p. pre nedostatok náležitostí odvolania preto prichádza do úvahy len vtedy, ak ide o také nedostatky, pre ktoré nemožno v odvolacom konaní pokračovať.“
 
 **Výklad:**
 
@@ -305,6 +326,13 @@ Ustanovenie tak reaguje na opakované zlyhanie súdu prvej inštancie vydať v t
 > *(2) Ak bolo rozhodnutie zrušené a ak bola vec vrátená na ďalšie konanie a nové rozhodnutie, súd prvej inštancie je viazaný právnym názorom odvolacieho súdu.*
 >
 > *(3) Ak odvolací súd zruší rozhodnutie súdu prvej inštancie a vráti mu vec na ďalšie konanie a nové rozhodnutie, je povinný v odôvodnení rozhodnutia uviesť aj to, ako má súd prvej inštancie vo veci ďalej postupovať.*
+
+<a name="jud-sk-391"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 391**
+
+- *NS SR* [1Obo/4/2018](https://www.nsud.sk/data/att/f94/542692.3812b3.pdf#page=9) — 17. 7. 2018, bod 54 · § 391 · [karta rozhodnutia](judikatura/NS-SR-1Obo-4-2018.md)
+  > „Viazanosť názorom odvolacieho súdu v zmysle § 391 ods. 2 CSP neznamená zásah do nezávislosti sudcu definovanej v čl. 144 ods. 1 Ústavy Slovenskej republiky. Odkloniť sa od týchto záverov však je možné v prípade preukázanej a v novom rozhodnutí riadne zdôvodnenej takej zmeny skutkového stavu, že zotrvanie na niektorom z týchto záverov (alebo prípadne na všetkých týchto záveroch) nebude možné.“
 
 **Výklad:**
 

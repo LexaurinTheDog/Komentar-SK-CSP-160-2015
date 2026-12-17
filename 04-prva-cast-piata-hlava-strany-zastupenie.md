@@ -258,6 +258,13 @@ Pristúpenie ďalšieho subjektu do konania (vznik procesného spoločenstva dod
 >
 > *(3) Ten, kto vstupuje do konania, prijíma stav konania ku dňu jeho vstupu.*
 
+<a name="jud-sk-80"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 80**
+
+- *NS SR* [1Obdo/41/2019](https://www.nsud.sk/data/att/4d7/638388.1b1127.pdf#page=7) — 10. 12. 2020, bod 22 · § 80 · [karta rozhodnutia](judikatura/NS-SR-1Obdo-41-2019.md)
+  > „Vychádzajúc z ustanovenia § 80 ods. 1 a 2 CSP predpokladom pre vyhovenie návrhu podľa odseku 1 je preukázanie, že po začatí konania došlo k prevodu alebo prechodu práva alebo povinnosti.“
+
 **Výklad:**
 
 Ustanovenie upravuje singulárnu procesnú sukcesiu — nastúpenie nového subjektu na miesto pôvodnej strany v dôsledku prevodu alebo prechodu sporného práva či povinnosti počas konania (napríklad postúpením pohľadávky). Návrh podáva žalobca; ak má na miesto žalobcu vstúpiť nový subjekt, vyžaduje sa jeho súhlas, zatiaľ čo na miesto žalovaného možno nástupcu ustanoviť aj bez jeho súhlasu. Právne účinky spojené s pôvodným podaním žaloby (napríklad prerušenie premlčania) zostávajú zachované, a nastupujúci subjekt rovnako ako pri procesnom nástupníctve preberá procesný stav konania ku dňu svojho vstupu.

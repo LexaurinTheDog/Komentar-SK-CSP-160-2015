@@ -18,4 +18,4 @@ Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](L
 
 ## Judikatúra
 
-[Pilotný výber rozhodnutí k § 420, § 421 a § 432 CSP](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených Najvyšším súdom SR.
+[Výber rozhodnutí Najvyššieho súdu SR](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených Najvyšším súdom SR.

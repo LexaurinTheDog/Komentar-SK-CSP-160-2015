@@ -80,6 +80,13 @@ Toto pravidlo úzko nadväzuje na § 156, keďže presné určenie okamihu zača
 >
 > *b) strana zastúpená advokátom, právnickou osobou založenou alebo zriadenou na ochranu spotrebiteľa, odborovou organizáciou alebo fyzickou osobu, ktorá má vysokoškolské právnické vzdelanie druhého stupňa.*
 
+<a name="jud-sk-160"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 160**
+
+- *NS SR* [7Cdo/540/2014](https://www.nsud.sk/data/att/fe2/652274.3d1070.pdf#page=4) — 23. 2. 2017, bod 16 · § 160 · [karta rozhodnutia](judikatura/NS-SR-7Cdo-540-2014.md)
+  > „Tiež je potrebné uviesť, že poučenie o odstraňovaní vád podania možno zahrnúť pod poučovaciu povinnosť súdu o procesných právach a povinnostiach, ktoré súd poskytuje stranám v zmysle § 160 ods. 1 CSP.“
+
 **Výklad:**
 
 Ustanovenie zakotvuje všeobecnú poučovaciu povinnosť súdu voči stranám konania. Odsek 1 vymedzuje jej základný rozsah — súd poučuje strany o ich procesných právach a povinnostiach, ale iba v rozsahu, ktorý zákon výslovne ustanovuje; nejde teda o neobmedzenú poradenskú povinnosť súdu, ale o poučenia viazané na konkrétne zákonné ustanovenia.

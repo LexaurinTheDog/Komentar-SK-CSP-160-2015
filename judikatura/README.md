@@ -1,11 +1,38 @@
 # Judikatúra citovaná v komentári k CSP
 
-Pilotný výber · 3 rozhodnutia · 5 citácií · 3 ustanovenia
+Počet rozhodnutí **30** · Počet citácií **32** · Počet ustanovení **28**
 
-Úryvky z odôvodnení boli porovnané s miestnym archívom, otvorenými údajmi a PDF Najvyššieho súdu SR dňa 17. 12. 2026. Nejde o oficiálne právne vety. Výber je čiastkový a neposudzuje použiteľnosť rozhodnutí po novelách.
+Úryvky z odôvodnení sme 17. 12. 2026 porovnali s miestnym archívom, otvorenými údajmi a PDF Najvyššieho súdu SR. Ide o výber z odôvodnení, nie o oficiálne právne vety. Pri použití rozhodnutia treba zohľadniť skutkové okolnosti, rozhodné znenie predpisu a neskoršiu judikatúru.
 
 | Súd | Sp. zn. | Dátum | Citované pri | Zdroj |
 |---|---|---|---|---|
+| NS SR | [5Cdo/148/2017](NS-SR-5Cdo-148-2017.md) | 23. 4. 2020 | [Čl. 2](../01-zakladne-principy-a-prva-cast-h1-h2.md#jud-sk-cl-2) | [PDF](https://www.nsud.sk/data/att/a5b/639069.329c68.pdf#page=4) |
+| NS SR | [8Ndc/13/2020](NS-SR-8Ndc-13-2020.md) | 17. 9. 2020 | [§ 39](../02-prva-cast-tretia-hlava-prislusnost.md#jud-sk-39) | [PDF](https://www.nsud.sk/data/att/0b7/509402.7bfd2a.pdf#page=2) |
+| NS SR | [3Obo/18/2017](NS-SR-3Obo-18-2017.md) | 11. 7. 2017 | [§ 49](../03-prva-cast-stvrta-hlava-zlozenie-sudu.md#jud-sk-49) | [PDF](https://www.nsud.sk/data/att/4c8/570260.0a1891.pdf#page=8) |
+| NS SR | [1Obdo/41/2019](NS-SR-1Obdo-41-2019.md) | 10. 12. 2020 | [§ 80](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-80) | [PDF](https://www.nsud.sk/data/att/4d7/638388.1b1127.pdf#page=7) |
+| NS SR | [2Cdo/80/2019](NS-SR-2Cdo-80-2019.md) | 30. 1. 2020 | [§ 124](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-124) | [PDF](https://www.nsud.sk/data/att/f50/639177.af2b1d.pdf#page=3) |
+| NS SR | [1Obo/19/2017](NS-SR-1Obo-19-2017.md) | 30. 1. 2018 | [§ 125](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-125) | [PDF](https://www.nsud.sk/data/att/c23/645977.bb40fc.pdf#page=2) |
+| NS SR | [2Obdo/60/2019](NS-SR-2Obdo-60-2019.md) | 27. 5. 2020 | [§ 149](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-149) | [PDF](https://www.nsud.sk/data/att/14f/512737.1d75d6.pdf#page=7) |
+| NS SR | [7Cdo/540/2014](NS-SR-7Cdo-540-2014.md) | 23. 2. 2017 | [§ 160](../07-druha-cast-prva-druha-hlava.md#jud-sk-160) | [PDF](https://www.nsud.sk/data/att/fe2/652274.3d1070.pdf#page=4) |
+| NS SR | [3Obdo/57/2020](NS-SR-3Obdo-57-2020.md) | 29. 9. 2020 | [§ 183](../08-druha-cast-tretia-hlava-pojednavanie.md#jud-sk-183) | [PDF](https://www.nsud.sk/data/att/753/509051.9c7649.pdf#page=6) |
+| NS SR | [7Cdo/134/2017](NS-SR-7Cdo-134-2017.md) | 27. 8. 2018 | [§ 232](../10-druha-cast-piata-hlava-rozhodnutia.md#jud-sk-232) | [PDF](https://www.nsud.sk/data/att/8ec/539643.c517be.pdf#page=5) |
+| NS SR | [5Obdo/60/2020](NS-SR-5Obdo-60-2020.md) | 25. 3. 2021 | [§ 257](../11-druha-cast-siesta-hlava-trovy.md#jud-sk-257) | [PDF](https://www.nsud.sk/data/att/a9c/503878.327867.pdf#page=7) |
+| NS SR | [3Cdo/36/2018](NS-SR-3Cdo-36-2018.md) | 13. 2. 2019 | [§ 295](../13-tretia-cast-druha-hlava-slabsia-strana.md#jud-sk-295) | [PDF](https://www.nsud.sk/data/att/427/682335.43356a.pdf#page=4) |
+| NS SR | [3Cdo/234/2018](NS-SR-3Cdo-234-2018.md) | 25. 4. 2019 | [§ 319](../13-tretia-cast-druha-hlava-slabsia-strana.md#jud-sk-319) | [PDF](https://www.nsud.sk/data/att/872/525289.fb3a70.pdf#page=4) |
+| NS SR | [6Cdo/119/2018](NS-SR-6Cdo-119-2018.md) | 26. 6. 2019 | [§ 365](../15a-stvrta-cast-prva-hlava-odvolanie-a.md#jud-sk-365) | [PDF](https://www.nsud.sk/data/att/309/523247.78924a.pdf#page=3) |
+| NS SR | [6Cdo/174/2017](NS-SR-6Cdo-174-2017.md) | 30. 8. 2018 | [§ 366](../15a-stvrta-cast-prva-hlava-odvolanie-a.md#jud-sk-366) | [PDF](https://www.nsud.sk/data/att/a5f/539470.ad96a5.pdf#page=3) |
+| NS SR | [4Cdo/186/2019](NS-SR-4Cdo-186-2019.md) | 25. 9. 2019 | [§ 379](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-379) | [PDF](https://www.nsud.sk/data/att/f34/643646.131f9d.pdf#page=4) |
+| NS SR | [2Obdo/92/2020](NS-SR-2Obdo-92-2020.md) | 28. 12. 2020 | [§ 384](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-384) | [PDF](https://www.nsud.sk/data/att/292/506028.510028.pdf#page=8) |
+| NS SR | [4Cdo/23/2019](NS-SR-4Cdo-23-2019.md) | 27. 6. 2019 | [§ 386](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-386) | [PDF](https://www.nsud.sk/data/att/b4e/639565.b74df8.pdf#page=5) |
+| NS SR | [1Obo/4/2018](NS-SR-1Obo-4-2018.md) | 17. 7. 2018 | [§ 391](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-391) | [PDF](https://www.nsud.sk/data/att/f94/542692.3812b3.pdf#page=9) |
+| NS SR | [1Obdo/56/2018](NS-SR-1Obdo-56-2018.md) | 10. 7. 2019 | [§ 419](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-419) | [PDF](https://www.nsud.sk/data/att/84e/522772.5e38c0.pdf#page=5) |
 | NS SR | [8Cdo/203/2020](NS-SR-8Cdo-203-2020.md) | 27. 5. 2021 | [§ 420 písm. d)](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-420), [§ 421 ods. 1 písm. a)](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-421), [§ 432 ods. 2](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-432) | [PDF](https://www.nsud.sk/data/att/b92/502374.a899d8.pdf) |
+| NS SR | [7Cdo/13/2020](NS-SR-7Cdo-13-2020.md) | 24. 2. 2021 | [§ 420](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-420) | [PDF](https://www.nsud.sk/data/att/624/504579.f2ad3b.pdf#page=5) |
 | NS SR | [7Cdo/80/2021](NS-SR-7Cdo-80-2021.md) | 30. 6. 2021 | [§ 421 ods. 1 písm. b)](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-421) | [PDF](https://www.nsud.sk/data/att/b39/501444.6921fd.pdf) |
 | NS SR | [3Cdo/18/2020](NS-SR-3Cdo-18-2020.md) | 27. 5. 2021 | [§ 421 ods. 1 písm. b)](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-421) | [PDF](https://www.nsud.sk/data/att/f50/502358.2498c5.pdf) |
+| NS SR | [5Cdo/145/2019](NS-SR-5Cdo-145-2019.md) | 31. 3. 2021 | [§ 421](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-421) | [PDF](https://www.nsud.sk/data/att/4a2/503648.ec1bb7.pdf#page=12) |
+| NS SR | [8Cdo/75/2020](NS-SR-8Cdo-75-2020.md) | 18. 6. 2020 | [§ 424](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-424) | [PDF](https://www.nsud.sk/data/att/b3f/638823.c2d4b4.pdf#page=3) |
+| NS SR | [9Cdo/131/2021](NS-SR-9Cdo-131-2021.md) | 26. 5. 2021 | [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429) | [PDF](https://www.nsud.sk/data/att/bb1/502127.5e935a.pdf#page=2) |
+| NS SR | [1Cdo/91/2017](NS-SR-1Cdo-91-2017.md) | 18. 12. 2018 | [§ 433](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-433) | [PDF](https://www.nsud.sk/data/att/b74/532571.7f4b6f.pdf#page=3) |
+| NS SR | [8Cdo/159/2020](NS-SR-8Cdo-159-2020.md) | 17. 9. 2020 | [§ 435](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-435) | [PDF](https://www.nsud.sk/data/att/817/509406.a7c870.pdf#page=3) |
+| NS SR | [4Cdo/243/2019](NS-SR-4Cdo-243-2019.md) | 16. 12. 2020 | [§ 442](../17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md#jud-sk-442) | [PDF](https://www.nsud.sk/data/att/3f1/506138.8931e4.pdf#page=9) |

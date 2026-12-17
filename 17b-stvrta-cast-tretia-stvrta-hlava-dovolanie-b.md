@@ -38,6 +38,13 @@ Táto zásada zodpovedá kasačnej i revíznej povahe dovolacieho prieskumu — 
 >
 > *Dovolací súd je viazaný skutkovým stavom tak, ako ho zistil odvolací súd.*
 
+<a name="jud-sk-442"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 442**
+
+- *NS SR* [4Cdo/243/2019](https://www.nsud.sk/data/att/3f1/506138.8931e4.pdf#page=9) — 16. 12. 2020, bod 36 · § 442 · [karta rozhodnutia](judikatura/NS-SR-4Cdo-243-2019.md)
+  > „Pri hodnotení dôkazov nemožno odvolaciemu súdu vyčítať pochybenia, keďže dovolací súd nie je oprávnený prehodnocovať vykonané dôkazy - porov. ustanovenie § 442 C.s.p., v zmysle ktorého dovolací súd je viazaný skutkovým stavom tak, ako ho zistil odvolací súd.“
+
 **Výklad:**
 
 Dovolací súd nie je súdom skutkovým, ale výlučne právnym. Skutkový stav zistený odvolacím súdom (ktorý ho spravidla prevzal alebo doplnil oproti súdu prvej inštancie) je pre dovolací súd záväzný a dovolací súd ho nemôže sám revidovať, dopĺňať dokazovaním ani inak meniť.

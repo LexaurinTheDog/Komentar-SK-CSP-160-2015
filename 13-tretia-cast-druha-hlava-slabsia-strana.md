@@ -98,6 +98,13 @@ Zákaz sa vzťahuje len na pozíciu spotrebiteľa ako žalovaného – ak je spo
 >
 > *Súd môže vykonať aj tie dôkazy, ktoré spotrebiteľ nenavrhol, ak je to nevyhnutné pre rozhodnutie vo veci. Súd aj bez návrhu obstará alebo zabezpečí taký dôkaz.*
 
+<a name="jud-sk-295"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 295**
+
+- *NS SR* [3Cdo/36/2018](https://www.nsud.sk/data/att/427/682335.43356a.pdf#page=4) — 13. 2. 2019, bod 16 · § 295 · [karta rozhodnutia](judikatura/NS-SR-3Cdo-36-2018.md)
+  > „Skutočnosť, že súd môže v spotrebiteľských sporoch vykonať aj taký dôkaz, ktorý spotrebiteľ nenavrhoval (§ 295 CSP), neznamená zároveň povinnosť súdu vykonať každý spotrebiteľom navrhnutý dôkaz.“
+
 **Výklad:**
 
 Ustanovenie prelamuje prejednaciu zásadu v prospech vyšetrovacej aktivity súdu. Súd môže z vlastnej iniciatívy vykonať aj dôkaz, ktorý spotrebiteľ nenavrhol, ak je to nevyhnutné pre rozhodnutie – reaguje sa tým na skutočnosť, že spotrebiteľ často nemá odborné znalosti na posúdenie relevancie dôkazov, najmä pri neprijateľnosti zmluvných podmienok.
@@ -333,6 +340,13 @@ Ustanovenie je obsahovo zhodné s § 292 a § 309, adresátom poučenia je tu za
 > **§ 319**
 >
 > *Súd môže vykonať aj tie dôkazy, ktoré zamestnanec nenavrhol, ak je to nevyhnutné pre rozhodnutie vo veci. Súd aj bez návrhu obstará alebo zabezpečí taký dôkaz; na tento účel je zamestnávateľ povinný poskytnúť súčinnosť, ak to možno od neho spravodlivo žiadať.*
+
+<a name="jud-sk-319"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 319**
+
+- *NS SR* [3Cdo/234/2018](https://www.nsud.sk/data/att/872/525289.fb3a70.pdf#page=4) — 25. 4. 2019, bod 12 · § 319 · [karta rozhodnutia](judikatura/NS-SR-3Cdo-234-2018.md)
+  > „I keď súd môže v individuálnych zamestnaneckých sporoch vykonať aj taký dôkaz, ktorý zamestnanec nenavrhoval (§ 319 CSP), neznamená to zároveň povinnosť súdu vykonať každý zamestnancom navrhnutý dôkaz.“
 
 **Výklad:**
 
