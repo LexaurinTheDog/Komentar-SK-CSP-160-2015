@@ -36,6 +36,13 @@ Konkrétne dôvody prípustnosti dovolania sú upravené v nasledujúcich ustano
 >
 > f) súd nesprávnym procesným postupom znemožnil strane, aby uskutočňovala jej patriace procesné práva v takej miere, že došlo k porušeniu práva na spravodlivý proces.
 
+<a name="jud-sk-420"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 420**
+
+- *NS SR* [8Cdo/203/2020](https://www.nsud.sk/data/att/b92/502374.a899d8.pdf#page=6) — 27. 5. 2021, bod 13 · § 420 písm. d) · [karta rozhodnutia](judikatura/NS-SR-8Cdo-203-2020.md)
+  > „totožnosť subjektov v pomere k veci už právoplatne rozhodnutej a totožnosť samotnej veci“
+
 **Výklad:**
 
 Toto ustanovenie upravuje tzv. zmätočnostné dôvody prípustnosti dovolania — ide o taxatívny výpočet najzávažnejších procesných vád, ktoré bez ohľadu na hodnotu sporu alebo povahu veci zakladajú prípustnosť dovolania proti rozhodnutiu odvolacieho súdu vo veci samej alebo rozhodnutiu, ktorým sa konanie končí. Spoločným znakom všetkých vád je, že spochybňujú samotnú legitimitu konania alebo jeho výsledku natoľko závažným spôsobom, že ich náprava musí byť možná bez ohľadu na inak platné obmedzenia prípustnosti dovolania.
@@ -59,6 +66,19 @@ Dovolací dôvod zodpovedajúci tejto prípustnosti je upravený v § 431 — do
 > c) je dovolacím súdom rozhodovaná rozdielne.
 >
 > (2) Dovolanie v prípadoch uvedených v odseku 1 nie je prípustné, ak odvolací súd rozhodol o odvolaní proti uzneseniu podľa § 357 písm. a) až n).
+
+<a name="jud-sk-421"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 421**
+
+- *NS SR* [8Cdo/203/2020](https://www.nsud.sk/data/att/b92/502374.a899d8.pdf#page=8) — 27. 5. 2021, bod 27 · § 421 ods. 1 písm. a) · [karta rozhodnutia](judikatura/NS-SR-8Cdo-203-2020.md)
+  > „Predovšetkým musí ísť o otázku právnu (teda v žiadnom prípade nie o skutkovú otázku), od vyriešenia ktorej záviselo rozhodnutie odvolacieho súdu.“
+
+- *NS SR* [7Cdo/80/2021](https://www.nsud.sk/data/att/b39/501444.6921fd.pdf#page=3) — 30. 6. 2021, bod 9 · § 421 ods. 1 písm. b) · [karta rozhodnutia](judikatura/NS-SR-7Cdo-80-2021.md)
+  > „Predovšetkým musí ísť o otázku právnu (nie skutkovú) hmotnoprávnej alebo procesnoprávnej povahy, ktorú odvolací súd riešil a na jej riešení založil svoje rozhodnutie.“
+
+- *NS SR* [3Cdo/18/2020](https://www.nsud.sk/data/att/f50/502358.2498c5.pdf#page=3) — 27. 5. 2021, bod 12 · § 421 ods. 1 písm. b) · [karta rozhodnutia](judikatura/NS-SR-3Cdo-18-2020.md)
+  > „teda mimo akúkoľvek pochybnosť len o proces hodnotenia dôkazov“
 
 **Výklad:**
 
@@ -203,6 +223,13 @@ Obdobné pravidlo časového obmedzenia zákon uplatňuje aj vo vzťahu k zmene 
 > (1) Dovolanie prípustné podľa § 421 možno odôvodniť iba tým, že rozhodnutie spočíva v nesprávnom právnom posúdení veci.
 >
 > (2) Dovolací dôvod sa vymedzí tak, že dovolateľ uvedie právne posúdenie veci, ktoré pokladá za nesprávne, a uvedie, v čom spočíva nesprávnosť tohto právneho posúdenia.
+
+<a name="jud-sk-432"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 432**
+
+- *NS SR* [8Cdo/203/2020](https://www.nsud.sk/data/att/b92/502374.a899d8.pdf#page=9) — 27. 5. 2021, bod 30 · § 432 ods. 2 · [karta rozhodnutia](judikatura/NS-SR-8Cdo-203-2020.md)
+  > „dovolateľ je povinný dovolací dôvod vymedziť nesprávnym právnym posúdením takej právnej otázky, od ktorej záviselo rozhodnutie odvolacieho súdu“
 
 **Výklad:**
 

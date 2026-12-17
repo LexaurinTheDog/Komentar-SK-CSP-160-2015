@@ -21,3 +21,7 @@
 - [17a-stvrta-cast-tretia-hlava-dovolanie-a.md](17a-stvrta-cast-tretia-hlava-dovolanie-a.md) — Štvrtá časť, Tretia hlava — Dovolanie, I. (§ 419 – § 439)
 - [17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md](17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md) — Štvrtá časť, Tretia a Štvrtá hlava — Dovolanie, II., Dovolanie generálneho prokurátora (§ 440 – § 465)
 - [18-piata-cast-zaverecne-ustanovenia.md](18-piata-cast-zaverecne-ustanovenia.md) — Piata časť — Spoločné, prechodné a záverečné ustanovenia (§ 466 – § 474)
+
+## Judikatúra
+
+[Pilotný výber rozhodnutí k § 420, § 421 a § 432 CSP](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených Najvyšším súdom SR.

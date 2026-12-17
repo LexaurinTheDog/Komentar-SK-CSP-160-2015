@@ -10,8 +10,12 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Necituje konkrétnu súdnu judikatúru v základnej verzii — tá bude doplnená v samostatnej neskoršej fáze, analogicky k sesterským komentárom [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015) a [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001).
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy.
 
 ## Licencia
 
 Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti.
+
+## Judikatúra
+
+[Pilotný výber rozhodnutí k § 420, § 421 a § 432 CSP](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených Najvyšším súdom SR.
