@@ -1,5 +1,7 @@
 # Judikatúra citovaná v komentári k CSP
 
+## Najvyšší súd SR
+
 Počet rozhodnutí **30** · Počet citácií **32** · Počet ustanovení **28**
 
 Úryvky z odôvodnení sme 17. 12. 2026 porovnali s miestnym archívom, otvorenými údajmi a PDF Najvyššieho súdu SR. Ide o výber z odôvodnení, nie o oficiálne právne vety. Pri použití rozhodnutia treba zohľadniť skutkové okolnosti, rozhodné znenie predpisu a neskoršiu judikatúru.
@@ -36,3 +38,17 @@ Počet rozhodnutí **30** · Počet citácií **32** · Počet ustanovení **28*
 | NS SR | [1Cdo/91/2017](NS-SR-1Cdo-91-2017.md) | 18. 12. 2018 | [§ 433](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-433) | [PDF](https://www.nsud.sk/data/att/b74/532571.7f4b6f.pdf#page=3) |
 | NS SR | [8Cdo/159/2020](NS-SR-8Cdo-159-2020.md) | 17. 9. 2020 | [§ 435](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-435) | [PDF](https://www.nsud.sk/data/att/817/509406.a7c870.pdf#page=3) |
 | NS SR | [4Cdo/243/2019](NS-SR-4Cdo-243-2019.md) | 16. 12. 2020 | [§ 442](../17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md#jud-sk-442) | [PDF](https://www.nsud.sk/data/att/3f1/506138.8931e4.pdf#page=9) |
+
+## Ústavný súd SR
+
+Výber citácií z odôvodnení. Pri použití rozhodnutia treba overiť rozhodné znenie predpisu a okolnosti veci.
+
+| Ustanovenie | Spisová značka | Dátum | Zdroj |
+|---|---|---|---|
+| [§ 125](../06-prva-cast-osma-hlava-ukony-stran.md#jud-us-113d589f-bc24-4089-b5a0-29c05fbac3ff) | [III. ÚS 456/2025](US-SR-2025-3.US.456.2025.2.md) | 2025-10-21 | [bod 7, s. 3](https://www.ustavnysud.sk/docDownload/113d589f-bc24-4089-b5a0-29c05fbac3ff#page=3) |
+| [§ 162](../07-druha-cast-prva-druha-hlava.md#jud-us-f89180d5-c252-4db9-82b1-9f39f0f57197) | [III. ÚS 355/2022](US-SR-2022-3.US.355.2022.1.md) | 2022-06-23 | [bod 8, s. 3](https://www.ustavnysud.sk/docDownload/f89180d5-c252-4db9-82b1-9f39f0f57197#page=3) |
+| [§ 273](../12-tretia-cast-prva-hlava-skratene-konania.md#jud-us-5a4ae8a3-e701-45f9-9b34-c32d6e1b5e0a) | [IV. ÚS 11/2026](US-SR-2026-4.US.11.2026.1.md) | 2026-01-13 | [bod 14, s. 3](https://www.ustavnysud.sk/docDownload/5a4ae8a3-e701-45f9-9b34-c32d6e1b5e0a#page=3) |
+| [§ 278](../12-tretia-cast-prva-hlava-skratene-konania.md#jud-us-4ed20356-72fa-4a0b-bb72-714df7fcb569) | [II. ÚS 641/2025](US-SR-2026-2.US.641.2025.1.md) | 2026-12-02 | [bod 21, s. 5](https://www.ustavnysud.sk/docDownload/4ed20356-72fa-4a0b-bb72-714df7fcb569#page=5) |
+| [§ 334](../14-tretia-cast-tretia-stvrta-hlava-neodkladne-opatrenia.md#jud-us-2c82f612-fcd6-486d-9cea-bd557882dbde) | [III. ÚS 674/2025](US-SR-2026-3.US.674.2025.1.md) | 2026-01-15 | [bod 12, s. 4](https://www.ustavnysud.sk/docDownload/2c82f612-fcd6-486d-9cea-bd557882dbde#page=4) |
+| [§ 390](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-us-cf34e052-e610-4fac-be2e-d15ef18833bc) | [I. ÚS 211/2023](US-SR-2024-1.US.211.2023.1.md) | 2024-11-20 | [bod 40, s. 9](https://www.ustavnysud.sk/docDownload/cf34e052-e610-4fac-be2e-d15ef18833bc#page=9) |
+| [§ 420](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-us-f215c932-064e-459a-8610-764021b60576) | [III. ÚS 643/2025](US-SR-2025-3.US.643.2025.1.md) | 2025-11-05 | [bod 18, s. 5](https://www.ustavnysud.sk/docDownload/f215c932-064e-459a-8610-764021b60576#page=5) |

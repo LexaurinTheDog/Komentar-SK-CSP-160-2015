@@ -311,6 +311,11 @@ Odsek 2 upravuje osobitný prípad previazaný s dôvodmi dovolania podľa § 36
 >
 > *b) odvolací súd koná a rozhoduje o odvolaní proti novému rozhodnutiu súdu prvej inštancie.*
 
+**Judikatúra ÚS SR — § 390**
+
+- <a name="jud-us-cf34e052-e610-4fac-be2e-d15ef18833bc"></a>*ÚS SR* [I. ÚS 211/2023](https://www.ustavnysud.sk/docDownload/cf34e052-e610-4fac-be2e-d15ef18833bc#page=9) — 2024-11-20, bod 40, s. 9 · [karta rozhodnutia](judikatura/US-SR-2024-1.US.211.2023.1.md)
+  > „Účelom § 390 CSP je zrýchlenie konania rozhodnutím v merite veci a skrátenie celkovej dĺžky súdneho konania.“
+
 **Výklad:**
 
 Ustanovenie upravuje výnimočnú situáciu, keď namiesto zrušenia rozhodnutia a vrátenia veci súdu prvej inštancie (§ 391) rozhodne vo veci samej priamo odvolací súd. Ide o kumulatívne splnenie dvoch podmienok — po prvé, rozhodnutie súdu prvej inštancie v tej istej veci už bolo raz odvolacím súdom zrušené a vec bola vrátená na ďalšie konanie a nové rozhodnutie, a po druhé, odvolací súd teraz koná a rozhoduje o odvolaní proti tomuto novému (druhému) rozhodnutiu súdu prvej inštancie.

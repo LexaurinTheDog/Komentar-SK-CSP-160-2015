@@ -135,6 +135,11 @@ Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu um
 >
 > *(3) O zamietnutí návrhu na prerušenie konania súd rozhodne spolu s rozhodnutím vo veci samej.*
 
+**Judikatúra ÚS SR — § 162**
+
+- <a name="jud-us-f89180d5-c252-4db9-82b1-9f39f0f57197"></a>*ÚS SR* [III. ÚS 355/2022](https://www.ustavnysud.sk/docDownload/f89180d5-c252-4db9-82b1-9f39f0f57197#page=3) — 2022-06-23, bod 8, s. 3 · [karta rozhodnutia](judikatura/US-SR-2022-3.US.355.2022.1.md)
+  > „Účelom § 162 ods. 1 písm. a) CSP nie je prieskum predchádzajúcich procesných rozhodnutí všeobecných súdov v konaní na ústavnom súde.“
+
 **Výklad:**
 
 Ustanovenie upravuje obligatórne dôvody prerušenia konania, teda situácie, v ktorých súd musí konanie prerušiť. Odsek 1 vymenúva tri dôvody. Prvým je existencia predbežnej otázky, o ktorej súd v danom konaní nie je oprávnený rozhodnúť (písmeno a). Druhým je záver súdu, že sú splnené podmienky na konanie o súlade právnych predpisov pred Ústavným súdom Slovenskej republiky — v tomto prípade súd zároveň podáva ústavnému súdu návrh na začatie konania o súlade právnych predpisov (písmeno b). Tretím dôvodom je podanie návrhu na začatie prejudiciálneho konania pred Súdnym dvorom Európskej únie, pričom uznesenie o takomto návrhu súd bezodkladne doručuje ministerstvu spravodlivosti (písmeno c).

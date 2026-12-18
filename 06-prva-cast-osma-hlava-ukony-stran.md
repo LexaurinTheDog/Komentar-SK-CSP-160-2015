@@ -62,6 +62,9 @@ Odsek 2 rieši osobitnú situáciu, keď podanie strany obsahuje aj hmotnoprávn
 - *NS SR* [1Obo/19/2017](https://www.nsud.sk/data/att/c23/645977.bb40fc.pdf#page=2) — 30. 1. 2018, bod 6 · § 125 · [karta rozhodnutia](judikatura/NS-SR-1Obo-19-2017.md)
   > „Pokiaľ ide o formu, v akej musí byť podanie urobené, aby vyvolalo zamýšľané právne účinky, ustanovenie § 125 ods. 1 CSP určuje, že podanie možno urobiť písomne, a to buď v listinnej podobe alebo v elektronickej podobe.“
 
+- <a name="jud-us-113d589f-bc24-4089-b5a0-29c05fbac3ff"></a>*ÚS SR* [III. ÚS 456/2025](https://www.ustavnysud.sk/docDownload/113d589f-bc24-4089-b5a0-29c05fbac3ff#page=3) — 2025-10-21, bod 7, s. 3 · [karta rozhodnutia](judikatura/US-SR-2025-3.US.456.2025.2.md)
+  > „Zmyslom a účelom § 125 ods. 2 CSP je záruka identifikácie podávateľa a podania.“
+
 **Výklad:**
 
 Zákon pripúšťa dve formy podania — listinnú a elektronickú, obe výlučne písomné (ústne podanie do zápisnice upravujú iné ustanovenia zákona mimo tejto hlavy). Elektronická forma podľa odseku 2 vyžaduje autorizáciu podľa osobitného predpisu (zákona o e-Governmente), aby malo podanie plnú procesnú relevanciu; ak podanie vo veci samej takto autorizované nie je, zákon poskytuje desaťdňovú dodatočnú lehotu na jeho zhojenie doručením v listinnej podobe alebo riadne autorizovanej elektronickej podobe.

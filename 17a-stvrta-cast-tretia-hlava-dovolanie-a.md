@@ -53,6 +53,9 @@ Konkrétne dôvody prípustnosti dovolania sú upravené v nasledujúcich ustano
 - *NS SR* [7Cdo/13/2020](https://www.nsud.sk/data/att/624/504579.f2ad3b.pdf#page=5) — 24. 2. 2021, bod 12 · § 420 · [karta rozhodnutia](judikatura/NS-SR-7Cdo-13-2020.md)
   > „Za vadu konania v zmysle § 420 písm. f/ CSP v žiadnom prípade nemožno považovať to, že odvolací súd neodôvodnil svoje rozhodnutie podľa predstáv strany sporu.“
 
+- <a name="jud-us-f215c932-064e-459a-8610-764021b60576"></a>*ÚS SR* [III. ÚS 643/2025](https://www.ustavnysud.sk/docDownload/f215c932-064e-459a-8610-764021b60576#page=5) — 2025-11-05, bod 18, s. 5 · [karta rozhodnutia](judikatura/US-SR-2025-3.US.643.2025.1.md)
+  > „Procesne ladený výrok uznesenia o dovolaní podľa § 420 písm. f) CSP preto bez ďalšieho neznamená rýdzo procesné vybavenie dovolania.“
+
 **Výklad:**
 
 Toto ustanovenie upravuje tzv. zmätočnostné dôvody prípustnosti dovolania — ide o taxatívny výpočet najzávažnejších procesných vád, ktoré bez ohľadu na hodnotu sporu alebo povahu veci zakladajú prípustnosť dovolania proti rozhodnutiu odvolacieho súdu vo veci samej alebo rozhodnutiu, ktorým sa konanie končí. Spoločným znakom všetkých vád je, že spochybňujú samotnú legitimitu konania alebo jeho výsledku natoľko závažným spôsobom, že ich náprava musí byť možná bez ohľadu na inak platné obmedzenia prípustnosti dovolania.

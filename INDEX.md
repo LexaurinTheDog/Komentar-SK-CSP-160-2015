@@ -24,4 +24,4 @@
 
 ## Judikatúra
 
-[Výber rozhodnutí Najvyššieho súdu SR](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených Najvyšším súdom SR.
+[Výber rozhodnutí Najvyššieho súdu SR a Ústavného súdu SR](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených oboma súdmi.
