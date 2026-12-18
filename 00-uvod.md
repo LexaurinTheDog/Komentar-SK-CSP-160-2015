@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **15. 7. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015) a [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **15. 7. 2026**). Základný výklad vznikol bez živej právnej databázy.
 
 ## Základné údaje
 
@@ -40,3 +40,7 @@ Doslovné znenie citované presne podľa zdroja bez skracovania a elíps; výkla
 ## Licencia
 
 Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text je © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti.
+
+## Judikatúra
+
+[Výber rozhodnutí Najvyššieho súdu SR a Ústavného súdu SR](judikatura/README.md) dopĺňa základný výklad. Zdrojom sú miestne kópie overené podľa rozhodnutí zverejnených oboma súdmi.

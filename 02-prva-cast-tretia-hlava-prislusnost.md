@@ -466,6 +466,13 @@ Ustanovenie rieši výnimočnú situáciu, keď síce existuje právomoc slovens
 >
 > *(4) Na opakované návrhy strán súd neprihliada.*
 
+<a name="jud-sk-39"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 39**
+
+- *NS SR* [8Ndc/13/2020](https://www.nsud.sk/data/att/0b7/509402.7bfd2a.pdf#page=2) — 17. 9. 2020, bod 5 · § 39 · [karta rozhodnutia](judikatura/NS-SR-8Ndc-13-2020.md)
+  > „Predpokladom prikázania veci z dôvodu vhodnosti podľa ustanovenia § 39 ods. 2 C. s. p. je existencia okolností, ktoré umožňujú hospodárnejšie a rýchlejšie prejednanie veci.“
+
 **Výklad:**
 
 Prikázanie sporu inému súdu je výnimkou zo zásady, že konanie prebieha na súde určenom podľa pravidiel príslušnosti (§ 36 ods. 1) — umožňuje delegáciu veci na iný súd tej istej inštancie z dôvodov, ktoré nesúvisia s nesprávnosťou pôvodne určenej príslušnosti, ale s prekážkami jej faktického výkonu alebo s praktickou vhodnosťou.

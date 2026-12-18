@@ -285,6 +285,13 @@ Ustanovenie predstavuje výnimku zo zásadnej nezmeniteľnosti právoplatného r
 > *(3) Lehota na plnenie je tri dni a plynie od právoplatnosti rozsudku. Súd môže v odôvodnených prípadoch určiť dlhšiu lehotu.*
 > *(4) Ak súd uložil povinnosť plniť opakujúce sa a v budúcnosti splatné dávky a splátky, vykonateľnosť týchto dávok a splátok sa spravuje poradím ich splatnosti, ak súd nerozhodne inak; súd môže rozhodnúť, že omeškanie s plnením jednej dávky alebo splátky má za následok splatnosť celého plnenia.*
 
+<a name="jud-sk-232"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 232**
+
+- *NS SR* [7Cdo/134/2017](https://www.nsud.sk/data/att/8ec/539643.c517be.pdf#page=5) — 27. 8. 2018, bod 20 · § 232 · [karta rozhodnutia](judikatura/NS-SR-7Cdo-134-2017.md)
+  > „Rozhodnutie o trovách konania priznávajúce ich náhradu musí byť totiž vykonateľné (§ 232 ods. 1 C. s. p.).“
+
 **Výklad:**
 
 Vykonateľnosť je legálne definovaná ako vlastnosť rozhodnutia ukladajúceho povinnosť plniť, ktorá umožňuje jeho priame vynútenie zákonnými prostriedkami (typicky exekúciou). Štandardne nastáva márnym uplynutím lehoty na plnenie, ktorá je zákonom stanovená na tri dni a plynie od právoplatnosti rozsudku; súd ju však môže v odôvodnených prípadoch predĺžiť.

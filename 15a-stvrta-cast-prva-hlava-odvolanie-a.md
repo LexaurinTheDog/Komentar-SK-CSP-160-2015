@@ -202,6 +202,13 @@ Pravidlo sa týka výlučne rozsahu napadnutia (teda toho, ktoré výroky alebo 
 >
 > *(3) Odvolacie dôvody a dôkazy na ich preukázanie možno meniť a dopĺňať len do uplynutia lehoty na podanie odvolania.*
 
+<a name="jud-sk-365"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 365**
+
+- *NS SR* [6Cdo/119/2018](https://www.nsud.sk/data/att/309/523247.78924a.pdf#page=3) — 26. 6. 2019, bod 15 · § 365 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-119-2018.md)
+  > „Neprípustnosť odstránenia vady odvolania z vlastnej iniciatívy nemožno vyvodiť ani z § 365 ods. 3 C. s. p., pretože, ako už bolo uvedené, toto ustanovenie na procesnú situáciu vadného odvolania nedopadá.“
+
 **Výklad:**
 
 Ustanovenie taxatívne vymedzuje okruh dôvodov, o ktoré možno odvolanie oprieť, čím sa civilný sporový poriadok prikláňa k tzv. neúplnej apelácii — odvolací súd nepreskúmava rozhodnutie automaticky z akéhokoľvek hľadiska, ale len v medziach uplatnených, zákonom predpokladaných dôvodov. Dôvody možno rozdeliť do troch skupín: procesné vady (písm. a) až d), zásady spravodlivého procesu, vylúčenie sudcu, iné vady konania), vady dokazovania a skutkových zistení (písm. e) až g) a nesprávne právne posúdenie veci (písm. h).
@@ -222,6 +229,13 @@ Odsek 3, obdobne ako § 364, časovo obmedzuje možnosť meniť a dopĺňať odv
 > *b) sa týkajú vylúčenia sudcu alebo nesprávneho obsadenia súdu,*
 > *c) má byť nimi preukázané, že v konaní došlo k vadám, ktoré mohli mať za následok nesprávne rozhodnutie vo veci alebo*
 > *d) ich odvolateľ bez svojej viny nemohol uplatniť v konaní pred súdom prvej inštancie.*
+
+<a name="jud-sk-366"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 366**
+
+- *NS SR* [6Cdo/174/2017](https://www.nsud.sk/data/att/a5f/539470.ad96a5.pdf#page=3) — 30. 8. 2018, bod 12 · § 366 · [karta rozhodnutia](judikatura/NS-SR-6Cdo-174-2017.md)
+  > „Pokiaľ ide o predloženú identifikáciu parciel, dovolací súd uvádza, že tzv. novoty nie sú v odvolacom konaní, až na výnimky ustanovené § 366 C. s. p., prípustné.“
 
 **Výklad:**
 

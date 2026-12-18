@@ -80,6 +80,13 @@ Toto pravidlo úzko nadväzuje na § 156, keďže presné určenie okamihu zača
 >
 > *b) strana zastúpená advokátom, právnickou osobou založenou alebo zriadenou na ochranu spotrebiteľa, odborovou organizáciou alebo fyzickou osobu, ktorá má vysokoškolské právnické vzdelanie druhého stupňa.*
 
+<a name="jud-sk-160"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 160**
+
+- *NS SR* [7Cdo/540/2014](https://www.nsud.sk/data/att/fe2/652274.3d1070.pdf#page=4) — 23. 2. 2017, bod 16 · § 160 · [karta rozhodnutia](judikatura/NS-SR-7Cdo-540-2014.md)
+  > „Tiež je potrebné uviesť, že poučenie o odstraňovaní vád podania možno zahrnúť pod poučovaciu povinnosť súdu o procesných právach a povinnostiach, ktoré súd poskytuje stranám v zmysle § 160 ods. 1 CSP.“
+
 **Výklad:**
 
 Ustanovenie zakotvuje všeobecnú poučovaciu povinnosť súdu voči stranám konania. Odsek 1 vymedzuje jej základný rozsah — súd poučuje strany o ich procesných právach a povinnostiach, ale iba v rozsahu, ktorý zákon výslovne ustanovuje; nejde teda o neobmedzenú poradenskú povinnosť súdu, ale o poučenia viazané na konkrétne zákonné ustanovenia.
@@ -127,6 +134,11 @@ Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu um
 > *(2) Súd konanie preruší aj bez návrhu; v takom prípade pred vydaním uznesenia o prerušení konania upovedomí strany a dá im možnosť vyjadriť sa k dôvodom prerušenia konania.*
 >
 > *(3) O zamietnutí návrhu na prerušenie konania súd rozhodne spolu s rozhodnutím vo veci samej.*
+
+**Judikatúra ÚS SR — § 162**
+
+- <a name="jud-us-f89180d5-c252-4db9-82b1-9f39f0f57197"></a>*ÚS SR* [III. ÚS 355/2022](https://www.ustavnysud.sk/docDownload/f89180d5-c252-4db9-82b1-9f39f0f57197#page=3) — 2022-06-23, bod 8, s. 3 · [karta rozhodnutia](judikatura/US-SR-2022-3.US.355.2022.1.md)
+  > „Účelom § 162 ods. 1 písm. a) CSP nie je prieskum predchádzajúcich procesných rozhodnutí všeobecných súdov v konaní na ústavnom súde.“
 
 **Výklad:**
 
