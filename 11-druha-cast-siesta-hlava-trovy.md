@@ -112,6 +112,13 @@ Spoločným menovateľom oboch odsekov je, že ťažisko rozhodovania o náhrade
 >
 > Výnimočne súd neprizná náhradu trov konania, ak existujú dôvody hodné osobitného zreteľa.
 
+<a name="jud-sk-257"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 257**
+
+- *NS SR* [5Obdo/60/2020](https://www.nsud.sk/data/att/a9c/503878.327867.pdf#page=7) — 25. 3. 2021, bod 30 · § 257 · [karta rozhodnutia](judikatura/NS-SR-5Obdo-60-2020.md)
+  > „Ustanovenie § 257 CSP preto nie je možné vykladať tak, že je naň možné prihliadnuť kedykoľvek bez zreteľa na základné zásady rozhodovania o trovách konania.“
+
 **Výklad:**
 
 Ustanovenie predstavuje moderačné (zmierňovacie) oprávnenie súdu, ktoré mu umožňuje odchýliť sa od inak striktných pravidiel náhrady trov konania podľa úspechu vo veci alebo procesného zavinenia (§ 255 a § 256), pokiaľ by ich mechanické uplatnenie viedlo v konkrétnom prípade k neprimeranému alebo nespravodlivému výsledku.

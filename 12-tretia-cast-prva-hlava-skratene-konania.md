@@ -140,6 +140,11 @@ Ide o subsidiárnu (podpornú) normu — na konanie o európskom platobnom rozka
 > *b) v uznesení podľa písmena a) poučil žalovaného o následkoch nesplnenia takto uloženej povinnosti vrátane možnosti vydania rozsudku pre zmeškanie a*
 > *c) doručil uznesenie podľa písmena a) žalovanému do vlastných rúk.*
 
+**Judikatúra ÚS SR — § 273**
+
+- <a name="jud-us-5a4ae8a3-e701-45f9-9b34-c32d6e1b5e0a"></a>*ÚS SR* [IV. ÚS 11/2026](https://www.ustavnysud.sk/docDownload/5a4ae8a3-e701-45f9-9b34-c32d6e1b5e0a#page=3) — 2026-01-13, bod 14, s. 3 · [karta rozhodnutia](judikatura/US-SR-2026-4.US.11.2026.1.md)
+  > „V tejto súvislosti je potrebné zdôrazniť, že účelom inštitútu rozsudku pre zmeškanie podľa § 273 CSP je urýchlenie sporového konania.“
+
 **Výklad:**
 
 Toto ustanovenie upravuje rozsudok pre zmeškanie vydaný bez pojednávania, teda v tzv. „písomnej" fáze konania (koncentrácia konania). Predpokladom je kumulatívne splnenie troch podmienok: súd uznesením uložil žalovanému povinnosť písomne sa vyjadriť k žalobe s uvedením rozhodujúcich skutočností, pripojením listín a označením dôkazov; žalovaný v tomto uznesení bol poučený o následkoch nesplnenia vrátane možnosti vydania rozsudku pre zmeškanie; a uznesenie mu bolo doručené do vlastných rúk. Ak žalovaný túto povinnosť bez vážneho dôvodu nesplnil, súd môže (nie musí) žalobe vyhovieť rozsudkom pre zmeškanie bez toho, aby nariaďoval pojednávanie.
@@ -215,6 +220,11 @@ Lehota na podanie tohto návrhu je 15 dní odkedy sa žalovaný o rozsudku pre z
 > *Na pojednávaní môže súd rozhodnúť o žalobe podľa § 137 písm. a) na návrh žalovaného rozsudkom pre zmeškanie, ktorým žalobu zamietne, ak*
 > *a) sa žalobca nedostavil na pojednávanie vo veci, hoci bol naň riadne a včas predvolaný a v predvolaní na pojednávanie bol žalobca poučený o následku nedostavenia sa vrátane možnosti vydania rozsudku pre zmeškanie a*
 > *b) žalobca neospravedlnil svoju neprítomnosť včas a vážnymi okolnosťami.*
+
+**Judikatúra ÚS SR — § 278**
+
+- <a name="jud-us-4ed20356-72fa-4a0b-bb72-714df7fcb569"></a>*ÚS SR* [II. ÚS 641/2025](https://www.ustavnysud.sk/docDownload/4ed20356-72fa-4a0b-bb72-714df7fcb569#page=5) — 2026-12-02, bod 21, s. 5 · [karta rozhodnutia](judikatura/US-SR-2026-2.US.641.2025.1.md) · Historická citácia. Overte rozhodné znenie predpisu ([Slov-Lex ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2015/160/20260715.html#paragraf-278)).
+  > „Účelom § 278 CSP v znení účinnom v rozhodnom čase bolo sankcionovať procesnú pasivitu žalobcu stratou sporu vo forme zamietavého kontumačného rozsudku.“
 
 **Výklad:**
 

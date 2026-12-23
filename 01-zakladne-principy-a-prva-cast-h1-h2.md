@@ -28,6 +28,13 @@ Druhá časť vety — výhrada „ak taká právomoc nie je zákonom zverená i
 >
 > *(3) Ak sa spor na základe prihliadnutia na prípadné skutkové a právne osobitosti prípadu rozhodne inak, každý má právo na dôkladné a presvedčivé odôvodnenie tohto odklonu.*
 
+<a name="jud-sk-cl-2"></a>
+
+**Judikatúra (z miestnych zdrojov) — Čl. 2**
+
+- *NS SR* [5Cdo/148/2017](https://www.nsud.sk/data/att/a5b/639069.329c68.pdf#page=4) — 23. 4. 2020, bod 9.4 · Čl. 2 · [karta rozhodnutia](judikatura/NS-SR-5Cdo-148-2017.md)
+  > „Pokiaľ však ústavný súd vyslovil názor na riešenie tej-ktorej otázky ako jedna z najvyšších súdnych autorít (čl.2 ods.2 CSP), je potrebné aby dovolací súd k tejto skutočnosti pri rozhodovaní prihliadol.“
+
 **Výklad:**
 
 Čl. 2 zavádza legálnu definíciu právnej istoty, ktorá je v CSP kľúčovým interpretačným pojmom. Odsek 1 stanovuje požiadavku na spravodlivosť a účinnosť ochrany práv; odsek 2 túto požiadavku konkretizuje ako legitímne očakávanie strany, že jej spor bude rozhodnutý v súlade s ustálenou rozhodovacou praxou najvyšších súdnych autorít (t. j. najmä najvyššieho súdu, prípadne ústavného súdu), a ak taká prax neexistuje, aspoň očakávanie spravodlivého rozhodnutia.

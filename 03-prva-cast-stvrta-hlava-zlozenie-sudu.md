@@ -100,6 +100,13 @@ Odsek 4 ukladá veľkému senátu procesnú povinnosť vyžiadať si pred rozhod
 >
 > *(3) Dôvodom na vylúčenie sudcu nie sú okolnosti, ktoré spočívajú v procesnom postupe sudcu a v jeho rozhodovacej činnosti.*
 
+<a name="jud-sk-49"></a>
+
+**Judikatúra (z miestnych zdrojov) — § 49**
+
+- *NS SR* [3Obo/18/2017](https://www.nsud.sk/data/att/4c8/570260.0a1891.pdf#page=8) — 11. 7. 2017, bod 35 · § 49 · [karta rozhodnutia](judikatura/NS-SR-3Obo-18-2017.md)
+  > „Rozhodnutie možno považovať za vydané vylúčeným sudcom vtedy, ak napriek tomu, že sú dané dôvody vylúčenia uvedené v ustanovení § 49 ods. 1 a ods. 2 C. s. p. sudca vo veci rozhodoval.“
+
 **Výklad:**
 
 Ustanovenie definuje generálnu klauzulu vylúčenia sudcu pre zaujatosť. Kritériom nie je preukázaná skutočná zaujatosť, ale existencia odôvodnených pochybností o nezaujatosti sudcu vyplývajúcich z jeho pomeru k sporu, k stranám, ich zástupcom alebo osobám zúčastneným na konaní. Ide teda o objektivizovaný test — postačuje, že vzťah sudcu k veci alebo účastníkom je spôsobilý vzbudiť rozumné pochybnosti o jeho nestrannosti, bez ohľadu na to, či sudca subjektívne zaujatý skutočne je.

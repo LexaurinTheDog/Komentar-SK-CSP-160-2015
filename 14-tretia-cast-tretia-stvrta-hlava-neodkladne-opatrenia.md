@@ -183,6 +183,11 @@ Ak súd podľa § 330 ods. 1 časovo obmedzil trvanie neodkladného opatrenia, j
 >
 > *Súd na návrh neodkladné opatrenie zruší, ak odpadnú dôvody, pre ktoré bolo nariadené.*
 
+**Judikatúra ÚS SR — § 334**
+
+- <a name="jud-us-2c82f612-fcd6-486d-9cea-bd557882dbde"></a>*ÚS SR* [III. ÚS 674/2025](https://www.ustavnysud.sk/docDownload/2c82f612-fcd6-486d-9cea-bd557882dbde#page=4) — 2026-01-15, bod 12, s. 4 · [karta rozhodnutia](judikatura/US-SR-2026-3.US.674.2025.1.md)
+  > „Predpokladom pre zrušenie neodkladného opatrenia podľa § 334 CSP je odpadnutie dôvodov, pre ktoré bolo nariadené.“
+
 **Výklad:**
 
 Na rozdiel od zániku podľa § 333 tu ide o zrušenie rozhodnutím súdu, ktoré nastáva len na návrh (nie z úradnej moci) a len vtedy, ak odpadli dôvody, pre ktoré bolo opatrenie pôvodne nariadené — typicky ak pominula obava z ohrozenia exekúcie alebo potreba naďalej upravovať pomery strán. Návrh môže podať ktorákoľvek dotknutá strana.
