@@ -187,6 +187,15 @@ Veta druhá odseku 1 rieši osobitnú situáciu vydania opravného uznesenia —
 
 Odsek 2 zavádza pravidlo priazne pre dovolateľa — dovolanie je podané včas aj vtedy, ak bolo v zákonnej lehote podané omylom na príslušnom odvolacom alebo priamo na dovolacom súde namiesto súdu prvej inštancie. Ide o výnimku zo všeobecnej zásady viazanosti miesta podania, ktorá chráni dovolateľa pred stratou práva len z dôvodu formálneho pochybenia pri určení miestne (funkčne) príslušného súdu na podanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/218/2020](https://obcan.justice.sk/content/public/item/7b7ba84b-885f-4638-a427-2f708c85b138) — 28. 7. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Cdo-218-2020.md)
+  > „Je celkom zjavné, že oprava vykonaná opravným uznesením nič nezmenila na právach a povinnostiach sporových strán vo výroku opravovaného rozsudku odvolacieho súdu (resp. všetkých jeho ďalších častí, okrem záhlavia), ani na dôvodoch, pre ktoré bola žaloba ako celok zamietnutá a rozhodnuté o nároku na náhradu trov konania.“
+  >
+  > „Dovolací súd dospel k záveru, že vydaním opravného uznesenia, ktorým bolo dotknuté len záhlavie rozsudku odvolacieho súdu, nedošlo k aktivácii účinkov vyplývajúcich z ustanovenia § 427 CSP - teda k plynutiu novej dovolacej lehoty žalobcovi počítanej od doručenia opravného uznesenia.“
+  >
+  > „Opačný záver, podľa ktorého ak by pre právne relevantné uplatnenie tohto mimoriadneho opravného prostriedku pri zachovaní stanovenej dvojmesačnej dovolacej lehoty postačovalo len podanie akéhokoľvek blanketného, neúplného, nesprávneho alebo nezrozumiteľného dovolania a dovolateľ by mohol vady takéhoto dovolania účinne odstraňovať aj po uplynutí tejto lehoty (v podstate až do vydania rozhodnutia dovolacím súdom), je v rozpore s koncepciou prísneho režimu koncentrácie sporového konania, ktorá sa vzťahuje na inštitút dovolania upravený Civilným sporovým poriadkom (porov. § 430, § 434, § 427 ods. 1 v spojení s § 436 ods. 1 a contrario CSP), ako aj s ustanoveniami zákona vymedzujúcimi podmienky prípustnosti dovolania (§ 419 až § 435 CSP).“
+
 ### § 428 — Náležitosti dovolania
 
 > **§ 428**
@@ -198,6 +207,13 @@ Odsek 2 zavádza pravidlo priazne pre dovolateľa — dovolanie je podané včas
 Ustanovenie dopĺňa všeobecné náležitosti podania (upravené v ustanoveniach o podaniach vo všeobecnosti) o osobitné náležitosti, ktoré musí obsahovať dovolanie ako mimoriadny opravný prostriedok. Ide o štyri kumulatívne požadované náležitosti: označenie napadnutého rozhodnutia, vymedzenie rozsahu napadnutia (celý výrok alebo jeho časť), uvedenie dovolacích dôvodov (t. j. konkrétneho vymedzenia, prečo sa rozhodnutie považuje za nesprávne) a formulácia dovolacieho návrhu (petitu), čoho sa dovolateľ domáha.
 
 Riadne vymedzenie dovolacích dôvodov má osobitný význam vzhľadom na prísne požiadavky kladené na ich obsah v § 431 až § 433 — nedostatočné alebo formálne vymedzenie dôvodov môže viesť k vadám dovolania, ktoré je potrebné odstrániť postupom podľa § 436, prípadne k neúspechu dovolania vo veci samej.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/9/2024](https://obcan.justice.sk/content/public/item/8ca9d718-e88f-457d-af76-8df67adc9779) — 30. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-9-2024.md)
+  > „Z obsahu dovolania síce je možné vyvodiť, proti ktorému rozhodnutiu smeruje, v akom rozsahu sa toto rozhodnutie napáda a čo sa ním sleduje (dovolací petit), avšak dovolanie neobsahuje žiadne vymedzenie dovolacích dôvodov (§ 431 CSP až § 435 CSP).“
+  >
+  > „Dovolací súd už nevyzýva dovolateľa na doplnenie dovolania, ak neobsahuje náležitosti podľa § 428 CSP, ale dovolanie odmietne.“
 
 ### § 429 — Povinné zastúpenie advokátom
 
@@ -352,6 +368,15 @@ Odseky 3 a 4 upravujú kontradiktórnosť dovolacieho konania už v štádiu pre
 Ustanovenie rieši subsidiárnu aplikáciu procesných pravidiel na konanie pred dovolacím súdom. Odsek 1 zakotvuje princíp primeraného použitia ustanovení o konaní pred súdom prvej inštancie, pokiaľ hlava o dovolaní neustanovuje osobitnú úpravu — ide o legislatívno-technický spôsob, ktorým sa predchádza duplicite procesných pravidiel a zabezpečuje sa vnútorná koherencia zákona.
 
 Odsek 2 z tejto subsidiárnej aplikácie výslovne vylučuje ustanovenia o pristúpení subjektov, o zmene a späťvzatí žaloby a o vzájomnej žalobe. Vylúčenie zodpovedá povahe dovolacieho konania, ktoré je viazané na prieskum už právoplatne skončenej veci v rozsahu vymedzenom dovolaním a dovolacími dôvodmi — inštitúty smerujúce k zmene predmetu konania, okruhu strán alebo k uplatneniu nových nárokov (vzájomná žaloba) by boli s touto povahou dovolacieho konania nezlučiteľné.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/152/2018](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-152-2018.md)
+  > „Ustanovenia § 79 a § 80 CSP sú spoločne označené ako „Pristúpenie a zmena subjektov“; § 79 CSP je označený ako „Pristúpenie“, § 80 CSP je označený ako „Zmena“. Ustanovenie § 80 CSP, ktoré sa týka zmeny subjektov, nie je v § 438 ods. 2 CSP uvedené medzi ustanoveniami, ktoré v dovolacom konaní nemožno „primerane“ použiť. Podobne nebola ani podľa právnej úpravy účinnej do 30. júna 2016 (§ 243c O. s. p. v spojení s § 92 ods. 2 O. s. p.) vylúčená možnosť, aby v dovolacom konaní došlo k zmene účastníka (porovnaj uznesenie najvyššieho súdu z 11. októbra 2017 sp. zn. 3Cdo/90/2017).“
+- *NS SR* [6Cdo/73/2024](https://obcan.justice.sk/content/public/item/99c986c7-f334-4878-994f-e8ee84ab0b1d) — 20. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-73-2024.md)
+  > „Najvyšší súd však nie je funkčne príslušný na rozhodnutie o dovolaní strany sporu smerujúcemu proti rozhodnutiu súdu prvej inštancie a nie je tu ani iný príslušný súd, príp. iný orgán, ktorý by bol na prejednanie tohto mimoriadneho opravného prostriedku príslušný (a ktorému by tak bolo možné vec postúpiť).“
+  >
+  > „Vzhľadom k tomu, že nedostatok funkčnej príslušnosti súdu je neodstrániteľný nedostatok podmienky konania, najvyšší súd dovolacie konanie bez ďalšieho zastavil (§ 161 ods. 2 CSP v spojení s § 438 ods. 1 CSP).“
 
 ### § 439 — Viazanosť rozsahom dovolania
 

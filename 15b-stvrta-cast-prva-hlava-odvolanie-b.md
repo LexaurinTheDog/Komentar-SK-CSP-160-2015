@@ -265,6 +265,15 @@ Odsek 2 umožňuje odvolaciemu súdu zjednodušené odôvodnenie potvrdzujúceho
 
 Odsek 3 totiž ukladá odvolaciemu súdu povinnosť vysporiadať sa v odôvodnení s podstatnými vyjadreniami strán prednesenými pred súdom prvej inštancie, pokiaľ sa s nimi nevysporiadal už súd prvej inštancie, a súčasne sa musí vysporiadať s podstatnými tvrdeniami uvedenými priamo v odvolaní. Zjednodušené odôvodnenie podľa odseku 2 teda nezbavuje odvolací súd povinnosti reagovať na podstatnú argumentáciu strán, ktorá doteraz v konaní nebola vyriešená.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/9/2026](https://obcan.justice.sk/content/public/item/a1abc923-4cce-4274-b192-521c9191d0d9) — 28. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-9-2026.md)
+  > „Čo sa týka odvolacieho rozhodnutia, platí, že ak sa odvolací súd v celom rozsahu stotožňuje s odôvodnením napadnutého rozhodnutia, môže sa v odôvodnení obmedziť len na skonštatovanie správnosti dôvodov napadnutého rozhodnutia, prípadne doplniť na zdôraznenie správnosti napadnutého rozhodnutia ďalšie dôvody (§ 387 ods. 2 CSP). Aj v tomto prípade sa však musí odvolací súd v zmysle § 387 ods. 3 CSP v odôvodnení odvolacieho rozhodnutia vysporiadať s podstatnými tvrdeniami uvedenými v odvolaní (odvolacími námietkami). Zároveň sa musí zaoberať aj podstatnými vyjadreniami strán prednesenými v konaní na súde prvej inštancie, ak sa s nimi nevysporiadal v odôvodnení rozhodnutia súd prvej inštancie. Ak odôvodnenie rozhodnutie odvolacieho súdu neobsahuje zrozumiteľnú a presvedčivú argumentáciu k vyššie uvedeným námietkam, nespĺňa atribúty riadneho odôvodnenia, čím porušuje právo na spravodlivý súdny proces.“
+- *NS SR* [7Cdo/39/2025](https://obcan.justice.sk/content/public/item/8b6e05f2-35c3-4826-b5dd-1f4b0f5d7dc8) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-39-2025.md)
+  > „Dovolací súd po preskúmaní veci dospel k záveru, že odvolací súd síce formálne postupoval podľa § 387 ods. 1 a 2 CSP, keď sa stotožnil s odôvodnením rozhodnutia súdu prvej inštancie a napadnutý rozsudok potvrdil, avšak tento postup ho nezbavoval povinnosti vyplývajúcej z § 387 ods. 3 CSP, teda riadne a presvedčivo sa vysporiadať s podstatnými odvolacími námietkami žalobkyne.“
+- *NS SR* [4Obdo/10/2025](https://obcan.justice.sk/content/public/item/661d84ae-3424-478a-ae09-838ceb0a845c) — 30. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-10-2025.md)
+  > „Podľa názoru dovolacieho súdu odôvodnenie rozhodnutia odvolacieho súdu, opierajúce sa v podstatnej časti o odôvodnenie rozhodnutia súdu prvej inštancie, pokiaľ sa vysporiada aj s relevantnými odvolacími námietkami, zodpovedá požiadavkám kladeným na kvalitu odôvodnenia súdnych rozhodnutí a zodpovedá aj ustanoveniu § 387 ods. 2, 3 CSP. Konania pred súdom prvej inštancie a pred odvolacím súdom z hľadiska predmetu konania tvoria jeden celok (IV. ÚS 489/2011), preto odôvodnenia rozhodnutí prvoinštančného súdu a odvolacieho súdu nemožno posudzovať izolovane (napr. II. ÚS 78/05, III. ÚS 264/08, IV. ÚS 372/08, IV. ÚS 350/09).“
+
 ### § 388 — Zmena rozhodnutia súdu prvej inštancie
 
 > **§ 388**
@@ -381,6 +390,15 @@ Odsek 3 ukladá zvýšenú odôvodňovaciu povinnosť v prípade, že sa súd od
 
 Odsek 4 stanovuje formálnu požiadavku na číslovanie jednotlivých odsekov odôvodnenia arabskými číslicami, čo uľahčuje orientáciu v rozhodnutí a odkazovanie naň (napríklad v prípadnom dovolaní).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/320/2021](https://obcan.justice.sk/content/public/item/0c1f8361-5478-46a1-a063-76a954091297) — 26. 10. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-320-2021.md)
+  > „Dovolací súd akcentuje, že súd nemusí dať odpoveď na všetky otázky nastolené stranou sporu (aj keď táto ich vníma ako relevantné), ale je povinný dať odpoveď na tie otázky, ktoré majú pre vec podstatný význam, prípadne dostatočne objasňujú skutkový a právny základ rozhodnutia.“
+  >
+  > „Dovolací súd zdôrazňuje, že možnosť praktického prevzatia argumentácie súdu prvej inštancie odvolacím súdom nezbavuje odvolací súd povinnosti hoc aj len stručne, ale vždy úmerne okolnostiam konkrétneho prípadu reagovať na argumentáciu z odvolania - prinajmenšom tak, že sa poukáže na tie odvolacie námietky, ktoré sú iba opakovaním už súdom prvej inštancie neprijatej argumentácie (ku ktorej však takýto súd zaujal adresné stanovisko alebo aspoň zrozumiteľne vysvetlil, prečo táto bola bez právneho významu) a v prípade iných námietok odvolací súd ozrejmí, prečo spôsob nazerania na problém neboli spôsobilé ovplyvniť (v tejto súv. por. i uznesenie najvyššieho súdu z 13. februára 2019 sp. zn. 7Cdo 226/2017).“
+- *NS SR* [5Obdo/7/2025](https://obcan.justice.sk/content/public/item/01c54883-8525-4dd9-b452-3706fd268504) — 16. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-7-2025.md)
+  > „Štruktúra práva na odôvodnenie je rámcovo upravená v § 220 ods. 2 CSP (v prípade uznesení v spojení s § 234 ods. 2 CSP). Pre odôvodnenie rozhodnutia odvolacieho súdu taktiež platí osobitná úprava obsiahnutá v § 393 ods. 2 až 4 CSP.“
+
 ### § 394 — Odlišné stanovisko a podpisovanie rozhodnutia
 
 > **§ 394**
@@ -422,3 +440,8 @@ Odsek 1 zakotvuje subsidiárnu aplikáciu všeobecných ustanovení o trovách k
 Odsek 2 rieši osobitnú situáciu, keď odvolací súd rozhodnutie zmení (§ 388) — v takom prípade rozhoduje odvolací súd nielen o trovách vlastného odvolacieho konania, ale aj o nároku na náhradu trov konania, ktoré vznikli už na súde prvej inštancie. Dôvodom je, že zmenou rozhodnutia sa mení aj úspech vo veci, od ktorého sa výsledok o trovách odvíja, a preto musí byť o trovách oboch stupňov rozhodnuté jednotne, priamo odvolacím súdom.
 
 Odsek 3 naopak upravuje situáciu, keď odvolací súd rozhodnutie zruší a vec vráti súdu prvej inštancie na ďalšie konanie (§ 389, § 391) — v takom prípade o náhrade trov (vrátane trov odvolacieho konania) rozhodne až súd prvej inštancie, a to v novom rozhodnutí o veci. Logika je opačná než pri zmene rozhodnutia — keďže vec sa vracia na ďalšie konanie, konečný výsledok, od ktorého závisí posúdenie úspechu vo veci, ešte nie je známy, a preto je namieste, aby o trovách rozhodol až súd prvej inštancie spolu s novým meritórnym rozhodnutím.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/75/2023](https://obcan.justice.sk/content/public/item/35f7ace3-6e31-4cf5-ac63-1fc85c6f4326) — 11. 12. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-75-2023.md)
+  > „Výrok o trovách odvolacieho konania najvyšší súd zmenil a rozhodol podľa § 255 ods.2 CSP v spojení s § 396 ods.1 CSP pretože obidve strany mali úspech v odvolacom konaní len čiastočný, ktoré okolnosti neodôvodňovali záver o priznaní trov odvolacieho konania žalobkyni v plnom rozsahu odvolacím súdom.“

@@ -55,6 +55,16 @@ Odsek 3 pripúšťa odklon od doterajšej rozhodovacej praxe, ak si to vyžaduj�
 
 Odsek 2 stanovuje hranicu medzi jazykovým a teleologickým výkladom: kde je text zákona jasný a nepochybný, výklad ho nesmie poprieť, no zároveň sa nikto nesmie dovolávať doslovného znenia proti účelu a zmyslu ustanovenia. Toto pravidlo má priamy praktický dosah aj v Druhej hlave tejto kapitoly — napríklad čl. 16 ods. 2 výslovne odkazuje na čl. 3 ods. 1 pri posudzovaní použiteľnosti nezákonne získaného dôkazu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Ndob/70/2023](https://obcan.justice.sk/content/public/item/552e87ab-efba-4cd3-9107-6ffac7f655a8) — 11. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-70-2023.md)
+  > „Najvyšší súd tak uprednostnil všeobecno-teleologický výklad intertemporálnej právnej normy obsiahnutej v § 471c CSP pred rigidným jazykovým výkladom, a teda uprednostnil účel a zmysel § 471c CSP ako to predpokladá čl. 3 ods. 2 CSP.“
+  >
+  > „Aj keby z prípadnej dôvodovej správy vyplýval opak … nemožno nedostatok právnej normy … odstrániť nijakou výkladovou metódou a tak aplikáciou čl. 3 ods. 1 CSP, keďže text zákona je jasný a nepochybný a odchýlenie sa od neho nevyžaduje ani účel zákona, história jeho vzniku, systematická súvislosť ani žiadny ústavnoprávny princíp, ale práve naopak tieto podporujú to, čo je v § 471c CSP slovami vyjadrené.“
+  >
+  > „Navyše je potrebné poznamenať, že samotná dôvodová správa má na účely výkladu prijatých právnych noriem len podporný charakter (II. ÚS 81/2018), pričom práve právna norma je odrazom zámeru, resp. prostriedkom na jeho dosiahnutie.“
+  *Poznámka:* Rozhodnutie sa týka výkladu prechodného ustanovenia § 471c CSP (reforma súdnej mapy); výkladové pravidlá čl. 3 sú tu aplikované.
+
 ### Čl. 4
 
 > **Čl. 4**

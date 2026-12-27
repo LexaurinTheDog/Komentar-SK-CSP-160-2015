@@ -20,6 +20,15 @@ Táto viazanosť odlišuje dovolacie konanie od odvolacieho konania, v ktorom m�
 
 Praktickým dôsledkom je, že vadne alebo nedostatočne formulovaný dovolací dôvod (napríklad dôvod, ktorý nezodpovedá zákonnej typológii alebo nie je náležite odôvodnený) dovolací súd nemôže sám doplniť či nahradiť vlastnou úvahou nad rámec toho, čo dovolateľ uplatnil.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/18/2019](https://obcan.justice.sk/content/public/item/ed8ab0da-5c5c-47ca-8602-4695b6827213) — 16. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-18-2019.md)
+  > „V tejto súvislosti je potrebné poukázať na ustanovenie § 434 CSP v zmysle ktorého možno dovolacie dôvody meniť a dopĺňať len do uplynutia lehoty na podanie dovolania. Dovolací súd je zároveň viazaný dovolacími dôvodmi tak, ako boli obsahovo vymedzené v dovolaní (§ 440 CSP). Pokiaľ dovolateľ zmení dovolacie dôvody po skončení lehoty na podanie dovolania, dovolací súd nie je oprávnený k takto uplatneným dôvodom prihliadnuť, pretože posudzuje dovolanie z obsahového hľadiska podľa stavu, v ktorom sa nachádzalo v okamihu, keď lehota na podanie dovolania, ohraničujúca zároveň aj možnosť zmeny alebo rozšírenia dovolacích dôvodov, uplynula.“
+- *NS SR* [1Cdo/21/2022](https://obcan.justice.sk/content/public/item/89c0cbd8-97ec-4363-a327-d838e16a42bb) — 25. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2022.md)
+  > „V prípade absencie vymedzenia právnej otázky a bez uvedenia dovolacieho dôvodu, nemôže najvyšší súd pristúpiť k posudzovaniu všetkých procesnoprávnych a hmotnoprávnych právnych otázok, ktoré pred ním riešil prvoinštančný a odvolací súd a v súvislosti s tým suplovať aktivitu dovolateľa (advokáta, ktorý spísal dovolanie a zastupuje dovolateľov).“
+  >
+  > „Nakoľko dovolací súd pri rozhodovaní vychádza z dôvodov uplatnených a naformulovaných dovolateľom, ktorými je viazaný (§ 440 CSP) nie je možné vyvodiť z ich argumentácie žiaden dôvod zakladajúci prípustnosť dovolania, potom jediným vyústením tohto konania bolo odmietnutie dovolania postupom podľa § 447 písm. f) CSP.“
+
 ### § 441 — Neviazanosť dovolacím návrhom
 
 > **§ 441**
@@ -85,6 +94,13 @@ Odsek 3 chráni práva tretích osôb — odklad právoplatnosti podľa odseku 2
 
 Odsek 4 zakotvuje osobitný, zo zákona vyplývajúci (nie súdom priznaný) odkladný účinok dovolania v prípade rozhodnutí vydaných v zmenkových konaniach — ide o výnimku z pravidla, že dovolanie odkladný účinok nemá, odôvodnenú osobitosťou zmenkového (rýchleho, formálneho) konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/107/2024](https://obcan.justice.sk/content/public/item/6ea850a9-e3ae-4f09-8a17-eb5c8c005a70) — 28. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-107-2024.md)
+  > „Dovolací súd nezistil splnenie podmienok pre odklad právoplatnosti a vykonateľnosti dovolaním napadnutého rozhodnutia podľa ustanovenia § 444 ods. 1, 2 CSP a v súlade s ustálenou praxou o tom nevydal samostatné rozhodnutie (pozri napr. rozhodnutia najvyššieho súdu sp. zn. 4Cdo/144/2019 alebo 2Cdo/91/2021, ktoré prešlo aj testom ústavnosti, viď IV. ÚS 578/2022 a v ňom odkaz na rozhodnutie najvyššieho súdu sp. zn. 4Sž/165/95).“
+- *NS SR* [2ObdoV/1/2024](https://obcan.justice.sk/content/public/item/2b63616a-f9aa-4b4e-93a2-2d4aca5e6ff1) — 25. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2ObdoV-1-2024.md)
+  > „Vzhľadom na zamietnutie dovolania žalovaného 1/ a odmietnutie dovolania žalovaného 2/ sa dovolací súd už osobitne nezaoberal ich návrhmi na odklad vykonateľnosti, prípadne právoplatnosti napadnutého rozhodnutia (§ 444 ods. 1, 2 CSP) a vzhľadom na tento výsledok dovolacieho konania ich bez ďalšieho nepovažoval za opodstatnené, o čom dovolací súd v súlade s ustálenou súdnou praxou samostatné rozhodnutie vyjadrené vo výrokovej časti nevydáva (napr. rozhodnutia najvyššieho súdu sp. zn. 3Cdo/616/2015, 4Cdo/144/2019, 4Cdo/108/2019, 9Cdo/72/2020, 1Obdo/43/2020).“
+
 ### § 445 — Prerušenie konania v súvislosti s ESĽP
 
 > **§ 445**
@@ -137,6 +153,18 @@ Písmená a) až c) postihujú oneskorenosť dovolania, podanie neoprávnenou os
 
 Odmietnutie dovolania má procesné, nie vecné účinky — súd sa nezaoberá tým, či je napadnuté rozhodnutie správne, ale iba tým, či boli splnené predpoklady na jeho vecné prejednanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/77/2025](https://obcan.justice.sk/content/public/item/81589494-1765-49d0-8cee-1ecab0d26b93) — 30. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-77-2025.md)
+  > „Dovolací súd je dovolacími dôvodmi viazaný (§ 440 CSP). Dovolacím dôvodom je nesprávnosť vytýkaná v dovolaní (porovnaj § 428 CSP). Pokiaľ nemá dovolanie vykazovať nedostatky, ktoré v konečnom dôsledku vedú k jeho odmietnutiu podľa § 447 písm. f) CSP, je (procesnou) povinnosťou dovolateľa vysvetliť v dovolaní zákonu zodpovedajúcim spôsobom, z čoho vyvodzuje prípustnosť dovolania a v dovolaní náležite vymedziť dovolací dôvod (§ 420 CSP alebo § 421 CSP v spojení s § 431 ods. 1 CSP a § 432 ods. 1 CSP).“
+- *NS SR* [8Cdo/165/2025](https://obcan.justice.sk/content/public/item/911d1ea4-068e-450d-bc83-5c40096421f9) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-165-2025.md)
+  > „Samotné polemizovanie dovolateľov s právnymi (a najmä skutkovými) názormi odvolacieho súdu, prosté spochybňovanie správnosti jeho rozhodnutia alebo kritika toho, ako odvolací súd pristupoval k riešeniu právnej otázky, významovo nezodpovedá kritériu uvedenému v § 421 ods. 1 CSP. Nedostatok tejto náležitosti Civilný sporový poriadok považuje za dôvod pre odmietnutie dovolania podľa § 447 písm. f/ CSP.“
+- *NS SR* [10Cdo/1/2026](https://obcan.justice.sk/content/public/item/10ef99d8-cd73-41a2-86a3-33bbfa44aa7f) — 30. 6. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-10Cdo-1-2026.md)
+  > „Následkom nesplnenia tejto osobitnej podmienky dovolacieho konania je nemožnosť uskutočnenia meritórneho dovolacieho prieskumu, nakoľko prístup k dovolaciemu súdu nie je absolútny, ale je obmedzený citovaným zákonným ustanovením sledujúcim legitímny cieľ, ktorým je podanie iba kvalifikovaných podaní (dovolaní) na najvyšší súd ako mimoriadnu opravnú inštanciu.“
+  >
+  > „Vzhľadom na nesúrodý a výrazne zmätočný obsah podaného dovolania, v ktorom absentujú už základné zákonné náležitosti, dovolací súd pripomína, že jeho úlohou nie je nahrádzať povinnosti advokáta, dopĺňať alebo dotvárať dovolacie dôvody či návrhy, ani formulovať hypotetické právne otázky, ktoré by mohli prichádzať do úvahy. Rovnako nie je jeho úlohou domýšľať si zámer podaného dovolania.“
+  *Poznámka:* Prvá pasáž sa týka povinného zastúpenia advokátom (§ 429), ktorého nesplnenie vedie k odmietnutiu dovolania podľa § 447 písm. e).
+
 ### § 448 — Zamietnutie dovolania
 
 > **§ 448**
@@ -164,6 +192,15 @@ Ustanovenie upravuje dva možné spôsoby, akým dovolací súd rozhodne, ak zis
 Odsek 2 rozširuje kasačné účinky aj na rozhodnutie súdu prvej inštancie, ak je zrejmé, že samotné zrušenie rozhodnutia odvolacieho súdu by nápravu nezabezpečilo — teda ak vada zasahuje už do rozhodnutia prvoinštančného súdu.
 
 Odsek 3 dáva dovolaciemu súdu fakultatívnu možnosť postupovať namiesto kasácie apelačne, teda napadnuté rozhodnutie sám zmeniť, ak je dovolanie dôvodné a dovolací súd sa domnieva, že môže sám vo veci rozhodnúť (napríklad ak skutkový stav zistený odvolacím súdom postačuje na iné právne posúdenie bez potreby ďalšieho dokazovania).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/20/2024](https://obcan.justice.sk/content/public/item/3fd65b0c-3705-4d73-9840-d827d5bc6496) — 22. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-20-2024.md)
+  > „Už súd prvej inštancie v odôvodnení svojho rozsudku opísal vykonané dôkazy, avšak bez ich náležitého hodnotenia v zmysle § 191 ods. 1 CSP, pričom túto vadu odvolací súd bez ďalšieho akceptoval a napadnutým rozhodnutím neodstránil, hoci v danom prípade ide o vadu dosahujúcu mieru porušenia práva strany na spravodlivý civilný súdny proces, garantovaného ústavou SR (čl. 46 ods. 1, 4 ústavy). Uvedené bez ďalšieho zakladá tak prípustnosť ako aj dôvodnosť tejto časti dovolania a dôvod pre zrušenie napadnutého rozsudku odvolacieho súdu ako aj rozsudku súdu prvej inštancie (§ 449 ods. 1, 2 CSP).“
+- *NS SR* [2Obdo/8/2025](https://obcan.justice.sk/content/public/item/b94b948b-c2cb-455b-88f1-26f4d2767ae6) — 26. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-8-2025.md)
+  > „Jediným možným prostriedkom nápravy porušenia uvedených práv žalobcu odvolacím súdom ako aj súdom prvej inštancie je tak zrušenie napadnutého rozhodnutia odvolacieho súdu aj rozhodnutia súdu prvej inštancie a vrátenie veci na ďalšie konanie a nové rozhodnutie, ktoré už bude zodpovedať požiadavkám spravodlivého súdneho procesu a bude obsahovať odpovede na všetky pre rozhodovaný spor podstatné (skutkové a právne) otázky.“
+  >
+  > „Dovolací súd zrušil napadnuté rozhodnutie odvolacieho súdu ako aj rozhodnutie súdu prvej inštancie, keďže nápravu zistenej zmätočnostnej vady, dopadajúcej aj na konanie súdu prvej inštancie, nemožno dosiahnuť iba zrušením rozhodnutia odvolacieho súdu (§ 449 ods. 1 a 2 CSP) a vrátil vec v rozsahu zrušenia súdu prvej inštancie na ďalšie konanie (§ 450 CSP).“
 
 ### § 450 — Ďalší postup po zrušení rozhodnutia
 
@@ -206,6 +243,13 @@ Odsek 3 zavádza zjednodušený (redukovaný) štandard odôvodnenia pre procesn
 Ustanovenie reaguje na prípady opakovaného (typovo zhodného) podávania dovolaní tým istým dovolateľom v obdobných veciach. Ak dovolací súd už v aspoň piatich predchádzajúcich prípadoch o obdobnej veci na základe dovolania toho istého dovolateľa rozhodoval, môže sa v odôvodnení nového rozhodnutia obmedziť na odkaz na svoje skoršie rozhodnutia, stotožňuje-li sa s ich odôvodnením v celom rozsahu, bez potreby opakovane formulovať tie isté právne úvahy.
 
 Odsek 2 zavádza sankčný mechanizmus voči advokátovi, ktorý takéto (v podstate opakovane neúspešné) dovolanie podpísal — ak dovolací súd v tomto osobitnom režime dovolanie odmietne ako neprípustné alebo zamietne ako nedôvodné, uloží advokátovi pokutu do 500 eur. Zákon zároveň advokátovi priznáva postihové (regresné) právo voči vlastnému klientovi, ale iba za podmienky, že dovolanie podal na jeho osobitný písomný príkaz — teda ak advokát konal na výslovný pokyn klienta a nie z vlastnej procesnej úvahy. Ustanovenie tak sleduje cieľ odradiť od opakovaného zaťažovania dovolacieho súdu zjavne bezúspešnými podaniami v skutkovo a právne totožných veciach.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2XObdo/11/2019](https://www.nsud.sk/data/att/58f/525234.983e99.pdf) — 30. 4. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2XObdo-11-2019.md)
+  > „Otázka prípustnosti dovolania proti uzneseniam o poplatkovej povinnosti podaného za účinnosti Civilného sporového poriadku (po 1. júli 2016) bola aspoň v piatich prípadoch predmetom dovolania na základe skôr podaného mimoriadneho opravného prostriedku tej istej dovolateľky.“
+  >
+  > „Senát dovolacieho súdu rozhodujúci vo veci sa s odôvodneniami rozhodnutí, ktoré boli vydané vo vyššie uvedených konaniach, v celom rozsahu stotožňuje a poukazuje na ne, preto už ďalšie dôvody v súlade s ustanovením § 452 ods. 1 C. s. p. neuvádza.“
 
 #### Trovy dovolacieho konania
 
@@ -250,6 +294,13 @@ Ustanovenie rieši technickú otázku doručovania rozhodnutia dovolacieho súdu
 Ustanovenie zakotvuje kľúčovú zásadu kasačného dovolacieho konania — záväznosť právneho názoru dovolacieho súdu pre súd prvej inštancie aj pre odvolací súd v ďalšom konaní po zrušení a vrátení veci. Táto viazanosť je predpokladom funkčnosti kasačného modelu dovolania: bez nej by zrušenie rozhodnutia dovolacím súdom nemalo zaručený reálny účinok na ďalší priebeh veci.
 
 Formulácia ustanovenia v tomto zdrojovom texte je na jednom mieste jazykovo neúplná („a nové rozhodnutie" pôsobí ako nedokončená väzba bez nadväzujúceho slovesného spojenia) — ide zrejme o textovú anomáliu vzniknutú pri prepise podkladového textu, obsahový zmysel ustanovenia (viazanosť súdov nižších inštancií právnym názorom dovolacieho súdu pri vydaní nového rozhodnutia po vrátení veci) však zostáva zrejmý.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/283/2021](https://obcan.justice.sk/content/public/item/9bb9bd35-a4d5-49af-bd4c-6802120a7b0e) — 29. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-283-2021.md)
+  > „Zo znenia § 455 CSP vyplýva, že dovolací súd je nielen oprávnený, ale aj povinný vysloviť záväzný právny názor, ktorý prijal po tom, ako zrušil napadnuté rozhodnutie odvolacieho súdu. Inak by jeho rozhodnutie nemalo žiaden zmysel, najmä so zreteľom na to, že zrušujúce rozhodnutie dovolacieho súdu znamená nesúhlas so skutkovými a právnymi závermi nižších súdov. Ak by dovolací súd nevyslovil žiaden záväzný právny názor, potom by sa otvorila otázka, z akých dôvodov došlo k zrušeniu.“
+- *NS SR* [8Cdo/152/2018](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf) — 29. 1. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-152-2018.md)
+  > „Z jeho rozhodnutia nevyplýva, že by dôvodom pre nerešpektovanie záväzného právneho názoru dovolacieho súdu bola niektorá okolnosť, ktorá v zmysle právnej teórie a zaužívanej súdnej praxe dovoľuje odvolaciemu súdu výnimočne neriadiť sa kasačnou záväznosťou zrušujúceho rozhodnutia dovolacieho súdu a v ňom zaujatým právnym názorom dovolacieho súdu (k účinkom kasačnej záväznosti pozri bližšie uznesenie najvyššieho súdu z 31. marca 2016 sp. zn. 3 Cdo 12/2016). Viazanosť súdu nižšieho stupňa právnym názorom súdu vyššieho stupňa je vykonaním ústavného princípu práva na súdnu ochranu a spravodlivý proces, ktorého je integrálnou súčasťou. Nerešpektovanie právneho názoru dovolacieho súdu vyjadreného v zrušujúcom rozhodnutí je preto porušením tak ustanovenia § 455 CSP, ako aj základného práva strany na súdnu a inú právnu ochranu.“
 
 ### § 456 — Ochrana práv tretích osôb
 

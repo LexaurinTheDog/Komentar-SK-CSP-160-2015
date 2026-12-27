@@ -82,6 +82,15 @@ Odsek 3 rieši beh lehôt prechodným pravidlom priaznivejším pre stranu — a
 
 Odsek 4 napokon upravuje osud príslušnosti súdu — konania začaté do 30. júna 2016 dokončí ten istý súd, na ktorom sa začali, aj keby podľa nových pravidiel príslušnosti (vecnej, miestnej, kauzálnej či funkčnej) mal byť príslušný iný súd. Týmto sa predchádza hromadnému postupovaniu spisov medzi súdmi len z dôvodu legislatívnej zmeny a zabezpečuje sa kontinuita v už prebiehajúcich konaniach.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/151/2022](https://obcan.justice.sk/content/public/item/6a285dc0-e175-4eea-a87c-e37a57f8b4aa) — 20. 3. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-151-2022.md)
+  > „Civilný sporový poriadok v ustanovení § 470 ods. 1 zavádza tzv. princíp okamžitej aplikability. Účelom princípu okamžitej aplikability procesných noriem, teda použiteľnosti „nových“ procesných ustanovení na konania začaté a prebiehajúce podľa „starej“ úpravy, je zabezpečiť taký procesný priebeh jednotlivých konaní, ktorý nepripúšťa alternatívne a v dôsledku toho sporné výklady pre časovú pôsobnosť príslušných predpisov alebo ich jednotlivých ustanovení“
+  >
+  > „Na zmiernenie dopadu negatívnych dôsledkov okamžitej aplikácie novej procesnej normy zákonodarca prijal v odseku 2 ustanovenia § 470 CSP prechodné pravidlo, ktorým vylučuje použitie ustanovení na konania začaté pred nadobudnutím účinnosti tohto zákona, t. j. na konania začaté za účinnosti OSP o predbežnom prejednaní veci, popretí skutkových tvrdení protistrany a sudcovskej koncentrácii konania, ak by boli v neprospech strany. Z uvedeného vyplýva, že ustanovenie o popretí skutkových tvrdení protistrany možno použiť aj na konania začaté pred účinnosťou CSP, ak nie sú v neprospech strany.“
+- *NS SR* [1XEObd/9/2024](https://obcan.justice.sk/content/public/item/8dc1e899-27d1-4f12-a060-3eddb059efb8) — 18. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1XEObd-9-2024.md)
+  > „Vzhľadom na prechodné ustanovenie § 470 ods. 2 CSP, podľa ktorého právne účinky úkonov, ktoré v konaní nastali predo dňom nadobudnutia účinnosti tohto zákona, zostávajú zachované, dovolací súd prípustnosť dovolania oprávnenej posudzoval v zmysle ustanovení § 236 a nasl. Občianskeho súdneho poriadku v znení účinnom do 31. decembra 2014, teda procesnej úpravy platnej a účinnej v čase, keď oprávnená toto dovolanie podala.“
+
 ### § 471 — Prechodné ustanovenia k osobitným typom konaní a opatrení
 
 > **§ 471**

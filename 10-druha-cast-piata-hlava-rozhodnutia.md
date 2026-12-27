@@ -140,6 +140,17 @@ Odsek 3 zavádza zvýšenú odôvodňovaciu povinnosť pri odklone od ustálenej
 
 Odsek 4 ukladá technickú požiadavku číslovania jednotlivých odsekov odôvodnenia arabskými číslicami, čo uľahčuje odkazovanie naň (napríklad v odvolaní alebo v inom konaní).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/182/2024](https://obcan.justice.sk/content/public/item/8fb62ba4-d40e-4c6d-a684-acbaa03545d2) — 29. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-182-2024.md)
+  > „Odôvodnenie rozhodnutia odvolacieho súdu musí byť pritom aj dostatočným podkladom pre uskutočnenie prieskumu v dovolacom konaní. Takéto arbitrárne rozhodnutie súdu odníma účastníkovi konania možnosť uskutočňovať procesné práva a v konečnom dôsledku porušuje jeho právo na spravodlivý súdny proces [čo zakladá vadu konania podľa § 431 ods. 1 CSP v spojení s § 420 písm. f) CSP], pretože mu upiera možnosť náležite skutkovo a právne argumentovať proti rozhodnutiu súdu v rámci opravných prostriedkov; tak ako tomu bolo v prejednávanom prípade.“
+  >
+  > „Dovolací súd konštatuje, že uvedené nedostatky odôvodnenia rozsudku odvolacieho súdu v otázke vád konania namietaných dovolateľmi majú v danom prípade za následok, že napadnuté rozhodnutie nespĺňa požiadavky stanovené súdu v ustanovení § 220 ods. 2 CSP v spojení s § 393 ods. 2 CSP na riadne odôvodnenie rozhodnutia.“
+- *NS SR* [2Cdo/162/2024](https://obcan.justice.sk/content/public/item/fc8f2d9f-4e7c-4d09-9c69-e4ca770e39af) — 30. 4. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Cdo-162-2024.md)
+  > „V kontexte s uvedeným dovolací súd dospel k záveru, že odôvodnenie rozhodnutí nižších súdov v ich kompletizujúcej jednote je jasné, zrozumiteľné a presvedčivé, vysporiadavajúce sa so všetkými skutkovými a právnymi skutočnosťami, ktoré sú pre rozhodnutie vo veci podstatné a právne významné.“
+  >
+  > „Prostý nesúhlas dovolateľa s odôvodnením rozsudku odvolacieho súdu (v uvedenej kompletizujúcej jednote), ktorý sa nestotožnil s názormi dovolateľa, nezakladá zmätočnosť rozhodnutia odvolacieho súdu v zmysle § 420 písm. f) CSP.“
+
 ### § 221 — Rozsudok bez odôvodnenia
 
 > **§ 221**

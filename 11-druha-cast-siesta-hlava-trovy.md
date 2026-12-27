@@ -88,6 +88,11 @@ Ustanovenie § 255 je základným pravidlom, od ktorého sa odvíjajú ďalšie 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/77/2025](https://obcan.justice.sk/content/public/item/4d3735b2-e834-45e0-94ac-3b2bce35e041) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-77-2025.md)
+  > „Rozhodovanie o trovách konania je v sporovom konaní založené na zásade úspechu v spore vyplývajúcej z § 255 CSP, ktorá sa uplatní tak, že neúspešná strana sporu je povinná nahradiť v spore úspešnej strane trovy konania, ktoré jej vznikli. Každé rozhodnutie súdu, ktorým sporovej strane neprizná náhradu trov konania, musí byť zo svojej podstaty výnimočným rozhodnutím, prijatým na základe riadneho zváženia všetkých relevantných okolností konkrétneho prípadu a na základe prísne reštriktívneho výkladu ustanovenia § 257 CSP a v ňom obsiahnutej formulácie „existencie dôvodov hodných osobitného zreteľa“. Ustanovenie § 257 CSP predstavuje odchýlku zo zásady zodpovednosti za výsledok (§ 255 CSP), aj zo zásady zodpovednosti za zavinenie (§ 256 ods. 1 CSP).“
+
 ### § 256 — Náhrada trov pri procesnom zavinení
 
 > **§ 256**
@@ -105,6 +110,19 @@ Odsek 2 upravuje užší prípad, keď strana svojím procesným zavinením spô
 Spoločným menovateľom oboch odsekov je, že ťažisko rozhodovania o náhrade trov sa presúva z hmotnoprávneho úspechu na procesné správanie strany, ktoré zavinilo buď ukončenie konania bez meritórneho rozhodnutia, alebo vznik zbytočných trov.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/77/2023](https://obcan.justice.sk/content/public/item/b1a503f3-c9a9-4df0-a725-0575434e94dc) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-77-2023.md)
+  > „V sporovom konaní sa povinnosť nahradiť trovy konania spravuje predovšetkým zásadou úspechu vo veci (§ 255 CSP), ktorá je doplnená zásadou zodpovednosti za zavinenie (§ 256 CSP).“
+  >
+  > „Od náhrady trov konania založenej na zásade úspechu vo veci (§ 255 CSP) je ale potrebné odlišovať situácie, keď procesná strana zaviní, že konanie musí byť, hoc i sčasti zastavené (§ 256 ods. 1 CSP).“
+  >
+  > „Je preto potrebné dôsledne rozlišovať procesný neúspech žalobcu ako dôsledok úspešnej procesnej obrany žalovaného (zamietnutie žaloby celkom alebo sčasti) od výsledku konania v príčinnej súvislosti so „zavineným“ správaním strany sporu, teda v danom prípade od zastavenia konania v časti v dôsledku čiastočného späťvzatia žaloby.“
+- *NS SR* [1Cdo/51/2024](https://obcan.justice.sk/content/public/item/e2ecd603-f741-43b5-a29c-fc7bfb0aedd1) — 26. 8. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-51-2024.md)
+  > „Ústavný súd Slovenskej republiky v náleze sp. zn. II. ÚS 157/2019 z 20. februára 2020 konštatoval, že § 256 ods. 1 CSP modifikuje v otázke náhrady trov konania všeobecnú zásadu úspechu vo veci zásadou procesnej zodpovednosti za zavinenie zastavenia konania.“
+  >
+  > „Pokiaľ odvolací súd svoj právny záver, že zastavenie konania zavinili obe sporové strany odôvodňoval s poukazom na ust. § 256 ods. 1 CSP, neriadil sa dikciou tohto ustanovenia § 256 ods. 1 CSP, ktorá prikazuje súdu priznať trovy konania strane, ktorá nezavinila zastavenie konania.“
 
 ### § 257 — Výnimočné nepriznanie náhrady trov
 
@@ -208,6 +226,13 @@ Odsek 2 zavádza dvojstupňový model rozhodovania o trovách konania — od sam
 Odsek 3 rieši osobitnú situáciu čiastočného alebo medzitýmneho rozsudku, kedy súd ešte nerozhoduje o veci ako celku. Súdu sa dáva možnosť (nie povinnosť) odložiť rozhodnutie o trovách konania až do rozsudku, ktorým rozhodne o všetkých uplatnených procesných nárokoch, prípadne o celom uplatnenom procesnom nároku — tým sa predchádza situácii, keď by sa o trovách muselo rozhodovať opakovane alebo predčasne, kým nie je zrejmý celkový výsledok sporu.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/162/2025](https://obcan.justice.sk/content/public/item/f526c6a3-b325-49c0-8afc-c1f50e861e63) — 30. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-162-2025.md)
+  > „Dovolací súd konštatuje, že výrok rozsudku odvolacieho súdu o nároku na náhradu trov konania (§ 262 ods. 1 CSP) je úplný, pričom o výške náhrady trov konania rozhodne súd prvej inštancie postupom podľa § 262 ods. 2 CSP.“
+  >
+  > „Rozdelením rozhodovania o trovách konania do dvoch samostatných štádií (oproti OSP), ktoré na seba síce nadväzujú ale majú odlišný účel došlo k tomu, že účelnosť vynaložených trov sa posudzuje až v druhom štádiu pri rozhodovaní o výške náhrady trov konania (§ 262 ods. 2 CSP). Z toho vyplýva, že pre rozhodovanie o nároku na náhradu trov konania podľa § 262 ods. 1 CSP nie je právne významná okolnosť, ako o samotnej výške náhrady trov konania rozhodne súd prvej inštancie (§ 262 ods. 2 CSP).“
 
 ### § 263 — Určenie prijímateľa náhrady trov konania pri zastúpení advokátom
 
