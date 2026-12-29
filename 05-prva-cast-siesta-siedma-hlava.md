@@ -510,6 +510,15 @@ Odsek 4 obsahuje bežné pravidlo o posune konca lehoty, ktorý by inak pripadol
 
 Odsek 5 upravuje zachovanie lehoty: postačuje, ak sa v posledný deň lehoty urobí úkon priamo na súde, alebo ak sa podanie odovzdá orgánu povinnému ho doručiť (typicky poštovému podniku) — rozhodujúci je teda okamih odovzdania, nie okamih skutočného doručenia súdu. Osobitne sa rieši elektronické podanie, ktoré sa považuje za včas urobené aj vtedy, ak bolo súdu doručené mimo pracovného času, čo reflektuje nepretržitú dostupnosť elektronických komunikačných kanálov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/199/2022](https://obcan.justice.sk/content/public/item/a3c13f32-8389-4cc5-83e0-ac8d6dd64768) — 30. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-199-2022.md)
+  > „Vo vzťahu k bežnej e-mailovej komunikácii najvyšší súd už uviedol, že pre zachovanie lehoty na podanie odvolania nie je rozhodujúci okamih odoslania e-mailu, ale okamih doručenia e-mailovej správy súdu, pritom za doručené sa považuje odvolanie v deň doručenia e-mailu súdu, i keď sa tak stalo po úradných hodinách súdu“
+  >
+  > „Z tohto hľadiska je pre právnyzáver o zachovaní lehoty rozhodujúce posúdenie toho, či osoba, ktorá odosiela podanie prostredníctvom e-mailovej služby, odovzdala podanie orgánu, ktorý má povinnosť ho doručiť. Pri využívaní bežnej e-mailovej služby ide o priame a bezprostredné využitie technického prostriedku, prostredníctvom ktorého sa uskutočňuje prenos dátovej (elektronickej) správy od odosielateľa k príjemcovi. V tejto forme elektronickej komunikácie nemožno uvažovať o konkrétnej emailovej aplikácii (službe) ako o orgáne, ktorý má povinnosť doručiť podanie v zmysle § 121 ods. 5 CSP“
+  >
+  > „Z tohto pohľadu je rozhodným moment, keď bola e-mailová správa doručená príslušnému súdu, a nie moment odoslania tejto e-mailovej správy“
+
 #### § 122 — Odpustenie zmeškania lehoty
 
 > **§ 122**

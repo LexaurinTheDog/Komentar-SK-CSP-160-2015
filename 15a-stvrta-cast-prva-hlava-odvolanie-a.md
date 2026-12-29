@@ -71,6 +71,11 @@ Osobitnú skupinu tvoria uznesenia týkajúce sa neodkladných a zabezpečovací
 
 Výpočet je potrebné vykladať reštriktívne — proti akémukoľvek inému uzneseniu súdu prvej inštancie, ktoré tu nie je uvedené, odvolanie prípustné nie je (napr. bežné procesné uznesenia počas konania, uznesenia o dokazovaní a pod.), s výnimkou, že by prípustnosť vyplývala z iného osobitného ustanovenia zákona mimo tejto hlavy.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/165/2025](https://obcan.justice.sk/content/public/item/911d1ea4-068e-450d-bc83-5c40096421f9) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-165-2025.md)
+  > „Prípustnosť dovolania z dôvodu nesprávneho právneho posúdenia proti uzneseniu odvolacieho súdu, ktorým bolo potvrdené uznesenie súdu prvej inštancie o odmietnutí žaloby na obnovu konania, je vzhľadom na uvedené vylúčená ustanovením § 421 ods. 2 CSP v spojení s § 357 písm. c) CSP.“
+
 ### § 358 — Vylúčenie odvolania len proti odôvodneniu
 
 > **§ 358**
@@ -154,6 +159,12 @@ Odsek 2 chráni odvolateľa, ktorý omylom podá odvolanie priamo na odvolacom s
 Odseky 3 a 4 predstavujú prejav ochrany dobromyseľného účastníka konania pred dôsledkami nesprávneho poučenia zo strany súdu — ide o osobitný prípad materiálnej spravodlivosti prevažujúcej nad formálnym zmeškaním lehoty. Ak sa účastník spravoval nesprávnym poučením o lehote, jeho odvolanie je považované za včasné bez ohľadu na skutočné uplynutie lehoty; ak rozhodnutie poučenie o lehote vôbec neobsahuje alebo nesprávne poučuje o neprípustnosti odvolania, otvára sa mu predĺžená trojmesačná lehota. Obdobná ochrana platí aj pri nesprávnom poučení o príslušnosti súdu, na ktorom sa má odvolanie podať.
 
 Tieto výnimky majú chrániť právo na prístup k súdu a na spravodlivý proces pred formalistickým odopretím prieskumu rozhodnutia len z dôvodu chyby na strane súdu, nie účastníka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [9Sžsk/134/2020](https://obcan.justice.sk/content/public/item/2b5644ce-bc86-4e9c-bd55-0a1bf47b9283) — 30. 9. 2021, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-9Sžsk-134-2020.md)
+  > „Čo sa týka nesprávneho poučenia správneho súdu o lehote na podanie kasačnej sťažnosti kasačný súd uvádza, že Správny súdny poriadok nestanovuje výnimky pre včasnosť kasačnej sťažnosti pre prípad, že správny súd nesprávne poučí účastníkov o prípustnosti alebo dĺžke lehoty na podanie kasačnej sťažnosti. Takúto právnu úpravu obsahuje len Civilný sporový poriadok v ustanovení § 362 ods. 3 Civilného sporového poriadku vo vzťahu k lehote na podanie odvolania. Hoci z ustanovenia § 25 SSP vyplýva, že na konanie v správnom súdnictve nemožno priamo aplikovať ustanovenia o opravných prostriedkoch - štvrtú časť Civilného sporového poriadku, z dôvodu zamedzenia prípadného ukrátenia sťažovateľa o tento mimoriadny opravný prostriedok chybou správneho súdu, aplikujúc § 5 ods. 1, ods. 2 SSP v spojení s čl. 4 CSP, je potrebné analogicky aplikovať toto ustanovenie CSP na tieto prípady nesprávneho poučenia správneho súdu.“
+  *Poznámka:* Rozhodnutie NSS SR o analogickom použití § 362 ods. 3 na lehotu na podanie kasačnej sťažnosti v správnom súdnictve.
 
 ### § 363 — Náležitosti odvolania
 

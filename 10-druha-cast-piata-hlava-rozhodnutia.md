@@ -19,6 +19,19 @@ Ustanovenie vymedzuje rozsudok ako formu rozhodnutia vyhradenú výlučne pre ro
 
 Základným pravidlom je, že rozsudkom sa rieši celá prejednávaná vec naraz. Zákon však z dôvodov hospodárnosti a účelnosti konania pripúšťa aj čiastkové riešenie sporu — buď formou čiastočného rozsudku (§ 213), ktorý rieši len niektorý z viacerých nárokov alebo jeho časť, alebo formou medzitýmneho rozsudku (§ 214), ktorý rieši len základ alebo dôvod nároku pred rozhodnutím o jeho výške.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9CdoPr/3/2025](https://obcan.justice.sk/content/public/item/5896c29c-f711-41cc-a625-04366f4e5091) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9CdoPr-3-2025.md)
+  > „Nevyhnutným predpokladom rozhodnutia o náhrade trov konania je jeho skončenie.“
+  >
+  > „Ak ale súd rozhoduje len o časti prejednávanej veci, resp. o jeho základe či dôvode (§ 212 ods. 2 CSP), o trovách konania rozhoduje iba vtedy, ak takýto rozsudok predstavuje pre niektorého účastníka konania/stranu rozsudok konečný. V ostatných prípadoch sa o trovách konania rozhodne až v konečnom rozhodnutí. Túto skutočnosť je súd povinný uviesť vo výrokovej časti rozsudku.“
+  >
+  > „Obligatórne koncentrovanie rozhodnutia o náhrade trov konania do jedného rozhodnutia (§ 262 ods. 1 CSP), ktorým konanie na tej či onej inštancii končí, možno odôvodniť aj tým, že aj pri rozhodovaní o predmete konania CSP predpokladá, že konečným rozhodnutím sa má rozhodnúť o celej prejednávanej veci, pričom len ak to je účelné, možno rozhodnúť aj len o časti predmetu konania.“
+- *NS SR* [2Cdo/260/2019](https://obcan.justice.sk/content/public/item/5916f63d-0671-4c53-8c56-46baa76d66ef) — 30. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-260-2019.md)
+  > „Podľa § 212 prvej vety v spojení s § 378 CSP odvolací súd musí rozhodnúť o celom predmete odvolania. Ak súd prvej inštancie, alebo odvolací súd prizná len časť nároku a o zostávajúcej časti zabudne rozhodnúť, takýto postup súdu nie je správny, lebo tým porušil ustanovenie § 212 CSP.“
+- *NS SR* [1XObdo/368/2017](https://obcan.justice.sk/content/public/item/5cab9013-b321-40fd-b77e-4266358cc610) — 22. 11. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1XObdo-368-2017.md)
+  > „Pod vecou samou treba pritom rozumieť predmet konania tak, ako bol vymedzený v žalobe a o ktorom má byť v konaní vecne rozhodnuté. V sporovom konaní má rozhodnutie súdu vo veci samej výlučne formu rozsudku (§ 212 ods. 1 CSP).“
+
 ### § 213 — Čiastočný rozsudok
 
 > **§ 213**

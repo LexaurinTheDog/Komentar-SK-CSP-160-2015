@@ -137,6 +137,18 @@ Ustanovenie zakotvuje druhú zložku viazanosti odvolacieho súdu — popri viaz
 
 Odsek 2 stanovuje výnimku pre vady týkajúce sa procesných podmienok — tie odvolací súd zohľadní vždy, aj keby ich odvolateľ v odvolacích dôvodoch neuplatnil. Dôvodom je, že procesné podmienky (napr. právomoc, príslušnosť, spôsobilosť byť účastníkom konania) sú predpokladom, na ktorom stojí celé konanie, a ich existenciu musí súd skúmať z úradnej povinnosti bez ohľadu na to, čo strany namietajú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/12/2025](https://obcan.justice.sk/content/public/item/61c4e511-3855-44d9-812f-2e531cc737c1) — 22. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-12-2025.md)
+  > „K nesprávnemu postupu odvolacieho súdu (s poukazom na R 61/2023) v rozsahu vady zmätočnosti konania podľa § 420 písm. f) CSP došlo tým, že odvolací súd sa v odvolacom konaní a vo svojom rozhodnutí nezaoberal skúmaním procesných podmienok podľa § 380 ods. 2 CSP, ktoré je povinný skúmať ex offo (t.j. bez ohľadu na to, či ich strana sporu namietne alebo nie), a to aj v prípade tzv. blanketového odvolania.“
+  >
+  > „Ak dospeje k názoru, že neboli splnené procesné podmienky na konanie, rozhodnutie súdu prvej inštancie zruší a vec vráti súdu prvej inštancie na ďalšie konanie, v ktorom nariadi odstrániť zistený nedostatok odstrániteľnej procesnej podmienky konania, prípadne rozhodne iným spôsobom s prihliadnutím na charakter zisteného nedostatku procesných podmienok konania.“
+- *NS SR* [7Cdo/13/2025](https://obcan.justice.sk/content/public/item/969804a3-caf3-45eb-af3b-e6c0b8246371) — 28. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-13-2025.md)
+  > „Z uvedeného právneho záveru Veľkého senátu vyplýva, že zo strany odvolacieho súdu bude vždy jeho povinnosťou v zmysle uvedeného zákonného imperatívu, zduplikovaného v § 380 ods. 2 CSP aj v prípade tzv. blanketového odvolania skúmať procesné podmienky, tak ako to má dané ustanovenia na mysli.“
+  >
+  > „Veľký senát vyslovil názor, že ak odvolací súd v zmysle prieskumu podľa § 380 ods. 2 CSP nezistí vadu v procesných podmienkach, rozhodnutie súdu prvej inštancie potvrdí podľa § 387 ods. 1 CSP, za použitia základných princípov uvedených v čl. 4 ods. 1 CSP“
+  *Poznámka:* Pasáže vychádzajú z uznesenia veľkého senátu 1VCdo/2/2023 (R 61/2023) o tzv. blanketovom odvolaní.
+
 ### § 381 — Neviazanosť odvolacím návrhom
 
 > **§ 381**
@@ -172,6 +184,13 @@ V takom prípade zákon ukladá odvolaciemu súdu, aby strany o možnom použit�
 Ustanovenie upravuje tretiu zložku viazanosti odvolacieho súdu — viazanosť skutkovým stavom zisteným súdom prvej inštancie. Odvolacie konanie tak v zásade nie je určené na opakované, samostatné zisťovanie skutkového stavu, ale na právne preskúmanie skutkových záverov, ku ktorým dospel súd prvej inštancie.
 
 Výnimka nastáva vtedy, ak odvolací súd sám dokazovanie zopakuje alebo doplní — v takom prípade prestáva byť viazaný pôvodnými skutkovými zisteniami v rozsahu, v akom dokazovanie sám vykonal, a skutkový stav si utvára na základe vlastného dokazovania. Toto pravidlo priamo nadväzuje na § 384, ktorý upravuje podmienky, za akých môže odvolací súd dokazovanie zopakovať alebo doplniť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/57/2019](https://obcan.justice.sk/content/public/item/4e473d58-eb29-4da3-b50e-60b55e64c1d3) — 20. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-57-2019.md)
+  > „Dovolací súd pripomína, že odvolací súd je viazaný skutkovým stavom, tak ako ho zistil súd prvej inštancie s výnimkami ustanovenými v § 383 CSP. Ak ma odvolací súd za to, že súd prvej inštancie dospel na základe vykonaných dôkazov k nesprávnym skutkovým zisteniam, dokazovanie v potrebnom rozsahu opakuje sám v zmysle § 384 CSP. Uvedené ustanovenie umožňuje odvolaciemu súdu, aby na základe opakovaného dokazovania dospel k vlastnému zisteniu skutkového stavu, ktoré môže byť odlišné od skutkového zistenia súdu prvej inštancie. Je neprípustné, aby odvolací súd ku svojim odlišným skutkovým zisteniam, vedúcim k odlišnému právnemu záveru, dospel bez vykonania riadneho dokazovania.“
+  >
+  > „Len takýto postup zodpovedá zásade priamosti a ústnosti civilného sporového konania.“
 
 ### § 384 — Dokazovanie na odvolacom súde
 
@@ -217,6 +236,17 @@ Ustanovenie upravuje predpoklady, za ktorých odvolací súd nariadi pojednávan
 Odsek 2 upravuje priebeh pojednávania — na jeho začiatku predseda senátu alebo poverený člen senátu podá správu o doterajšom priebehu konania (zhrnutie doterajšieho stavu veci), po ktorej sa vyjadria strany a ostatné subjekty konania a prednesú svoje návrhy. Ide o štruktúru zodpovedajúcu účelu pojednávania — oboznámenie sa s doterajším stavom veci a následné vyjadrenie strán, prípadne vykonanie doplneného dokazovania.
 
 ---
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/131/2024](https://obcan.justice.sk/content/public/item/c871172a-07b8-4821-b182-2f93266e2eca) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-131-2024.md)
+  > „Dovolací súd poukazuje na dve veci: vykonanie dôkazu odvolacím súdom a odkaz na obsah spisu bez dopĺňania dokazovania. … Odvolací súd môže vychádzať z obsahu spisu, môže poukázať na listiny, ktoré sú už súčasťou spisu a ak z nich nevykonáva nové skutkové zistenia, ale len právne hodnotí skutkový stav, nejde o porušenie ust. § 385 CSP.“
+- *NS SR* [1Obdo/37/2022](https://obcan.justice.sk/content/public/item/2173e80f-3fea-4b8b-833d-1a330ede6d38) — 21. 6. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-37-2022.md)
+  > „Z citovaného zákonného ustanovenia vyplýva, že odvolací súd je povinný nariadiť pojednávanie iba v zákone vymenovaných prípadoch, pričom v ostatných prípadoch má možnosť (nie povinnosť) rozhodovať bez pojednávania. Teda, je na úvahe odvolacieho súdu, či v ostatných prípadoch bude rozhodovať bez pojednávania alebo nariadi pojednávanie, ak to považuje za žiadúce, resp. potrebné na riadne zistenie skutkového stavu.“
+  >
+  > „Pokiaľ teda odvolací súd v naznačenom smere dopĺňal dokazovanie, na základe ktorého následne došlo k modifikácii skutkového stavu, na ktorom bolo založené rozhodnutie súdu prvej inštancie, bol povinný postupovať podľa § 385 ods. 1 CSP a nariadiť (odvolacie) pojednávanie. Pokiaľ tak odvolací súd nepostupoval, zaťažil svoje konanie vadou zmätočnosti podľa § 420 písm. f) CSP.“
+- *NS SR* [4Cdo/224/2020](https://obcan.justice.sk/content/public/item/2705367c-5e9c-44e2-921e-55b16bede11c) — 25. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-224-2020.md)
+  > „Či v konkrétnom prípade je nevyhnutné zopakovať alebo doplniť dokazovanie, je však vecou úvahy odvolacieho súdu a nie strán sporu. Ak odvolací súd dospeje k záveru, že súd prvej inštancie zistil náležitým spôsobom skutkový stav veci a preto nie je potrebné dokazovanie zopakovať alebo doplniť, nič mu nebráni o odvolaní rozhodnúť bez nariadenia pojednávania.“
 
 #### Rozhodnutie o odvolaní
 
@@ -285,6 +315,13 @@ Odsek 3 totiž ukladá odvolaciemu súdu povinnosť vysporiadať sa v odôvodnen
 Ustanovenie definuje zmenu rozhodnutia ako rezíduálnu kategóriu vo vzťahu k potvrdeniu (§ 387) a zrušeniu (§ 389) — odvolací súd rozhodnutie zmení vtedy, ak nie sú splnené podmienky ani na jeho potvrdenie (teda výrok nie je vecne správny), ani na jeho zrušenie (teda nie je daný niektorý z dôvodov uvedených v § 389).
 
 Systematika § 387 až § 389 tak vytvára uzavretý okruh troch možných výsledkov meritórneho rozhodovania odvolacieho súdu o napadnutom rozhodnutí — potvrdenie, zmenu alebo zrušenie — pričom zmena predstavuje riešenie pre prípady, keď vecná nesprávnosť rozhodnutia nedosahuje intenzitu, ktorá by vyžadovala jeho zrušenie podľa taxatívne vymedzených dôvodov v § 389.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/159/2023](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8) — 16. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-159-2023.md)
+  > „Odvolacie konanie tvorí neoddeliteľnú časť súdneho konania, preto vychádzajúc z princípov hospodárnosti a efektívnosti súdneho konania sa legitímne očakáva, že rozhodnutie odvolacieho súdu bude konečné. Z tejto premisy vychádza právna úprava spôsobu rozhodovania v sporovom konaní, ktorá odvolaciemu súdu ukladá povinnosť vždy zmeniť rozhodnutie súdu prvej inštancie, ak nie sú dané podmienky na potvrdenie rozhodnutia (§ 387) alebo na jeho zrušenie (§ 389). Posilnenie princípu čo najrýchlejšieho rozhodnutia sporu je vyjadrené ďalej aj v ustanovení § 390.“
+- *NS SR* [7Cdo/44/2025](https://obcan.justice.sk/content/public/item/3521bd1a-3d2c-4aa8-b011-1688755141f1) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-44-2025.md)
+  > „Odvolací súd len spresnil formuláciu výroku pri zachovaní rovnakého výsledku, ako bol dosiahnutý pred súdom prvej inštancie. Zmena formulácie výroku z dôvodu potreby jeho precizovania, ktorá nemení procesný úspech strán, ani rozsah priznanej ochrany, nepredstavuje rozhodnutie v prospech strany, ktorá nepodala odvolanie.“
 
 ### § 389 — Zrušenie rozhodnutia súdu prvej inštancie
 
@@ -367,6 +404,13 @@ Odsek 3 ukladá odvolaciemu súdu procesnú povinnosť, ktorá viazanosť právn
 Ustanovenie upravuje formu, akou odvolací súd rozhoduje o odvolaní, pričom forma je odvodená od formy napadnutého rozhodnutia a od povahy rozhodnutia odvolacieho súdu. Ak odvolací súd potvrdzuje alebo mení rozsudok súdu prvej inštancie, rozhoduje sám tiež rozsudkom — forma rozhodnutia odvolacieho súdu tak kopíruje formu meritórneho rozhodnutia, ktoré je predmetom prieskumu.
 
 Vo všetkých ostatných prípadoch (napríklad pri odmietnutí odvolania podľa § 386, pri zrušení rozhodnutia podľa § 389, ako aj pri rozhodovaní o odvolaní proti uzneseniu) rozhoduje odvolací súd uznesením. Pravidlo tak zjednocuje formu rozhodnutia odvolacieho súdu s formou rozhodnutia, ktorého sa vecne týka, resp. s procesnou povahou samotného rozhodnutia odvolacieho súdu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2CdoPr/10/2024](https://obcan.justice.sk/content/public/item/e2c4e3e0-a6d4-4a92-a08d-e3cee802f6dc) — 29. 10. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2CdoPr-10-2024.md)
+  > „K uvedenému dovolací súd zdôrazňuje, že rozhodnutie odvolacieho súdu o nároku na náhradu trov konania, i keď je obsiahnuté vo výrokovej časti rozsudku, má povahu uznesenia (porovnaj § 392 CSP).“
+- *NS SR* [1XObdo/368/2017](https://obcan.justice.sk/content/public/item/5cab9013-b321-40fd-b77e-4266358cc610) — 22. 11. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1XObdo-368-2017.md)
+  > „V sporovom konaní má rozhodnutie súdu vo veci samej výlučne formu rozsudku (§ 212 ods. 1 CSP). V odvolacom konaní môže byť preto rozhodnutím vo veci samej len rozsudok, ktorým odvolací súd potvrdil alebo zmenil rozsudok súdu prvej inštancie (§ 392 CSP).“
 
 ### § 393 — Náležitosti písomného vyhotovenia rozhodnutia
 

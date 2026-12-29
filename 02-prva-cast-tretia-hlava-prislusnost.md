@@ -404,6 +404,17 @@ Odsek 2 rieši osobitnú situáciu vyplývajúcu z toho, že pri kauzálnej prí
 
 Odsek 3 zakotvuje najvyšší súd ako funkčne príslušný na rozhodovanie o odvolaní proti rozhodnutiam krajských súdov (teda tam, kde krajský súd rozhoduje ako súd prvej inštancie), pokiaľ zákon neustanovuje inak.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Ndob/129/2023](https://obcan.justice.sk/content/public/item/d680d459-10cd-42df-8c44-04808941cc05) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-129-2023.md)
+  > „Najvyšší súd k tejto argumentácii uvádza, že v súlade s vyššie ozrejmeným výkladom § 471c CSP, z ktorého znenia (na rozdiel od § 470 ods. 4 CSP) a contrario vyplýva, že sa nevzťahuje na funkčnú príslušnosť a ani na kauzálnu príslušnosť a vzhľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy, je za konanie podľa § 22 CSP (na ktoré odkazuje § 34 ods. 2 CSP) potrebné rozumieť konania v obchodnoprávnych sporoch vedené na ktoromkoľvek okresnom súde (prípadne mestskom súde), a to bez ohľadu na to, kedy bolo konanie začaté.“
+  *Poznámka:* Výklad sa týka znenia § 34 ods. 2 a § 22 CSP účinného od 1. 6. 2023 (reforma súdnej mapy).
+- *NS SR* [5Ndob/20/2024](https://obcan.justice.sk/content/public/item/698af588-65e1-4e09-8908-d9d2b1e89e7c) — 30. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndob-20-2024.md)
+  > „Podľa tohto judikátu, pri rozhodovaní o funkčnej príslušnosti súdu podľa § 34 ods. 1 a 2 CSP na konanie o odvolaní proti rozhodnutiu vydanému v obchodnoprávnom spore súdom prvej inštancie, bez ohľadu na to, či je tento súd expressis verbis vymenovaný v § 22 CSP, pod funkčnú príslušnosť krajských súdov vymenovaných v § 34 ods. 2 písm. a) až c) CSP je potrebné zahrnúť všetky obchodnoprávne spory riešené na všetkých súdoch prvej inštancie spadajúcich tak do obvodov týchto troch krajských súdov, ako aj do obvodov krajských súdov vymenovaných v § 22 písm. d) až h) CSP.“
+  >
+  > „V tomto kontexte je na odkaz na ustanovenie § 22 (ako aj § 23) uvádzanom v § 34 ods. 2 CSP potrebné nahliadať tak, že pokiaľ základom súdnej reformy je špecializácia súdov/sudcov, ustanovenie § 22 z hľadiska kauzálnej príslušnosti súdov prvej inštancie stanovuje, ktoré z týchto súdov konajú v obchodnoprávnych sporoch, a to s dôrazom na kauzu - právny charakter týchto sporov, potom ich majú riešiť pre celý obvod krajského súdu.“
+  *Poznámka:* Prvá pasáž reprodukuje právnu vetu R 43/2023 (5Ndob/5/2023).
+
 ### § 35 — Funkčná príslušnosť pre dovolacie konanie
 
 > **§ 35**
@@ -431,6 +442,15 @@ Ustanovenie stručne a jednoznačne zveruje rozhodovanie o dovolaní ako mimoria
 Odsek 1 formuluje samozrejmú, no zásadnú požiadavku — konanie sa musí uskutočňovať na súde, ktorý je naň príslušný; ide o vyjadrenie ústavného princípu zákonného sudcu, podľa ktorého nikoho nemožno odňať jeho zákonnému sudcovi.
 
 Odsek 2 zakotvuje tzv. zásadu perpetuatio fori — rozhodujúce je posúdenie okolností zakladajúcich príslušnosť k okamihu začatia konania (t. j. k podaniu žaloby, resp. jej doručeniu súdu). Ak sa počas konania tieto okolnosti zmenia (napríklad žalovaný zmení trvalý pobyt alebo sídlo), na už založenej príslušnosti to nič nemení — súd zostáva príslušný až do skončenia konania. Táto zásada prináša procesnú stabilitu a bráni účelovým špekuláciám s príslušnosťou počas prebiehajúceho konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Ndob/70/2023](https://obcan.justice.sk/content/public/item/552e87ab-efba-4cd3-9107-6ffac7f655a8) — 11. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-70-2023.md)
+  > „Aplikáciou novej právnej úpravy spôsobom uvedeným v odôvodnení tohto rozhodnutia nedochádza k porušeniu procesnoprávnej zásady perpetuatio fori zakotvenej v § 36 ods. 2 CSP, keďže v tomto prípade došlo k zmene funkčnej príslušnosti súdu, na základe okamžitej aplikácie novej právnej úpravy s prihliadnutím na okolnosti, ktoré boli dané v čase začatia konania, a to konkrétne povaha sporu. Tieto rozhodujúce okolnosti nespočívajú v procesných normách upravujúcich príslušnosť súdu, ale v okolnostiach, podľa ktorých sa príslušnosť určuje, a teda ktoré sú obsiahnuté v daných procesných normách.“
+  *Poznámka:* Rozhodnutie sa týka zmeny príslušnosti v dôsledku reformy súdnej mapy účinnej od 1. 6. 2023.
+- *NS SR* [7Nds/1/2021](https://www.nsud.sk/data/att/ae3/502137.1e442a.pdf) — 26. 5. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Nds-1-2021.md)
+  > „Citované ustanovenie § 9 ods. 1 SSP, (§ 36 ods. 1,2 CSP v spojení s § 25 SSP) zakotvuje zásadu perpetuatio fori, podľa ktorej je pre určenie miestnej príslušnosti rozhodujúci stav v čase začatia konania a trvá až do skončenia sporu. Na uvedenom nič nemení ani skutočnosť, ak by sa podmienky miestnej príslušnosti počas konania zmenili.“
+  *Poznámka:* Rozhodnutie sa týka konania pred správnym súdom (§ 9 SSP), na ktoré sa § 36 CSP vzťahuje primerane cez § 25 SSP.
 
 ### § 37 — Voľba medzi viacerými miestne príslušnými súdmi
 
@@ -538,3 +558,13 @@ Odsek 1 upravuje mechanizmus postúpenia veci — ak súd postupom podľa § 40 
 Odsek 2 rieši prípadný spor o príslušnosť medzi súdmi — ak súd, ktorému bola vec postúpená, s postúpením nesúhlasí (považuje sa tiež za nepríslušný), nemôže vec jednoducho vrátiť späť, ale musí predložiť spis na rozhodnutie súdu, ktorý je spoločne nadriadený obom súdom (pri spore o miestnu príslušnosť ide o vlastný nadriadený súd). Rozhodnutím tohto nadriadeného súdu o príslušnosti sú dotknuté súdy viazané, čím sa definitívne uzatvára spor o príslušnosť a predchádza sa opakovanému „prehadzovaniu" veci medzi súdmi.
 
 Odsek 3 chráni procesné postavenie strán pred negatívnymi dôsledkami postúpenia — právne účinky spojené s podaním žaloby alebo iného podania (napríklad stavenie premlčacej alebo prekluzívnej lehoty, začatie konania) zostávajú zachované aj po postúpení veci inému súdu, takže strana nie je postúpením poškodená na svojich hmotnoprávnych ani procesných právach.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/6/2026](https://obcan.justice.sk/content/public/item/8d7cc233-f762-440e-a12f-b8aa5e697bbd) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-6-2026.md)
+  > „Podľa najvyššieho súdu je z jazykového výkladu § 43 ods. 2 a § 34 ods. 1 a 2 CSP zrejmé, že Civilný sporový poriadok rozlišuje medzi nadriadeným súdom a súdom príslušným na konanie o odvolaní, a teda rozhodnutím nadriadeného súdu a rozhodnutím odvolacieho súdu. … Najvyšší súd zdôrazňuje, že predmetom sporu o príslušnosť je výlučne posúdenie dôvodnosti nesúhlasu s postúpením sporu predkladajúceho súdu, pričom nadriadený súd v spore o príslušnosť nerozhoduje v merite veci.“
+  >
+  > „Nadriadenosť je teda potrebné vnímať v organizačnom zmysle cez organizačné členenie súdnej sústavy, a nie cez procesnú inštančnosť.“
+- *NS SR* [2Ndob/41/2025](https://obcan.justice.sk/content/public/item/031b85a7-28cc-428e-83ad-8c78182671a8) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-41-2025.md)
+  > „Postup Okresného súdu Banská Bystrica podľa § 14 ods. 3 zákona č. 307/2016 Z. z. o upomínacom konaní a o doplnení niektorých zákonov v znení neskorších predpisov … nie je postupom podľa § 43 CSP, preto Okresný súd Prešov nie je súd, ktorému bola vec postúpená nepríslušným súdom podľa § 43 ods. 1 CSP.“
+  *Poznámka:* Pasáž reprodukuje právny názor ÚS SR (III. ÚS 599/2025), na ktorý najvyšší súd poukazuje a z ktorého vychádza.

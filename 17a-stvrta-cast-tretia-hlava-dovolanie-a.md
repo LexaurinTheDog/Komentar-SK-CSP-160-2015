@@ -130,6 +130,17 @@ Odsek 2 určuje rozhodný okamih pre stanovenie výšky minimálnej mzdy — je 
 
 Toto obmedzenie sa vzťahuje výlučne na dovolanie podľa § 421 — na dovolanie z dôvodu procesných vád podľa § 420 sa hodnotový cenzus neuplatňuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/2/2025](https://obcan.justice.sk/content/public/item/a9603f09-906b-4cec-af13-cdc5bd905edc) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-2-2025.md)
+  > „Najvyšší súd v prvom rade uvádza, že zmluvná pokuta, aj keď žalobcom uplatnená ako percentuálna sadzba z dlžnej sumy za každý deň omeškania, nie je príslušenstvom pohľadávky v zmysle § 121 ods. 3 OZ. Príslušenstvom pohľadávky sú úroky, úroky z omeškania, poplatok z omeškania a náklady spojené s jej uplatnením. Zmluvná pokuta tak nepredstavuje príslušenstvo pohľadávky, ale samostatnú pohľadávku žalobcu.“
+  >
+  > „Najvyšší súd konštatuje, že za spor s ochranou slabšej strany je potrebné v zmysle druhej hlavy tretej časti Civilného sporového poriadku považovať spotrebiteľské spory, antidiskriminačné spory a individuálne pracovnoprávne spory.“
+- *NS SR* [3Cdo/84/2024](https://obcan.justice.sk/content/public/item/66ede462-6710-41da-84e1-cc32f604772e) — 18. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-84-2024.md)
+  > „Citované ustanovenie § 422 ods. 1 CSP obmedzuje prípustnosť dovolania pre nesprávne právne posúdenie veci tzv. majetkovým cenzom (ratione valoris).“
+  >
+  > „V prípade príslušenstva pohľadávky sa prípustnosť dovolania odvíja od rovnakých limitov, ako pri istine.“
+
 ### § 423 — Vylúčenie dovolania proti dôvodom rozhodnutia
 
 > **§ 423**
@@ -354,6 +365,15 @@ Odsek 2 zveruje súdu prvej inštancie právomoc rozhodnúť o vyrubení súdneh
 Odseky 3 a 4 upravujú kontradiktórnosť dovolacieho konania už v štádiu pred súdom prvej inštancie — dovolanie sa doručí protistrane s výzvou na vyjadrenie v lehote najmenej desať dní, pričom na oneskorené vyjadrenie sa neprihliada (prekluzívna povaha lehoty), a prípadné vyjadrenie protistrany sa doručí dovolateľovi, čím sa zabezpečuje obojstranná informovanosť strán o procesných stanoviskách.
 
 § 437 stanovuje povinnosť súdu prvej inštancie bezodkladne po uplynutí lehôt podľa § 436 ods. 3 predložiť vec dovolaciemu súdu — ide o poslednú fázu činnosti súdu prvej inštancie v dovolacom konaní, ktorou sa vec definitívne odovzdáva do právomoci Najvyššieho súdu Slovenskej republiky.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/175/2020](https://www.nsud.sk/data/att/ad6/507946.993633.pdf) — 28. 10. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-175-2020.md)
+  > „Ustanovenie § 436 ods. 1 CSP predstavuje jedinú (výnimočnú) procesnú situáciu, v ktorej súd prvej inštancie prihliada na existenciu vád dovolania a dovolateľa vyzýva na ich odstránenie.“
+  >
+  > „Ani nesprávny procesný postup súdu prvej inštancie v podobe výzvy na odstránenie vád dovolania, na vydanie ktorej neboli splnené podmienky, by nemohol prelomiť všeobecne záväzné ustanovenia zákona o podmienkach prípustnosti dovolania a týmto spôsobom dovolateľke de facto poskytnúť právne ničím neodôvodnenú výhodu v podobe predĺženia lehoty na podanie dovolania spĺňajúceho všetky potrebné náležitosti.“
+- *NS SR* [1ECdo/19/2018](https://obcan.justice.sk/content/public/item/c96d6421-a971-49c8-b336-fee63b2f4cdb) — 28. 11. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1ECdo-19-2018.md)
+  > „Ide o osobitné podmienky dovolacieho konania, ktorých nesplnenie má za následok odmietnutie dovolania. Súd prvej inštancie je povinný vyzvať dovolateľa na odstránenie týchto vád a poučiť ho o následkoch ich neodstránenia len vtedy, ak dovolateľ nebol riadne o povinnosti podľa § 429 CSP poučený v odvolacom konaní.“
 
 ### § 438 — Konanie na dovolacom súde
 

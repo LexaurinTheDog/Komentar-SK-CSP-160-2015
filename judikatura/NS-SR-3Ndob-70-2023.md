@@ -22,6 +22,13 @@
 
 *Poznámka:* Rozhodnutie sa týka výkladu prechodného ustanovenia § 471c CSP (reforma súdnej mapy); výkladové pravidlá čl. 3 sú tu aplikované.
 
+**K § 36 — Zásada väzby konania na príslušný súd a moment posudzovania príslušnosti:**
+
+> „Aplikáciou novej právnej úpravy spôsobom uvedeným v odôvodnení tohto rozhodnutia nedochádza k porušeniu procesnoprávnej zásady perpetuatio fori zakotvenej v § 36 ods. 2 CSP, keďže v tomto prípade došlo k zmene funkčnej príslušnosti súdu, na základe okamžitej aplikácie novej právnej úpravy s prihliadnutím na okolnosti, ktoré boli dané v čase začatia konania, a to konkrétne povaha sporu. Tieto rozhodujúce okolnosti nespočívajú v procesných normách upravujúcich príslušnosť súdu, ale v okolnostiach, podľa ktorých sa príslušnosť určuje, a teda ktoré sú obsiahnuté v daných procesných normách.“
+
+*Poznámka:* Rozhodnutie sa týka zmeny príslušnosti v dôsledku reformy súdnej mapy účinnej od 1. 6. 2023.
+
 ## Citované v komentári
 
 - Čl. 3 — [01-zakladne-principy-a-prva-cast-h1-h2.md](../01-zakladne-principy-a-prva-cast-h1-h2.md)
+- § 36 — Zásada väzby konania na príslušný súd a moment posudzovania príslušnosti — [02-prva-cast-tretia-hlava-prislusnost.md](../02-prva-cast-tretia-hlava-prislusnost.md)

@@ -127,6 +127,11 @@ Odsek 2 rieši situáciu, keď poradné stanovisko nebolo vydané — dovolací 
 
 Ustanovenie zakotvuje dispozičnú zásadu aj vo vzťahu k dovolaciemu konaniu — dovolateľ môže dovolanie kedykoľvek vziať späť a dovolací súd v takom prípade konanie zastaví bez toho, aby vecne skúmal dôvodnosť dovolania. Ide o obdobu späťvzatia žaloby, resp. odvolania, prispôsobenú dovolaciemu konaniu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/9/2022](https://obcan.justice.sk/content/public/item/286731a3-0c98-4717-82fa-4b6f488f19d2) — 31. 3. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-9-2022.md)
+  > „Obiter dictum dovolací súd dodáva, že vzhľadom na späťvzatie dovolania dovolateľom, ku ktorému došlo skôr, ako súd prvej inštancie vykonal úkony podľa § 436 Civilného sporového poriadku, dovolací súd nepovažoval za hospodárne odstraňovať vady postupu súdu prvej inštancie podľa § 436 Civilného sporového poriadku a o späťvzatí dovolania bez ďalšieho rozhodol.“
+
 ### § 447 — Odmietnutie dovolania
 
 > **§ 447**
@@ -270,6 +275,11 @@ Ustanovenie upravuje rozhodovanie o trovách dovolacieho konania odkazom na prim
 Odsek 2 rieši situáciu, keď dovolací súd sám rozhodnutie zmení (postupuje apelačne podľa § 449 ods. 3) — v takom prípade musí komplexne rozhodnúť o trovách všetkých troch stupňov konania (prvej inštancie, odvolacieho aj dovolacieho konania), keďže svojím rozhodnutím nahrádza výsledok celého sporu.
 
 Odsek 3 naopak rieši prípad kasačného postupu so zrušením a vrátením veci — v takom prípade o trovách pôvodného konania aj o trovách dovolacieho konania rozhoduje súd, ktorému bola vec vrátená, keďže dovolací súd v čase svojho rozhodnutia ešte nepozná konečný výsledok veci.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/7/2026](https://obcan.justice.sk/content/public/item/f61f4d26-dccf-4695-bb6d-640714d7fca8) — 28. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-7-2026.md)
+  > „O trovách dovolacieho konania rozhodol dovolací súd podľa § 453 ods. 1 CSP tak, že úspešnému žalovanému náhradu trov dovolacieho konania nepriznal, nakoľko mu v dovolacom konaní preukázateľne žiadne trovy nevnikli (k tomu viď judikát č. R 72/2018).“
 
 #### Ďalší priebeh konania
 

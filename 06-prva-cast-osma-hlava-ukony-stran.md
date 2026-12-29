@@ -271,6 +271,11 @@ Ustanovenie demonštratívnym výpočtom („najmä") vymedzuje typológiu petit
 
 Pri určovacej žalobe podľa písmena c) zákon štandardne vyžaduje preukázanie naliehavého právneho záujmu na požadovanom určení — s výnimkou, ak samotný osobitný predpis takúto potrebu preukazovania vylučuje (typicky pri určení neplatnosti právneho úkonu, kde to zákon výslovne predpokladá). Písmeno d) pripúšťa aj určenie právnej skutočnosti (na rozdiel od určenia existencie či neexistencie práva), opäť len ak to vyplýva z osobitného predpisu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/70/2024](https://obcan.justice.sk/content/public/item/dd62d865-6972-4e0d-8e0a-725ccc373363) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-70-2024.md)
+  > „Nesprávny procesný postup súdu, resp. v tomto prípade súdneho komisára nemôže ísť na ujmu účastníka konania domáhajúceho sa svojho práva. Ak boli žalobcovia nesprávne odkázaní na podanie žaloby o určenie, že sú dedičmi poručiteľa, je nutné ich žalobu o určenie, že listina o vydedení, prípadne závet poručiteľa sú neplatnými právnymi úkonmi považovať za žalobu, ktorou sa domáhajú v zmysle odkazu dedičského súdu určenia svojho dedičského práva a teda za žalobu, na podanie ktorej boli dedičským súdom odkázaní podľa § 194 ods. 1 CMP. Ich žaloba je preto procesne prípustná podľa § 137 písm. d) CSP, keď ide o žalobu na určenie právnej skutočnosti, ktorá vyplýva z osobitného zákona. Príliš formalistický a reštriktívny výklad bez zohľadnenia špecifických osobitostí prejednávaného prípadu uplatnený v tejto veci súdmi nižších inštancií viedol k odmietnutiu prístupu k súdu, ktorý tvorí imanentnú zložku práva na spravodlivé súdne konanie.“
+
 ### § 138 — Zjavne nedôvodná žaloba
 
 > **§ 138**

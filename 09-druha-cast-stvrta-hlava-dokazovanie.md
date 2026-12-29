@@ -24,6 +24,15 @@ Odsek 2 zakotvuje úzko vymedzenú výnimku z zásady, že súd vykonáva len na
 
 Odsek 3 dopĺňa okruh dôkazov, ktoré súd môže vykonať z úradnej povinnosti — ide o dôkazy smerujúce k zisteniu procesných podmienok (napríklad právomoci, príslušnosti, spôsobilosti byť účastníkom), vykonateľnosti budúceho rozhodnutia a obsahu cudzieho práva. Tieto otázky totiž nepatria do dispozície strán, ale sú predpokladom riadneho výkonu súdnej právomoci, a preto ich súd musí objasniť z vlastnej iniciatívy bez ohľadu na procesnú aktivitu strán.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/182/2024](https://obcan.justice.sk/content/public/item/87bce8dd-c09e-40d4-a325-3ab9d27925c3) — 31. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-182-2024.md)
+  > „Nemožno sa stotožniť ani s tvrdením žalovaného 3/, že súd sa mal ex offo obrátiť na Kriminalisticko - expertízny ústav PZ a nechať znalecký posudok vypracovať na náklady štátu, keďže súdu takáto povinnosť z CSP nevyplývala. Ako už bolo uvedené, súd rozhoduje iba o tom, ktoré z navrhnutých dôkazov vykoná (§ 185 ods. 1 CSP), teda rozhoduje o vykonaní iba tých dôkazov, ktoré navrhli samotné strany sporu.“
+  >
+  > „V prípade daného znaleckého posudku potom nešlo o taký dôkaz, ktorý by vyplýval z verejných registrov alebo zoznamov, nešlo ani o dôkaz, ktorým by súd zisťoval, či boli v danej veci splnené procesné podmienky, príp. či navrhované rozhodnutie bude vykonateľné, a napokon nešlo ani o dôkaz na zistenie cudzieho práva, iba v prípadoch ktorých, súd môže (hoci nemusí) vykonať takýto dôkaz aj bez návrhu.“
+- *NS SR* [5Cdo/118/2023](https://obcan.justice.sk/content/public/item/b8778838-44b2-4213-89b7-5ccfc3048071) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-118-2023.md)
+  > „Dokazovanie je časť civilného súdneho konania, v rámci ktorej si súd vytvára poznatky potrebné na rozhodnutie vo veci. Právomoc konať o veci, ktorej sa návrh týka, v sebe obsahuje právomoc posúdiť, či a aké dôkazy na zistenie skutkového stavu sú potrebné a akým spôsobom sa zabezpečí dôkaz na jeho vykonanie (I. ÚS 52/03). … Posúdenie návrhov na vykonanie dokazovania a rozhodnutie, ktoré z nich budú v rámci dokazovania vykonané, je vždy vecou súdu (viď § 185 ods. 1 CSP), a nie strán sporu.“
+
 ### § 186 — Skutočnosti, ktoré sa nedokazujú
 
 > **§ 186**
@@ -103,6 +112,15 @@ Zákon výslovne odkazuje na primerané použitie ustanovenia o mlčanlivosti sv
 Ustanovenie zakotvuje zásadu voľného hodnotenia dôkazov, ktorá je jedným z pilierov civilného procesu. Súd nie je viazaný vopred stanovenými dôkaznými pravidlami (napríklad hierarchiou dôkazných prostriedkov) a hodnotí dôkazy podľa vlastnej úvahy, pričom musí posúdiť jednak vierohodnosť a výpovednú hodnotu každého dôkazu samostatne, jednak súvislosti medzi jednotlivými dôkazmi navzájom a vo vzťahu k všetkému, čo v konaní vyšlo najavo. Táto úvaha nie je ľubovoľná — musí byť logická, musí zohľadňovať všetky vykonané dôkazy a jej výsledok sa musí premietnuť do odôvodnenia rozhodnutia.
 
 Odsek 2 vyjadruje zásadu, že v civilnom procese v zásade neexistujú dôkazy s formálne vopred danou vyššou dôkaznou silou — vierohodnosť ktoréhokoľvek dôkazu možno v zásade spochybniť, ak zákon výslovne neustanovuje inak (ako je to napríklad pri verejných listinách podľa § 205, ktoré požívajú osobitnú dôkaznú prezumpciu).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/22/2024](https://obcan.justice.sk/content/public/item/5320bedc-a1e4-4757-bc55-fcda4555b87b) — 31. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-22-2024.md)
+  > „Hodnotenie dôkazov je činnosť súdu, pri ktorej hodnotí vykonané dôkazy z hľadiska ich pravdivosti a dôležitosti pre rozhodnutie. Aktuálna procesná právna úprava vychádza (rovnako ako právna úprava Občianskeho súdneho poriadku účinná do 30. júna 2016) zo zásady voľného hodnotenia dôkazov, vyplývajúcej z ústavného princípu nezávislosti súdov. … znamená, že záver, ktorý si sudca z vykonaných dôkazov urobí, je vecou jeho vnútorného presvedčenia a jeho logického myšlienkového postupu. Postup sudcu ale neznamená, že sudca nie je viazaný ústavnými princípmi predvídateľnosti a zákonnosti rozhodnutia. Naopak, konečné meritórne rozhodnutie musí vykazovať logickú, funkčnú a teleologickú zhodu s priebehom konania“
+  >
+  > „V prípade nesprávnosti hodnotenia dôkazov však nejde o dôvod zakladajúci prípustnosť dovolania podľa § 420 písm. f) CSP. Porušením práva na spravodlivý proces nie je iné hodnotenie vykonaných dôkazov súdom, než aké sú predstavy strany, resp. strán sporu.“
+- *NS SR* [8Cdo/182/2024](https://obcan.justice.sk/content/public/item/87bce8dd-c09e-40d4-a325-3ab9d27925c3) — 31. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-182-2024.md)
+  > „Pri hodnotení dôkazov je súd viazaný tiež skutkovým stavom veci, a teda nie je prípustný eklektický a neopodstatnený výber dôkazov smerujúci k jednostranným záverom. Zásada voľného hodnotenia dôkazov je totiž limitovaná požiadavkou nadväznosti medzi skutkovými zisteniami súdu získanými v procese dokazovania, úvahami súdu v procese hodnotenia dôkazov a jeho právnymi závermi (I. ÚS 114/2008).“
 
 ### § 192 — Domnienka
 

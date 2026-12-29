@@ -117,6 +117,13 @@ Pri odstrániteľnom nedostatku (odsek 3) zákon ukladá súdu povinnosť urobi�
 
 Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu umožňuje reagovať primerane povahe zisteného nedostatku — buď okamžitým zastavením konania, alebo pokusom o nápravu s odloženým zastavením ako krajným riešením v prípade neúspechu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obo/4/2022](https://obcan.justice.sk/content/public/item/d75a5bf1-2732-49cb-81ce-b98b9349d262) — 30. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obo-4-2022.md)
+  > „Najvyšší súd úvodom zdôrazňuje, že povinné právne zastúpenie je procesnou podmienkou, ktorú je konajúci súd povinný skúmať kedykoľvek (§ 161 ods. 1 CSP). Nedostatok procesnej podmienky predstavuje pre konajúci súd takú prekážku, pre ktorú nie je možné v konaní ďalej konať a rozhodnúť. Nedostatok povinného právneho zastúpenia je považovaný za odstrániteľný nedostatok procesnej podmienky, pri jeho odstránení súd postupuje podľa právnej úpravy obsiahnutej v ust. § 90 ods. 2 CSP, ktorá predstavuje osobitnú úpravu odstraňovania a následkov nedostatku povinného právneho zastúpenia (ako konkrétneho nedostatku procesnej podmienky) vo vzťahu k všeobecnej úprave odstraňovania a následkov nedostatku procesnej podmienky obsiahnutej v ust. § 161 ods. 2 a 3 CSP.“
+- *NS SR* [4Cdo/11/2023](https://obcan.justice.sk/content/public/item/d442bd36-4c39-418c-96c4-55c9c78b59a1) — 25. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-11-2023.md)
+  > „Medzi základné procesné podmienky, ktoré má súd povinnosť skúmať aj bez návrhu v priebehu celého konania, patrí aj civilno-procesná subjektivita, t. j. spôsobilosť byť stranou sporu. Táto spôsobilosť je zásadne konštruovaná tak, že sa prekrýva s hmotnoprávnou subjektivitou vo význame spôsobilosti mať práva a povinnosti podľa hmotného práva, teda so samotnou existenciou subjektu, ktorému má patriť.“
+
 ### Prerušenie konania
 
 ### § 162 — Dôvody prerušenia konania
