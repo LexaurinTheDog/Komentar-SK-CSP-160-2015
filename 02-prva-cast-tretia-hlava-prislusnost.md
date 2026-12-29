@@ -24,6 +24,13 @@ Vecná príslušnosť je jednou z procesných podmienok konania, ktorej nedostat
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Ndob/34/2025](https://obcan.justice.sk/content/public/item/243b6fda-a51b-4919-88d8-75c601b40630) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndob-34-2025.md)
+  > „Na prejednanie a rozhodnutie predmetného občianskoprávneho sporu proti právnickej osobe so sídlom v obvode Mestského súdu Bratislava IV je podľa § 12 ods. 2, § 13 a § 15 ods. 1 CSP v spojení s § 2 ods. 4 zákona č. 371/2004 Z. z. príslušný Mestský súd Bratislava IV.“
+- *NS SR* [2Ndob/37/2024](https://obcan.justice.sk/content/public/item/08c36017-d648-4b60-84a5-cfcd82e7f4a4) — 24. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-37-2024.md)
+  > „V tomto prípade sa neuplatnia iné ustanovenia zákona, pretože nevyšli najavo iné okolnosti určujúce príslušnosť súdu ako adresa sídla žalovaného v zmysle § 15 ods. 1 CSP. 12. Vzhľadom na adresu sídla žalovaného a povahu sporu, v ktorom nie je daná kauzálna príslušnosť súdu, je (vecne a miestne) príslušný súd na prejednanie veci Okresný súd Levice v zmysle § 12 ods. 1 CSP v spojení s § 13 CSP, § 15 ods. 1 CSP a § 2 ods. 12 zákona č. 371/2004 Z. z.“
+
 ## Druhý diel — Miestna príslušnosť súdu
 
 ### Všeobecná miestna príslušnosť
@@ -39,6 +46,15 @@ Vecná príslušnosť je jednou z procesných podmienok konania, ktorej nedostat
 Ustanovenie vyjadruje tradičnú zásadu civilného procesu „actor sequitur forum rei" — žalobca musí žalovať na súde žalovaného, nie naopak. Táto zásada chráni žalovaného ako procesnú stranu, ktorá sa ocitá v konaní bez vlastnej iniciatívy, pred nutnosťou brániť sa na súde vzdialenom od miesta jej bydliska či sídla.
 
 Pravidlo všeobecnej miestnej príslušnosti sa uplatní vždy, pokiaľ zákon neustanovuje osobitnú alebo výlučnú miestnu príslušnosť (§ 19 a § 20) alebo pokiaľ nejde o niektorý z prípadov kauzálnej príslušnosti, ktorá modifikuje aj miestnu príslušnosť tým, že koncentruje agendu na konkrétny súd s celoštátnym alebo rozšíreným obvodom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Ndob/50/2024](https://obcan.justice.sk/content/public/item/0ab9b9ca-c3c6-46b2-ba1c-ddf12f772263) — 30. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Ndob-50-2024.md)
+  > „Ako vyplýva z § 22 písm. e) CSP Okresný súd Prešov je príslušným na konanie v obchodnoprávnych sporoch len pre obvod Krajského súdu v Prešove. Rovnako však je miestne príslušným súdom aj pre spory občianskoprávnej povahy, ak je táto miestna príslušnosť daná v zmysle § 13 až § 15 CSP podľa sídla, resp. trvalého pobytu žalovaného (prípadne je daná táto miestna príslušnosť podľa § 16 až § 20 CSP).“
+- *NS SR* [5Ndc/12/2019](https://www.nsud.sk/data/att/c0d/643213.bfe0bc.pdf) — 27. 11. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Ndc-12-2019.md)
+  > „Súdom príslušným na prejednanie veci podľa Civilného sporového poriadku v zmysle uvedeného ustanovenia sa rozumie ten súd, u ktorého je daná nielen miestna príslušnosť, ale aj príslušnosť vecná, kauzálna a funkčná.“
+  >
+  > „Na konanie v individuálnych pracovnoprávnych sporoch a v sporoch z kolektívnych pracovnoprávnych vzťahov, štrajku a výluky sú príslušné okresné súdy podľa § 23 písm. a/ až h/ CSP, a to vždy pre celý obvod krajského súdu, v ktorom sa daný okresný súd nachádza. 14. Pre určenie obvodu je rozhodujúci všeobecný súd žalovaného, ak nie je ustanovené inak (§ 13 CSP).“
 
 ### § 14 — Všeobecný súd fyzickej osoby
 
@@ -516,6 +532,13 @@ Odsek 3 určuje, kto o prikázaní rozhoduje — je to súd, ktorý je najbliž�
 Vecná, kauzálna a funkčná príslušnosť patria medzi procesné podmienky konania, ktorých existenciu súd skúma z úradnej moci (ex officio), bez potreby námietky strany. Pravidlom je, že túto príslušnosť súd skúma počas celého konania — teda aj v neskorších štádiách môže dospieť k záveru, že nie je príslušný, a postupovať podľa § 43.
 
 Zákon však stanovuje časové obmedzenie pre skúmanie kauzálnej príslušnosti v obchodnoprávnych sporoch (§ 22) — tú súd skúma len do otvorenia pojednávania alebo predbežného prejednania sporu. Po tomto momente sa nedostatok kauzálnej príslušnosti v obchodnoprávnych sporoch už nezohľadňuje, čo prináša procesnú stabilitu a bráni tomu, aby sa už pokročilé konanie zmarilo neskorým zistením nesprávnej kauzálnej príslušnosti v tejto agende.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Ndob/47/2023](https://obcan.justice.sk/content/public/item/93a5d500-9f84-4dda-8a78-ba086e906aa2) — 11. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-47-2023.md)
+  > „Takáto dvojkoľajnosť však nebola nielen zákonodarcom v rámci prijímania tzv. reformy súdnej mapy sledovaná, ale nie je ani právnym poriadkom predpokladaná ako je to naopak v prípade kauzálnej príslušnosti v obchodnoprávnych sporoch. Totiž naproti danej príslušnosti súd skúma funkčnú príslušnosť podľa § 40 CSP počas celého konania, pričom jej nedostatok nie je možné nijako zhojiť.“
+- *NS SR* [3Ndob/65/2023](https://obcan.justice.sk/content/public/item/80e7905c-8c56-45ae-85bf-b23ff1662590) — 14. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-65-2023.md)
+  > „Pri namietanom faktickom prechode výkonu súdnictva, ku ktorému dochádza zmenou funkčnej príslušnosti v odvolacích konaniach začatých do 31. mája 2023, najvyšší súd uvádza, že krajský súd je povinný skúmať svoju funkčnú príslušnosť počas celého konania (§ 40 CSP). Preto pokiaľ v priebehu odvolacieho konania príde k zmene právnej úpravy funkčnej príslušnosti, je na zákonodarcovi, aby zrozumiteľne a jednoznačne upravil, či s ohľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy a s ohľadom na povinnosť súdu skúmať svoju funkčnú príslušnosť počas celého konania podľa § 40 CSP, zostáva zachovaná funkčná príslušnosť v konaniach začatých podľa prechádzajúcej právnej úpravy, a to prijatím prechodného ustanovenia, ktoré v rámci novely prijaté nebolo.“
 
 ### § 41 — Skúmanie miestnej príslušnosti
 

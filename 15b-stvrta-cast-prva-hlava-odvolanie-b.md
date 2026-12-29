@@ -94,6 +94,13 @@ Ustanovenie zakotvuje princíp primeranej subsidiárnej aplikácie ustanovení o
 
 Odsek 2 stanovuje výnimku z tejto subsidiarity — inštitút pristúpenia subjektov (rozšírenie okruhu strán konania o ďalšieho účastníka počas konania) sa v odvolacom konaní nepoužije. Dôvodom je, že odvolacie konanie je viazané na predmet a rozsah, v akom bola vec už prejednaná a rozhodnutá pred súdom prvej inštancie, a pripustenie nových subjektov by narušilo túto väzbu a rozšírilo by predmet odvolacieho konania nad rámec pôvodne prejednávanej veci.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/159/2023](https://obcan.justice.sk/content/public/item/f75c8857-9f61-4a7a-82d7-5e8dd62208e8) — 16. 10. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-159-2023.md)
+  > „V čase, keď došlo k zmene právneho názoru, bol predmetný spor v odvolacom konaní a žalobca už nemohol na túto zmenu reagovať (§ 378 ods. 2 CSP).“
+  >
+  > „V danom prípade takouto alternatívou je obmedzená retrospektíva, ktorá umožňuje aplikáciu novej judikatúry veľkého senátu len na spory začaté po jej vydaní, pričom na spor, ktorý prebieha od roku 2008 a v ktorom žalobca nemal procesnú možnosť reagovať na zásadnú zmenu judikatúry (§ 378 ods. 2 CSP), sa aj naďalej uplatní dovtedajší výklad.“
+
 ### § 379 — Viazanosť rozsahom odvolania
 
 > **§ 379**
@@ -346,6 +353,11 @@ Ustanovenie taxatívne vymenúva dôvody, pre ktoré odvolací súd napadnuté r
 Prvým dôvodom je nesplnenie procesných podmienok. Druhým je závažné porušenie procesných práv strany súdom prvej inštancie dosahujúce intenzitu porušenia práva na spravodlivý proces, avšak iba za predpokladu, že tento nedostatok nemožno napraviť už v konaní pred odvolacím súdom — ak náprava možná je (napríklad zopakovaním úkonu priamo v odvolacom konaní), k zrušeniu sa nepristúpi. Tretím dôvodom je nevykonanie navrhovaných dôkazov súdom prvej inštancie v dôsledku nesprávneho právneho posúdenia veci, opäť len vtedy, ak nie je účelnejšie, aby dokazovanie doplnil priamo odvolací súd (porov. § 384 ods. 1 a 2). Štvrtým dôvodom je situácia, keď nejde o rozhodnutie vo veci samej a dôvody, pre ktoré bolo vydané, medzičasom zanikli alebo vôbec neexistovali.
 
 Odsek 2 upravuje osobitný prípad previazaný s dôvodmi dovolania podľa § 365 ods. 2 — ak sú dané tieto odvolacie dôvody, odvolací súd nezruší len samotné odvolaním napadnuté rozhodnutie vo veci samej, ale zároveň zruší aj právoplatné uznesenie, ktoré rozhodnutiu vo veci samej predchádzalo. Ide teda o prípad, keď vadnosť konania siaha až k skoršiemu, už právoplatnému uzneseniu, ktoré je nutné zrušiť spolu s rozhodnutím vo veci samej, aby bola náprava komplexná.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/187/2024](https://obcan.justice.sk/content/public/item/2cf06ddd-0011-4ff2-b5f5-ed76ee8cfa87) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-187-2024.md)
+  > „Dovolací súd konštatuje, že nie je pritom možné vychádzať z rozhodnutia R 52/2012 (pozri vety z bodu 11. nálezu ústavného súdu:,, Východiská rozhodnutia najvyššieho súdu, ktoré viedli k odmietnutiu dovolania sťažovateľov, sú tak zjavne nesprávne, a preto v rozpore s ich ústavnými právami na súdnu ochranu a spravodlivé súdne konanie. Je tomu tak preto, že najvyšší súd pri svojich úvahách vychádzal z rozhodnutia R 52/2012, ktoré bolo prijaté v období účinnosti Občianskeho súdneho poriadku, ktorý neobsahoval konštrukcie obsiahnuté v § 365 ods. 2 a § 389 ods. 2 CSP.“). Preto túto právnu otázku procesného charakteru, otázku ne/pripustenia zmeny žaloby posudzoval ako novú právnu otázku (§ 421 ods. 1 písm. b) CSP) s ohľadom na ust. § 365 ods. 1, 2 a § 389 ods. 2 CSP.“
 
 ### § 390 — Rozhodnutie odvolacieho súdu vo veci samej
 

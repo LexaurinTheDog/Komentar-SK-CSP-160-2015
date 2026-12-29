@@ -1,6 +1,6 @@
 # Judikatúra citovaná v komentári (CSP-160-2015)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 64 rozhodnutí, 69 citácií pri 39 z 496 komentovaných ustanovení.
+Tento priečinok obsahuje rozhodnutia citované v komentári — 96 rozhodnutí, 102 citácií pri 58 z 496 komentovaných ustanovení.
 
 **Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
@@ -8,24 +8,34 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 64 rozhodnutí,
 |---|---|---|---|---|---|
 | NS SR | [10Cdo/1/2026](NS-SR-10Cdo-1-2026.md) | 30. 6. 2026 | uznesenie | § 447 | [NS-SR-10Cdo-1-2026.md](NS-SR-10Cdo-1-2026.md) |
 | NS SR | [1Cdo/151/2022](NS-SR-1Cdo-151-2022.md) | 20. 3. 2024 | uznesenie | § 470 | [NS-SR-1Cdo-151-2022.md](NS-SR-1Cdo-151-2022.md) |
+| NS SR | [1Cdo/187/2024](NS-SR-1Cdo-187-2024.md) | 26. 3. 2025 | uznesenie | § 389 | [NS-SR-1Cdo-187-2024.md](NS-SR-1Cdo-187-2024.md) |
 | NS SR | [1Cdo/21/2022](NS-SR-1Cdo-21-2022.md) | 25. 10. 2023 | uznesenie | § 440 | [NS-SR-1Cdo-21-2022.md](NS-SR-1Cdo-21-2022.md) |
 | NS SR | [1Cdo/51/2024](NS-SR-1Cdo-51-2024.md) | 26. 8. 2025 | uznesenie | § 256 | [NS-SR-1Cdo-51-2024.md](NS-SR-1Cdo-51-2024.md) |
 | NS SR | [1Cdo/70/2024](NS-SR-1Cdo-70-2024.md) | 28. 4. 2026 | uznesenie | § 137 | [NS-SR-1Cdo-70-2024.md](NS-SR-1Cdo-70-2024.md) |
 | NS SR | [1Cdo/77/2025](NS-SR-1Cdo-77-2025.md) | 27. 5. 2026 | uznesenie | § 255 | [NS-SR-1Cdo-77-2025.md](NS-SR-1Cdo-77-2025.md) |
 | NS SR | [1CdoPr/2/2025](NS-SR-1CdoPr-2-2025.md) | 28. 1. 2026 | uznesenie | § 162 | [NS-SR-1CdoPr-2-2025.md](NS-SR-1CdoPr-2-2025.md) |
 | NS SR | [1ECdo/19/2018](NS-SR-1ECdo-19-2018.md) | 28. 11. 2018 | uznesenie | § 436 | [NS-SR-1ECdo-19-2018.md](NS-SR-1ECdo-19-2018.md) |
+| NS SR | [1KO/15/2020](NS-SR-1KO-15-2020.md) | 25. 11. 2020 | uznesenie | § 11 | [NS-SR-1KO-15-2020.md](NS-SR-1KO-15-2020.md) |
+| NS SR | [1Ndob/34/2025](NS-SR-1Ndob-34-2025.md) | 30. 9. 2025 | uznesenie | § 12 | [NS-SR-1Ndob-34-2025.md](NS-SR-1Ndob-34-2025.md) |
+| NS SR | [1Obdo/16/2018](NS-SR-1Obdo-16-2018.md) | 27. 8. 2018 | uznesenie | § 61 | [NS-SR-1Obdo-16-2018.md](NS-SR-1Obdo-16-2018.md) |
+| NS SR | [1Obdo/29/2018](NS-SR-1Obdo-29-2018.md) | 20. 6. 2019 | uznesenie | § 132 | [NS-SR-1Obdo-29-2018.md](NS-SR-1Obdo-29-2018.md) |
 | NS SR | [1Obdo/37/2022](NS-SR-1Obdo-37-2022.md) | 21. 6. 2023 | uznesenie | § 385 | [NS-SR-1Obdo-37-2022.md](NS-SR-1Obdo-37-2022.md) |
 | NS SR | [1Obdo/57/2019](NS-SR-1Obdo-57-2019.md) | 20. 5. 2020 | uznesenie | § 383 | [NS-SR-1Obdo-57-2019.md](NS-SR-1Obdo-57-2019.md) |
 | NS SR | [1XEObd/9/2024](NS-SR-1XEObd-9-2024.md) | 18. 11. 2025 | uznesenie | § 470 | [NS-SR-1XEObd-9-2024.md](NS-SR-1XEObd-9-2024.md) |
 | NS SR | [1XObdo/368/2017](NS-SR-1XObdo-368-2017.md) | 22. 11. 2017 | uznesenie | § 212; § 392 | [NS-SR-1XObdo-368-2017.md](NS-SR-1XObdo-368-2017.md) |
 | NS SR | [2Cdo/162/2024](NS-SR-2Cdo-162-2024.md) | 30. 4. 2026 | rozsudok | § 220 | [NS-SR-2Cdo-162-2024.md](NS-SR-2Cdo-162-2024.md) |
 | NS SR | [2Cdo/162/2025](NS-SR-2Cdo-162-2025.md) | 30. 4. 2026 | uznesenie | § 262 | [NS-SR-2Cdo-162-2025.md](NS-SR-2Cdo-162-2025.md) |
+| NS SR | [2Cdo/177/2022](NS-SR-2Cdo-177-2022.md) | 15. 2. 2024 | uznesenie | § 48 | [NS-SR-2Cdo-177-2022.md](NS-SR-2Cdo-177-2022.md) |
 | NS SR | [2Cdo/260/2019](NS-SR-2Cdo-260-2019.md) | 30. 4. 2020 | uznesenie | § 212 | [NS-SR-2Cdo-260-2019.md](NS-SR-2Cdo-260-2019.md) |
 | NS SR | [2Cdo/283/2021](NS-SR-2Cdo-283-2021.md) | 29. 11. 2023 | uznesenie | § 455 | [NS-SR-2Cdo-283-2021.md](NS-SR-2Cdo-283-2021.md) |
 | NS SR | [2Cdo/320/2021](NS-SR-2Cdo-320-2021.md) | 26. 10. 2023 | rozhodnutie | § 393 | [NS-SR-2Cdo-320-2021.md](NS-SR-2Cdo-320-2021.md) |
 | NS SR | [2CdoPr/10/2024](NS-SR-2CdoPr-10-2024.md) | 29. 10. 2024 | rozsudok | § 392 | [NS-SR-2CdoPr-10-2024.md](NS-SR-2CdoPr-10-2024.md) |
 | NS SR | [2Ndob/129/2023](NS-SR-2Ndob-129-2023.md) | 22. 8. 2024 | uznesenie | § 34 | [NS-SR-2Ndob-129-2023.md](NS-SR-2Ndob-129-2023.md) |
+| NS SR | [2Ndob/37/2024](NS-SR-2Ndob-37-2024.md) | 24. 10. 2024 | uznesenie | § 12 | [NS-SR-2Ndob-37-2024.md](NS-SR-2Ndob-37-2024.md) |
 | NS SR | [2Ndob/41/2025](NS-SR-2Ndob-41-2025.md) | 29. 1. 2026 | uznesenie | § 43 | [NS-SR-2Ndob-41-2025.md](NS-SR-2Ndob-41-2025.md) |
+| NS SR | [2Obdo/17/2025](NS-SR-2Obdo-17-2025.md) | 23. 10. 2025 | uznesenie | § 219 | [NS-SR-2Obdo-17-2025.md](NS-SR-2Obdo-17-2025.md) |
+| NS SR | [2Obdo/34/2023](NS-SR-2Obdo-34-2023.md) | 26. 9. 2024 | uznesenie | Čl. 17 | [NS-SR-2Obdo-34-2023.md](NS-SR-2Obdo-34-2023.md) |
+| NS SR | [2Obdo/6/2024](NS-SR-2Obdo-6-2024.md) | 20. 2. 2025 | uznesenie | § 52 | [NS-SR-2Obdo-6-2024.md](NS-SR-2Obdo-6-2024.md) |
 | NS SR | [2Obdo/6/2026](NS-SR-2Obdo-6-2026.md) | 31. 3. 2026 | uznesenie | § 43 | [NS-SR-2Obdo-6-2026.md](NS-SR-2Obdo-6-2026.md) |
 | NS SR | [2Obdo/7/2026](NS-SR-2Obdo-7-2026.md) | 28. 5. 2026 | uznesenie | § 453 | [NS-SR-2Obdo-7-2026.md](NS-SR-2Obdo-7-2026.md) |
 | NS SR | [2Obdo/8/2025](NS-SR-2Obdo-8-2025.md) | 26. 2. 2026 | uznesenie | § 449 | [NS-SR-2Obdo-8-2025.md](NS-SR-2Obdo-8-2025.md) |
@@ -34,27 +44,44 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 64 rozhodnutí,
 | NS SR | [2Obo/4/2022](NS-SR-2Obo-4-2022.md) | 30. 11. 2023 | uznesenie | § 161 | [NS-SR-2Obo-4-2022.md](NS-SR-2Obo-4-2022.md) |
 | NS SR | [2XObdo/11/2019](NS-SR-2XObdo-11-2019.md) | 30. 4. 2019 | uznesenie | § 452 | [NS-SR-2XObdo-11-2019.md](NS-SR-2XObdo-11-2019.md) |
 | NS SR | [3Cdo/107/2024](NS-SR-3Cdo-107-2024.md) | 28. 1. 2026 | uznesenie | § 444 | [NS-SR-3Cdo-107-2024.md](NS-SR-3Cdo-107-2024.md) |
+| NS SR | [3Cdo/28/2024](NS-SR-3Cdo-28-2024.md) | 25. 2. 2026 | uznesenie | § 3 | [NS-SR-3Cdo-28-2024.md](NS-SR-3Cdo-28-2024.md) |
+| NS SR | [3Cdo/64/2024](NS-SR-3Cdo-64-2024.md) | 18. 9. 2024 | uznesenie | § 355 | [NS-SR-3Cdo-64-2024.md](NS-SR-3Cdo-64-2024.md) |
 | NS SR | [3Cdo/84/2024](NS-SR-3Cdo-84-2024.md) | 18. 11. 2025 | uznesenie | § 422 | [NS-SR-3Cdo-84-2024.md](NS-SR-3Cdo-84-2024.md) |
+| NS SR | [3Ndob/47/2023](NS-SR-3Ndob-47-2023.md) | 11. 12. 2023 | uznesenie | § 40 | [NS-SR-3Ndob-47-2023.md](NS-SR-3Ndob-47-2023.md) |
+| NS SR | [3Ndob/65/2023](NS-SR-3Ndob-65-2023.md) | 14. 11. 2023 | uznesenie | § 40 | [NS-SR-3Ndob-65-2023.md](NS-SR-3Ndob-65-2023.md) |
 | NS SR | [3Ndob/70/2023](NS-SR-3Ndob-70-2023.md) | 11. 12. 2023 | uznesenie | Čl. 3; § 36 | [NS-SR-3Ndob-70-2023.md](NS-SR-3Ndob-70-2023.md) |
 | NS SR | [3Obdo/2/2025](NS-SR-3Obdo-2-2025.md) | 25. 3. 2026 | uznesenie | § 422 | [NS-SR-3Obdo-2-2025.md](NS-SR-3Obdo-2-2025.md) |
+| NS SR | [3Obdo/40/2024](NS-SR-3Obdo-40-2024.md) | 11. 12. 2025 | uznesenie | Čl. 17 | [NS-SR-3Obdo-40-2024.md](NS-SR-3Obdo-40-2024.md) |
+| NS SR | [3Obdo/52/2023](NS-SR-3Obdo-52-2023.md) | 29. 1. 2025 | uznesenie | § 61 | [NS-SR-3Obdo-52-2023.md](NS-SR-3Obdo-52-2023.md) |
 | NS SR | [3Obdo/9/2022](NS-SR-3Obdo-9-2022.md) | 31. 3. 2022 | uznesenie | § 446 | [NS-SR-3Obdo-9-2022.md](NS-SR-3Obdo-9-2022.md) |
+| NS SR | [4Cdo/104/2023](NS-SR-4Cdo-104-2023.md) | 28. 5. 2024 | uznesenie | § 219 | [NS-SR-4Cdo-104-2023.md](NS-SR-4Cdo-104-2023.md) |
 | NS SR | [4Cdo/11/2023](NS-SR-4Cdo-11-2023.md) | 25. 9. 2023 | uznesenie | § 161 | [NS-SR-4Cdo-11-2023.md](NS-SR-4Cdo-11-2023.md) |
 | NS SR | [4Cdo/131/2024](NS-SR-4Cdo-131-2024.md) | 25. 2. 2026 | uznesenie | § 385 | [NS-SR-4Cdo-131-2024.md](NS-SR-4Cdo-131-2024.md) |
 | NS SR | [4Cdo/182/2024](NS-SR-4Cdo-182-2024.md) | 29. 4. 2026 | uznesenie | § 220 | [NS-SR-4Cdo-182-2024.md](NS-SR-4Cdo-182-2024.md) |
 | NS SR | [4Cdo/224/2020](NS-SR-4Cdo-224-2020.md) | 25. 5. 2022 | uznesenie | § 385 | [NS-SR-4Cdo-224-2020.md](NS-SR-4Cdo-224-2020.md) |
+| NS SR | [4Cdo/322/2020](NS-SR-4Cdo-322-2020.md) | 30. 11. 2022 | rozsudok | § 64 | [NS-SR-4Cdo-322-2020.md](NS-SR-4Cdo-322-2020.md) |
+| NS SR | [4CdoPr/2/2025](NS-SR-4CdoPr-2-2025.md) | 27. 5. 2025 | uznesenie | § 325 | [NS-SR-4CdoPr-2-2025.md](NS-SR-4CdoPr-2-2025.md) |
+| NS SR | [4Nc/4/2024](NS-SR-4Nc-4-2024.md) | 6. 5. 2024 | uznesenie | § 52 | [NS-SR-4Nc-4-2024.md](NS-SR-4Nc-4-2024.md) |
+| NS SR | [4Ndob/50/2024](NS-SR-4Ndob-50-2024.md) | 30. 6. 2025 | uznesenie | § 13 | [NS-SR-4Ndob-50-2024.md](NS-SR-4Ndob-50-2024.md) |
 | NS SR | [4Obdo/10/2025](NS-SR-4Obdo-10-2025.md) | 30. 4. 2026 | uznesenie | § 387 | [NS-SR-4Obdo-10-2025.md](NS-SR-4Obdo-10-2025.md) |
 | NS SR | [4ObdoG/1/2024](NS-SR-4ObdoG-1-2024.md) | 22. 12. 2025 | uznesenie | § 162 | [NS-SR-4ObdoG-1-2024.md](NS-SR-4ObdoG-1-2024.md) |
 | NS SR | [5Cdo/118/2023](NS-SR-5Cdo-118-2023.md) | 27. 6. 2024 | rozsudok | § 185 | [NS-SR-5Cdo-118-2023.md](NS-SR-5Cdo-118-2023.md) |
+| NS SR | [5Cdo/166/2023](NS-SR-5Cdo-166-2023.md) | 28. 11. 2024 | uznesenie | § 61 | [NS-SR-5Cdo-166-2023.md](NS-SR-5Cdo-166-2023.md) |
+| NS SR | [5Cdo/173/2024](NS-SR-5Cdo-173-2024.md) | 11. 2. 2026 | opravné uznesenie | § 234 | [NS-SR-5Cdo-173-2024.md](NS-SR-5Cdo-173-2024.md) |
+| NS SR | [5Cdo/5/2025](NS-SR-5Cdo-5-2025.md) | 22. 1. 2026 | uznesenie | § 63 | [NS-SR-5Cdo-5-2025.md](NS-SR-5Cdo-5-2025.md) |
 | NS SR | [5CdoPr/10/2023](NS-SR-5CdoPr-10-2023.md) | 11. 12. 2025 | rozsudok | § 162 | [NS-SR-5CdoPr-10-2023.md](NS-SR-5CdoPr-10-2023.md) |
+| NS SR | [5Ndc/12/2019](NS-SR-5Ndc-12-2019.md) | 27. 11. 2019 | uznesenie | § 13 | [NS-SR-5Ndc-12-2019.md](NS-SR-5Ndc-12-2019.md) |
 | NS SR | [5Ndob/20/2024](NS-SR-5Ndob-20-2024.md) | 30. 7. 2024 | uznesenie | § 34 | [NS-SR-5Ndob-20-2024.md](NS-SR-5Ndob-20-2024.md) |
 | NS SR | [5Obdo/12/2025](NS-SR-5Obdo-12-2025.md) | 22. 12. 2025 | uznesenie | § 380 | [NS-SR-5Obdo-12-2025.md](NS-SR-5Obdo-12-2025.md) |
 | NS SR | [5Obdo/18/2019](NS-SR-5Obdo-18-2019.md) | 16. 4. 2020 | uznesenie | § 440 | [NS-SR-5Obdo-18-2019.md](NS-SR-5Obdo-18-2019.md) |
 | NS SR | [5Obdo/20/2024](NS-SR-5Obdo-20-2024.md) | 22. 12. 2025 | uznesenie | § 449 | [NS-SR-5Obdo-20-2024.md](NS-SR-5Obdo-20-2024.md) |
+| NS SR | [5Obdo/3/2020](NS-SR-5Obdo-3-2020.md) | 25. 2. 2020 | rozsudok | § 64 | [NS-SR-5Obdo-3-2020.md](NS-SR-5Obdo-3-2020.md) |
 | NS SR | [5Obdo/7/2025](NS-SR-5Obdo-7-2025.md) | 16. 4. 2026 | uznesenie | § 393 | [NS-SR-5Obdo-7-2025.md](NS-SR-5Obdo-7-2025.md) |
 | NS SR | [5Obdo/9/2024](NS-SR-5Obdo-9-2024.md) | 30. 7. 2024 | uznesenie | § 428 | [NS-SR-5Obdo-9-2024.md](NS-SR-5Obdo-9-2024.md) |
 | NS SR | [6Cdo/73/2024](NS-SR-6Cdo-73-2024.md) | 20. 11. 2025 | uznesenie | § 438 | [NS-SR-6Cdo-73-2024.md](NS-SR-6Cdo-73-2024.md) |
+| NS SR | [7Cdo/113/2024](NS-SR-7Cdo-113-2024.md) | 28. 1. 2026 | uznesenie | § 3 | [NS-SR-7Cdo-113-2024.md](NS-SR-7Cdo-113-2024.md) |
 | NS SR | [7Cdo/13/2025](NS-SR-7Cdo-13-2025.md) | 28. 1. 2026 | uznesenie | § 380 | [NS-SR-7Cdo-13-2025.md](NS-SR-7Cdo-13-2025.md) |
-| NS SR | [7Cdo/159/2023](NS-SR-7Cdo-159-2023.md) | 16. 10. 2025 | rozsudok | § 388 | [NS-SR-7Cdo-159-2023.md](NS-SR-7Cdo-159-2023.md) |
+| NS SR | [7Cdo/159/2023](NS-SR-7Cdo-159-2023.md) | 16. 10. 2025 | rozsudok | § 388; § 378 | [NS-SR-7Cdo-159-2023.md](NS-SR-7Cdo-159-2023.md) |
 | NS SR | [7Cdo/175/2020](NS-SR-7Cdo-175-2020.md) | 28. 10. 2020 | uznesenie | § 436 | [NS-SR-7Cdo-175-2020.md](NS-SR-7Cdo-175-2020.md) |
 | NS SR | [7Cdo/199/2022](NS-SR-7Cdo-199-2022.md) | 30. 9. 2024 | uznesenie | § 121 | [NS-SR-7Cdo-199-2022.md](NS-SR-7Cdo-199-2022.md) |
 | NS SR | [7Cdo/39/2025](NS-SR-7Cdo-39-2025.md) | 29. 4. 2026 | uznesenie | § 387 | [NS-SR-7Cdo-39-2025.md](NS-SR-7Cdo-39-2025.md) |
@@ -66,9 +93,14 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 64 rozhodnutí,
 | NS SR | [8Cdo/22/2024](NS-SR-8Cdo-22-2024.md) | 31. 3. 2025 | uznesenie | § 191 | [NS-SR-8Cdo-22-2024.md](NS-SR-8Cdo-22-2024.md) |
 | NS SR | [8Cdo/75/2023](NS-SR-8Cdo-75-2023.md) | 11. 12. 2024 | uznesenie | § 396 | [NS-SR-8Cdo-75-2023.md](NS-SR-8Cdo-75-2023.md) |
 | NS SR | [8Cdo/77/2025](NS-SR-8Cdo-77-2025.md) | 30. 6. 2026 | uznesenie | § 447 | [NS-SR-8Cdo-77-2025.md](NS-SR-8Cdo-77-2025.md) |
+| NS SR | [9Cdo/11/2024](NS-SR-9Cdo-11-2024.md) | 29. 4. 2025 | uznesenie | Čl. 4 | [NS-SR-9Cdo-11-2024.md](NS-SR-9Cdo-11-2024.md) |
 | NS SR | [9Cdo/218/2020](NS-SR-9Cdo-218-2020.md) | 28. 7. 2021 | rozsudok | § 427 | [NS-SR-9Cdo-218-2020.md](NS-SR-9Cdo-218-2020.md) |
 | NS SR | [9Cdo/77/2023](NS-SR-9Cdo-77-2023.md) | 25. 9. 2024 | uznesenie | § 256 | [NS-SR-9Cdo-77-2023.md](NS-SR-9Cdo-77-2023.md) |
 | NS SR | [9CdoPr/3/2025](NS-SR-9CdoPr-3-2025.md) | 30. 9. 2025 | uznesenie | § 212 | [NS-SR-9CdoPr-3-2025.md](NS-SR-9CdoPr-3-2025.md) |
+| NSS SR | [18SKomp/3/2024](NSS-SR-18SKomp-3-2024.md) | 12. 6. 2024 | uznesenie | § 11 | [NSS-SR-18SKomp-3-2024.md](NSS-SR-18SKomp-3-2024.md) |
+| NSS SR | [7Ssk/64/2025](NSS-SR-7Ssk-64-2025.md) | 25. 11. 2025 | rozsudok | Čl. 4 | [NSS-SR-7Ssk-64-2025.md](NSS-SR-7Ssk-64-2025.md) |
+| NSS SR | [7Ssk/92/2022](NSS-SR-7Ssk-92-2022.md) | 14. 7. 2023 | uznesenie | § 355 | [NSS-SR-7Ssk-92-2022.md](NSS-SR-7Ssk-92-2022.md) |
+| NSS SR | [8Sfk/58/2025](NSS-SR-8Sfk-58-2025.md) | 29. 1. 2026 | uznesenie | § 63 | [NSS-SR-8Sfk-58-2025.md](NSS-SR-8Sfk-58-2025.md) |
 | NSS SR | [9Sžsk/134/2020](NSS-SR-9Sžsk-134-2020.md) | 30. 9. 2021 | uznesenie | § 362 | [NSS-SR-9Sžsk-134-2020.md](NSS-SR-9Sžsk-134-2020.md) |
 
 ## Starší výber judikatúry
@@ -126,6 +158,6 @@ Výber citácií z odôvodnení. Pri použití rozhodnutia treba overiť rozhodn
 | [§ 390](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-us-cf34e052-e610-4fac-be2e-d15ef18833bc) | [I. ÚS 211/2023](US-SR-2024-1.US.211.2023.1.md) | 2024-11-20 | [bod 40, s. 9](https://www.ustavnysud.sk/docDownload/cf34e052-e610-4fac-be2e-d15ef18833bc#page=9) |
 | [§ 420](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-us-f215c932-064e-459a-8610-764021b60576) | [III. ÚS 643/2025](US-SR-2025-3.US.643.2025.1.md) | 2025-11-05 | [bod 18, s. 5](https://www.ustavnysud.sk/docDownload/f215c932-064e-459a-8610-764021b60576#page=5) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (27):** § 35, § 74, § 94, § 96, § 103, § 120, § 276a, § 323a, § 323b, § 323c, § 323d, § 323e, § 323f, § 323g, § 323h, § 323i, § 323j, § 389, § 423, § 443, § 448, § 450, § 451, § 467, § 469, § 471b, § 471d
+**Ustanovenia bez judikatúry z miestnych zdrojov (27):** § 35, § 74, § 94, § 96, § 103, § 120, § 276a, § 323a, § 323b, § 323c, § 323d, § 323e, § 323f, § 323g, § 323h, § 323i, § 323j, § 423, § 430, § 443, § 448, § 450, § 451, § 467, § 469, § 471b, § 471d
 
-Ďalších 402 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+Ďalších 382 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.

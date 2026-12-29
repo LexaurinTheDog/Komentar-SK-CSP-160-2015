@@ -26,6 +26,17 @@ Ustanovenie definuje strany sporového konania — žalobcu, ktorý sa žalobou 
 
 Procesná subjektivita (spôsobilosť byť stranou) je odvodená od hmotnoprávnej spôsobilosti na práva a povinnosti — spravidla ju teda majú fyzické osoby od narodenia a právnické osoby od vzniku. Druhá časť vety pripúšťa výnimky, keď zákon procesnú subjektivitu prizná aj subjektu, ktorý hmotnoprávnu spôsobilosť nemá (napríklad niektorým útvarom bez právnej subjektivity v osobitných predpisoch). Ide o procesnú podmienku, ktorej nedostatok súd skúma z úradnej povinnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/166/2023](https://obcan.justice.sk/content/public/item/c5127889-b0e5-4fdf-b3cf-a1e27d76098e) — 28. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-166-2023.md)
+  > „Procesná subjektivita predstavuje takú procesnú podmienku, ktorej neexistencia tvorí spravidla neodstrániteľnú vadu konania. V konkrétnostiach však treba rozlišovať, či strana nemá procesnú subjektivitu od samého začiatku konania, alebo ju v priebehu konania stratí. Ustanovenie § 62 normatívne pokrýva tie situácie, ak strana nedisponuje procesnou subjektivitou od samotného začiatku konania. Situácie, keď strana sporu procesnou subjektivitou disponovala, avšak v priebehu konania ju stratila, normatívne pokrývajú ustanovenia § 63 až 66 CSP. Ak súd zistí, že strana sporu nedisponuje procesnou subjektivitou v čase začatia konania, indikuje tzv. neodstrániteľnú vadu konania, ktorej následkom je obligatórne zastavenia konania.“
+- *NS SR* [3Obdo/52/2023](https://obcan.justice.sk/content/public/item/d5213213-e064-45d8-87e2-1f6b03c85069) — 29. 1. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-52-2023.md)
+  > „Najvyšší súd si je však vedomý svojej povinnosti podľa § 161 ods. 1 CSP v spojení s § 438 ods. 1 CSP kedykoľvek počas dovolacieho konania prihliadať na splnenie procesných podmienok. Takou je aj procesná subjektivita podľa § 61 CSP ako procesná podmienka na strane sporu.“
+  >
+  > „V zmysle § 21 ods. 1 zákona č. 523/2004 Z. z. v ktoromkoľvek znení platí, že rozpočtová organizácia je právnickou osobou, pričom preddavková organizácia ňou v zmysle § 22 ods. 2 zákona č. 523/2004 Z. z. v ktoromkoľvek znení nie je.“
+- *NS SR* [1Obdo/16/2018](https://obcan.justice.sk/content/public/item/41a448fe-86c1-4858-bba0-423133c451f0) — 27. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-16-2018.md)
+  > „Z bodov 5.2 a 5.3 uznesenia Ústavného súdu SR sp. zn. II. ÚS 414/2014 z 24. júla 2014 vyplýva, že úvahy Ústavného súdu SR o priznaní spôsobilosti byť účastníkom konania ad hoc sa týkajú statusových vecí, kde spôsobilosť na práva a tým aj spôsobilosť byť účastníkom konania, ktorá je aj jednou z procesných podmienok, je súčasne predmetom meritórneho konania, o prípad ktorý však nejde v posudzovanej právnej veci (o nariadenie neodkladného opatrenia a o určenie vlastníckeho práva k nehnuteľnostiam). Dovolací súd preto dospel k záveru, že v posudzovanej právnej veci nie je možné priznať právnu subjektivitu žalobcovi ad hoc.“
+
 ### § 62 — Zastavenie konania pre nedostatok procesnej subjektivity
 
 > **§ 62**
@@ -50,6 +61,20 @@ Nedostatok procesnej subjektivity je neodstrániteľnou prekážkou konania — 
 
 Smrť fyzickej osoby, ktorá je stranou, počas konania nemusí automaticky viesť k jeho zastaveniu. Rozhodujúce je, či predmetné právo alebo povinnosť je svojou povahou dedičné (majetkový spor) alebo je viazané výlučne na osobu zomretého (napríklad osobnostné práva) — v druhom prípade súd konanie zastaví. Pri majetkových sporoch súd pokračuje s dedičmi, spravidla až po skončení dedičského konania, keď je najisté, kto sa stal právnym nástupcom; odsek 3 však umožňuje procesnú ekonómiu tým, že pripúšťa pokračovanie v konaní aj skôr, ak to povaha sporu dovoľuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sfk/58/2025](https://obcan.justice.sk/content/public/item/ca475ce6-9bba-448d-901b-a643c0aff50f) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8Sfk-58-2025.md)
+  > „Kasačný súd konštatuje, že v prípade smrti fyzickej osoby počas prebiehajúceho správneho súdneho konania je správny súd povinný posúdiť, či ide o dôvod na zastavenie súdneho konania, jeho prerušenie do ukončenia dedičského konania alebo či v konaní možno pokračovať aj pred právoplatným ukončením dedičského konania“
+  >
+  > „S ohľadom na vyššie uvedené kasačný súd nepovažuje za nesprávny postup správneho súdu, keď tento akcentujúc celkom zjavne neprimeranú (excesívnu) dĺžku dedičského konania po zosnulej žalobkyni, identifikoval odpadnutie dôvodu na prerušenie súdneho konania podľa … § 100 ods. 3 SSP (aj s odkazom na závery Ústavného súdu Slovenskej republiky obsiahnuté mutatis mutandis v rozhodnutí sp. zn. IV. ÚS 246/2021 zo dňa 7. septembra 2021, publikované v ZNaUÚS ako judikát č. 41/2021) a rozhodol o pokračovaní v správnom súdnom konaní s potenciálnymi dedičmi pôvodnej žalobkyne podľa § 25 SSP v spojení s § 63 ods. 3 CSP.“
+  >
+  > „Postup správneho súdu predstavuje len riešenie procesnej prekážky v postupe predmetnej veci (a umožňuje vyriešiť spochybnenú zákonnosť dlhu), ktorý umožňuje všetkým potenciálnym dedičom pôvodnej žalobkyne rovnako procesne hájiť svoje práva a právom chránené záujmy spojené s predmetom tohto súdneho konania. Žiadnym spôsobom však neprejudikuje, ktorý z potenciálneho okruhu dedičov a v akom rozsahu nadobudne dedičstvo po pôvodnej žalobkyni.“
+  *Poznámka:* Ide o správne súdne konanie, v ktorom sa § 63 CSP použil primerane cez § 25 SSP.
+- *NS SR* [5Cdo/5/2025](https://obcan.justice.sk/content/public/item/3242fc4f-f24e-456c-a6e4-0262a1546836) — 22. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-5-2025.md)
+  > „Nedostatok procesnej subjektivity je spravidla neodstrániteľnou vadou konania. Treba ale zvažovať, či strana nemá procesnú subjektivitu od začiatku konania, alebo ju stratila v priebehu konania.“
+  >
+  > „Ak dôjde k strate procesnej subjektivity fyzickej osoby počas konania, súd konanie zastaví, alebo v konaní (najmä ak ide o majetkový spor, ktorého legálnu definíciu zákonná úprava neobsahuje) pokračuje s dedičmi fyzickej osoby, prípadne s tými, na ktorých prešlo právo alebo povinnosť, o ktorú v konaní ide. Ustanovenie § 63 ods. 1 CSP treba vykladať ako objektívnu možnosť či nemožnosť v konaní pokračovať … Uznesenie o pokračovaní v majetkovom spore vydá súd podľa § 63 ods. 2 CSP bezodkladne po skončení konania o dedičstve, avšak vo výnimočných prípadoch môže v konaní pokračovať aj pred skončením konania o dedičstve (§ 63 ods. 3 CSP).“
+
 ### § 64 — Zánik strany počas konania
 
 > **§ 64**
@@ -59,6 +84,13 @@ Smrť fyzickej osoby, ktorá je stranou, počas konania nemusí automaticky vies
 **Výklad:**
 
 Ustanovenie rieši obdobnú situáciu ako § 63, ale pre prípad zániku právnickej osoby (napríklad výmazom z registra so vznikom právneho nástupcu pri zlúčení či splynutí). Ak právny nástupca existuje, súd v konaní pokračuje s ním; ak zanikla bez právneho nástupcu (napríklad výmazom bez likvidácie s prebytkom majetku), konanie sa zastaví, keďže niet subjektu, voči ktorému by bolo možné rozhodnutie vydať.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/3/2020](https://www.nsud.sk/data/att/5ef/515068.053c6a.pdf) — 25. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-3-2020.md)
+  > „Rozhodnutie podľa § 64 C. s. p. predstavuje osobitné uznesenie v prípade straty procesnej subjektivity právnickej osoby, ktorá je stranou sporu. Súd je povinný toto uznesenie vydať bezprostredne po tom čo zistí, že strana sporu (právnická osoba) zanikla, pričom je povinný zohľadniť existenciu právneho nástupcu zaniknutej právnickej osoby. V prípade, že právnická osoba zanikla bez právneho nástupcu, súd vydá uznesenie o zastavení konania, keďže ide o neodstrániteľnú procesnú podmienku (§ 161 ods. 2 C. s. p.) a toto uznesenie súd doručí všetkým existujúcim subjektom v spore. Ak však právnická osoba zanikla s právnym nástupcom, súd vydá uznesenie, ktorým rozhodne o pokračovaní v konaní s právnym nástupcom zaniknutej strany a uznesenie doručí všetkým existujúcim subjektom v spore.“
+- *NS SR* [4Cdo/322/2020](https://obcan.justice.sk/content/public/item/6f0094f5-51d3-47ae-92f2-18d3708ab3c4) — 30. 11. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-322-2020.md)
+  > „Postup podľa § 64 CSP je tak možný iba v spojení s § 66 CSP. Postupom podľa § 64 CSP sa rozumie vydanie uznesenia o pokračovaní v konaní s právnym nástupcom strany, ktorá stratila procesnú subjektivitu. Podľa názoru dovolacieho súdu je § 66 CSP aplikovateľné aj na prípady, keď k strate procesnej subjektivity strany došlo po právoplatnom skončení konania, avšak za predpokladu, že nasleduje konanie o mimoriadnom opravnom prostriedku“
 
 ### § 65 — Postavenie právneho nástupcu
 

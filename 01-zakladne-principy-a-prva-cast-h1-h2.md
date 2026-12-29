@@ -79,6 +79,13 @@ Odsek 2 stanovuje hranicu medzi jazykovým a teleologickým výkladom: kde je te
 
 Ide o výslovné priznanie tvorivej (dotváracej) úlohy súdu pri výklade procesného práva v prípade medzery v zákone, čo je v kontinentálnej procesnej kodifikácii nezvyčajne otvorené ustanovenie. Súčasne však stanovuje jasné mantinely — výsledkom nesmie byť ľubovôľa, ale „rozumné usporiadanie procesných vzťahov", opreté o poznatky vedy a ustálenú prax.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/11/2024](https://obcan.justice.sk/content/public/item/cffd4c61-1701-425b-b475-482c35fa39ce) — 29. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-11-2024.md)
+  > „Dovolací súd súčasne konštatuje, že dovolateľkou namietané nepripustenie analógie (článok 4 CSP) v prípade, keď skutková situácia pôvodného rozhodnutia spočíva na dôvode, ktorý nie je striktne upravený v Civilnom sporovom poriadku, zodpovedá nesprávnemu právnemu posúdeniu veci. Nesprávne právne posúdenie je chybnou aplikáciou práva na zistený skutkový stav, ku ktorému dochádza vtedy, ak súd nepoužil správny (náležitý) právny predpis alebo ak síce aplikoval správny právny predpis, avšak nesprávne ho interpretoval alebo ak zo správnych skutkových záverov vyvodil nesprávne právne závery. Nesprávne právne posúdenie veci však neznemožňuje účastníkovi konania realizáciu procesných oprávnení.“
+- *NSS SR* [7Ssk/64/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-64-2025.md)
+  > „Na záver kasačný súd konštatuje, že nie je dôvodná ani sťažnostná námietka, že správny súd mal (resp. že kasačný súd má) pristúpiť k aplikovaniu analógie legis či analógie iuris podľa čl. 4 ods. 2 CSP. Ako správne žalobca uviedol, aplikácia tohto článku je možná, len ak na riešenie konkrétnej životnej situácie zákonodarca nedáva žiaden návod a vtedy musí sudca právo „dotvoriť“.“
+
 ### Čl. 5
 
 > **Čl. 5**
@@ -249,6 +256,13 @@ Odsek 3 kodifikuje zásadu zákazu reformationis in peius (zákazu zmeny rozhodn
 
 Čl. 17 formuluje princíp hospodárnosti a rýchlosti konania, ktorý je jedným z najčastejšie citovaných základných princípov CSP v praxi. Súd je povinný aktívne predchádzať zbytočným prieťahom a viesť konanie tak, aby nezaťažoval strany a iné osoby (napríklad svedkov) nad rámec toho, čo je nevyhnutné. Tento princíp sa priamo prepája s čl. 5 (zákaz zneužitia práva vedúceho k prieťahom) a s čl. 10 (procesné vedenie konania súdom vrátane určovania záväzných lehôt).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/40/2024](https://obcan.justice.sk/content/public/item/813e8d2a-9e1e-4ee3-9b9f-4e749c64833a) — 11. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-40-2024.md)
+  > „Najvyšší súd v prvom rade uvádza, že právnu úpravu obsiahnutú v § 178 ods. 2 CSP je potrebné vykladať v kontexte s princípom hospodárnosti konania vyjadrenom v čl. 17 CSP, následne premietnutom aj v § 157 ods. 1 CSP, pričom zo samotného znenia § 178 ods. 2 CSP vyplýva, že: „predvolanie na pojednávanie má byť doručené „spravidla“ najmenej 5 dní predo dňom, keď sa má konať. Spravidla znamená, že táto lehota môže byť aj kratšia.“ (uznesenie najvyššieho súdu z 25. júna 2025 sp. zn . 6CdoR/10/2024). Poskytnutie dostatočnej lehoty na prípravu pojednávania je potrebné posudzovať s ohľadom na okolnosti konkrétneho sporu, pričom podstatnou je aj tá skutočnosť, či sa sporové strany predmetného pojednávania zúčastnia a či dostatočnú lehotu na prípravu na pojednávanie namietajú a žiadajú z tohto dôvodu pojednávania odročiť.“
+- *NS SR* [2Obdo/34/2023](https://obcan.justice.sk/content/public/item/09572270-6c7b-4165-9ae4-dc62b28cbb02) — 26. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-34-2023.md)
+  > „Z koncepcie CSP je zrejmé, že sporové konanie je postavené v súlade s čl. 17 CSP okrem iného aj na princípe hospodárnosti a rýchlosti sporového konania s dôrazom na rešpektovanie práva na konanie v primeranej lehote podľa čl. 6 Dohovoru o ochrane ľudských práv a základných slobôd a podľa čl. 48 ods. 2 Ústavy SR. V dôsledku tejto skutočnosti je do istej miery preferovaná v odvolacom konaní zmena rozhodnutia a rozhodnutie odvolacieho súdu vo veci samej (porovnaj § 388 CSP, § 390 CSP) pred zrušením rozhodnutia (porovnaj § 389 CSP), pri ktorom je upravený taxatívny výpočet dôvodov, kedy tak odvolací súd môže urobiť.“
+
 ### Čl. 18
 
 > **Čl. 18**
@@ -302,6 +316,17 @@ Formulácia „ak je daná právomoc súdu" zároveň prepája toto ustanovenie 
 § 3 stanovuje všeobecné (generálne) pravidlo právomoci súdov v sporovej agende — súdy prejednávajú súkromnoprávne spory a veci, pokiaľ zákon nezveruje ich prejednávanie inému orgánu. Ide o generálnu klauzulu právomoci, ktorá zakladá domnienku v prospech súdnej ochrany súkromných práv, ak zákon výslovne neurčuje inak — čo koresponduje s Čl. 1 Základných princípov.
 
 Rozlíšenie medzi „spormi" a „inými súkromnoprávnymi vecami" naznačuje širší záber ustanovenia, ktoré nezahŕňa len sporové konanie v užšom zmysle, ale aj ďalšie súkromnoprávne veci, ktoré môžu byť predmetom súdneho konania podľa CSP.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/113/2024](https://obcan.justice.sk/content/public/item/976c472e-f8f0-4e91-9283-9109d30db3a5) — 28. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-113-2024.md)
+  > „Rozhodujúce je materiálne hľadisko právneho vzťahu, teda povaha práv a povinností jeho účastníkov a ich vzájomné postavenie.“
+  >
+  > „Z uvedeného vyplýva, že ani skutočnosť, že vecné bremeno vzniklo zo zákona, nemení súkromnoprávnu povahu sporu o jeho existenciu alebo rozsah.“
+- *NS SR* [3Cdo/28/2024](https://obcan.justice.sk/content/public/item/fcd4ba1a-d9dd-483f-b55d-756fafc4c633) — 25. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-28-2024.md)
+  > „Vyriešenie otázky, či vec patrí do právomoci súdu v zmysle § 3 a § 4 Civilného sporového poriadku spočíva v ustálení právneho vzťahu, z ktorého žalobca vyvodzuje žalobou uplatnený nárok (predmet súdneho konania). Žalobca je preto povinný svoj nárok v zmysle § 132 ods. 1 CSP skutkovo vymedziť.“
+  >
+  > „Pokiaľ žalobca aj po výzve zotrvá na žalobe o náhradu škody voči žalovanej Slovenskej republike, za ktorú koná Ministerstvo vnútra Slovenskej republiky, s poukazom na zákon č. 514/2003 Z. z., ide o súkromnoprávny spor t. j. spor medzi dvoma navzájom rovnocennými nepodriadenými subjektmi, ktorý podľa § 3 CSP spadá do právomoci súdov. Bude tak splnená procesná podmienka právomoci súdu pre konanie a rozhodnutie o veci.“
 
 ### § 4
 
@@ -418,3 +443,13 @@ Odsek 2 rieši prípadný spor o právomoc medzi súdom a orgánom, ktorému bol
 Zloženie kompetenčného senátu z ôsmich sudcov — po štyroch z každého z oboch najvyšších súdov — s voľbou predsedu spomedzi jeho členov zabezpečuje paritné zastúpenie oboch súdnych vetiev (všeobecného a správneho súdnictva) pri rozhodovaní o hraniciach ich vzájomnej právomoci. Určovanie konkrétnych členov a náhradníkov senátu je zverené predsedom oboch najvyšších súdov prostredníctvom rozvrhu práce ich súdov, čím sa zaručuje transparentnosť a predvídateľnosť obsadenia senátu podľa všeobecných pravidiel prideľovania vecí.
 
 Znenie ustanovenia odkazujúce na Najvyšší správny súd Slovenskej republiky odráža zriadenie tohto súdu ako samostatnej súdnej inštitúcie správneho súdnictva (od roku 2021) — ide o novelizované znenie CSP reagujúce na túto zmenu súdnej sústavy, ktorá nahradila pôvodný model kompetenčných sporov riešených výlučne v rámci štruktúry najvyššieho súdu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/3/2024](https://www.nssud.sk/rozhodovacia-cinnost/) — 12. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-3-2024.md)
+  > „Prieskum správnosti postupu všeobecného súdu v prebiehajúcom občianskoprávnom spore, ktorý neakceptoval procesnú obranu strany sporu, pojmovo nespadá pod spor o právomoc, ktorý môže riešiť kompetenčný senát. Inak povedané, na posudzovanie správnosti procesného postupu súdu prvej inštancie pri riešení sporu (aj z hľadiska existencie podmienok, za ktorých môže konať) je povolaný odvolací súd v opravnom konaní, nie kompetenčný senát.“
+  >
+  > „Ak neexistuje kompetenčný spor medzi súdom a orgánom verejnej moci v zmysle citovaného ustanovenia, nie je splnená základná procesná podmienka na to, aby kompetenčný senát mohol konať. Keďže úprava kompetenčného senátu je zaradená v Civilnom sporovom poriadku, možno na konanie pred ním primerane použiť ustanovenia tohto zákona. Podľa § 161 ods. 2 CSP potom platí, že súd konanie zastaví, ak ide o nedostatok procesnej podmienky, ktorý nemožno odstrániť.“
+- *NS SR* [1KO/15/2020](https://obcan.justice.sk/content/public/item/4eb83356-803e-4c13-b996-f11954e02623) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1KO-15-2020.md)
+  > „Z ustanovenia § 11 ods. 1 Civilného sporového poriadku vyplýva, že kompetenčným sporom je spor o právomoc medzi súdom a iným orgánom ako súdom. Stranami kompetenčného sporu podľa ustanovenia § 11 ods. 1 Civilného sporového poriadku (sporu o právomoc) sú teda na jednej strane vždy súd a na druhej iný orgán ako súd.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia pred zriadením Najvyššieho správneho súdu SR, keď kompetenčný senát pôsobil len na najvyššom súde.

@@ -55,6 +55,11 @@ Odsek 2 obsahuje demonštratívny (nie taxatívny) výpočet povinností, ktoré
 
 Odsek 3 dopĺňa možnosť technickej kontroly dodržiavania uloženej povinnosti (napríklad elektronickým monitorovacím zariadením), ktorej podmienky ustanovuje osobitný predpis mimo Civilného sporového poriadku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4CdoPr/2/2025](https://obcan.justice.sk/content/public/item/529a2715-935d-4c36-bc6b-27e930d999dc) — 27. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-2-2025.md)
+  > „Úlohou všeobecného súdu pri rozhodovaní o neodkladnom opatrení je zistiť na základe dostupných dôkazných prostriedkov najvýznamnejšie relevantné skutočnosti, a to bez potreby dodržania formalizovaného postupu štandardného procesného dokazovania, a na podklade osvedčených skutočností následne vo veci rozhodnúť. Najvyšší súd konštatuje, že argumentácia odvolacieho súdu zodpovedá príslušným ustanoveniam CSP týkajúcim sa predpokladov vydania neodkladného opatrenia pre potrebu bezodkladnej úpravy pomerov medzi stranami (§ 325 ods. 1 CSP).“
+
 ### § 326 — Náležitosti návrhu neodkladného opatrenia
 
 > **§ 326**

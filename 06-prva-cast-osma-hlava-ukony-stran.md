@@ -201,6 +201,11 @@ Odsek 2 zdôrazňuje, že opísanie skutkového stavu je samostatnou náležitos
 
 Odsek 3 ukladá žalobcovi povinnosť pripojiť k žalobe dostupné dôkazy hneď pri jej podaní, s výnimkou tých, ktoré nemôže pripojiť bez svojej viny (napríklad listiny v držbe tretej osoby alebo protistrany). Táto povinnosť súvisí so zásadou koncentrácie konania rozvinutou ďalej v § 153 a § 154 — dôkazy majú byť predložené čo najskôr, nie postupne v priebehu konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/29/2018](https://www.nsud.sk/data/att/4e3/523350.ab64ef.pdf) — 20. 6. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-29-2018.md)
+  > „Okrem všeobecných náležitostí, ktoré vymedzuje ust. § 127 ods. 1 CSP, v sporovom konaní žaloba musí obsahovať osobitné náležitosti podania uvedené v ust. § 132 ods. 1 CSP, medzi ktoré patrí aj žalobný návrh t. j. petit, ktorý musí byť určitý, zrozumiteľný a presne vyjadrený tak, aby bola splnená požiadavka materiálnej vykonateľnosti rozsudku. Teda, na rozdiel od predchádzajúcej právnej úpravy v Občianskom súdnom poriadku, nový procesný právny predpis - Civilný sporový poriadok (účinný od 1. júla 2016) expressis verbis vyžaduje ako osobitnú náležitosť žaloby uvedenie žalobného návrhu (petit, výrok).“
+
 ### § 133 — Označenie fyzickej a právnickej osoby
 
 > **§ 133**

@@ -90,6 +90,13 @@ Odsek 3 zakotvuje záväznosť právneho názoru veľkého senátu pre všetky s
 
 Odsek 4 ukladá veľkému senátu procesnú povinnosť vyžiadať si pred rozhodnutím stanovisko ministra spravodlivosti a generálneho prokurátora, prípadne ďalších subjektov. Táto úprava umožňuje, aby sa do procesu zjednocovania judikatúry premietol aj pohľad orgánov mimo súdnej sústavy, ktoré majú na veci legitímny záujem alebo relevantnú odbornú perspektívu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/177/2022](https://obcan.justice.sk/content/public/item/af11eca2-f1a1-436e-9778-722ac311e159) — 15. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-177-2022.md)
+  > „dovolací súd uvádza, že v zmysle ustálenej rozhodovacej praxe najvyššieho súdu trojčlenný senát najvyššieho súdu má povinnosť postúpiť vec na prejednanie a rozhodnutie veľkému senátu príslušného kolégia najvyššieho súdu postupom podľa ustanovenia § 48 ods. 1 CSP jednak v situácii, ak sa chce odkloniť od právneho názoru vyjadreného v rozhodnutí iného senátu najvyššieho súdu, ako aj v situácii, kedy pri rozhodovaní o určitej otázke existuje rozdielna rozhodovacia prax najvyššieho súdu (pozri rozhodnutia najvyššieho súdu sp. zn. 1VCdo/3/2019, 1VCdo/4/2019, 1VObdo/1/2020).“
+  >
+  > „odlišná rozhodovacia prax súdov nižšej inštancie nie je dôvodom na postup podľa § 48 ods. 1 CSP.“
+
 ### § 49 — Dôvody vylúčenia sudcu
 
 > **§ 49**
@@ -168,6 +175,13 @@ Popri sebavylúčení sudcu (§ 50) zákon priznáva samotnej strane konania akt
 Odsek 2 stanovuje prísne obsahové náležitosti námietky nad rámec všeobecných náležitostí podania: musí byť zrejmé, proti komu smeruje, aký je dôvod vylúčenia, kedy sa strana o tomto dôvode dozvedela (relevantné pre posúdenie lehoty podľa § 53), a musí obsahovať dôkazy na preukázanie tvrdenia, pokiaľ to ich povaha pripúšťa. Zákon výslovne rieši aj prípad, keď strana dôkazy nemôže pripojiť bez svojej viny — vtedy sa ich absencia nemôže klásť na jej ťarchu.
 
 Kľúčovým dôsledkom nesplnenia týchto náležitostí je, že súd na takéto podanie neprihliada a vec sa v takom prípade nepredkladá nadriadenému súdu na rozhodnutie — ide teda o formálne odmietnutie námietky už na úrovni súdu, ktorého sa námietka týka, bez toho, aby sa vecou musel zaoberať nadriadený súd. Zákon zároveň výslovne vylučuje použitie všeobecných ustanovení o odstraňovaní vád podania — strana teda nemá možnosť byť vyzvaná na doplnenie neúplnej námietky a jej opravu; táto prísnosť má zabrániť účelovému a nedôvodnému zneužívaniu inštitútu námietky zaujatosti na predlžovanie konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/6/2024](https://obcan.justice.sk/content/public/item/f7c367cb-5355-4cf3-81b6-a9553d86ed9e) — 20. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-6-2024.md)
+  > „Nad rámec uvedeného dovolací súd pre úplnosť poznamenáva, že sa stotožňuje so záverom odvolacieho súdu, že súd prvej inštancie postupoval procesne správne, keď na predložené námietky zaujatosti neprihliadol. Vo vzťahu k prvej námietke zaujatosti dovolací súd uvádza, že ňou žalobca zjavne napádal len procesný postup sudkyne a v časti tvrdení o priateľskom vzťahu medzi právnym zástupcom žalovaného a sudkyňou žalobca neuviedol, kedy o dôvode na vylúčenie sudcu sa dozvedel, pričom išlo tiež o príliš neurčité vymedzenie dôvodov na vylúčenie sudcu pre jeho pomer k zástupcovi strany sporu, ktorým žalobca bez bližšej konkretizácie nedokázal naplniť požadované zákonné náležitosti námietky zaujatosti podľa § 52 ods. 2 CSP.“
+- *NS SR* [4Nc/4/2024](https://obcan.justice.sk/content/public/item/f01537da-d6d6-4193-bba6-4f296ec699cd) — 6. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Nc-4-2024.md)
+  > „V súvislosti s návrhom na vylúčenie ostatných sudcov Krajského súdu v Košiciach, najvyšší súd poukazuje na § 52 CSP. Vzhľadom na bližšie nekonkretizované námietky, resp. absenciu dôkazov sa na túto námietku neprihliada a v takom prípade sa vec nadriadenému súdu nepredkladá; najvyšší súd preto o námietke v tejto časti nerozhodoval.“
 
 ### § 53 — Lehota a obmedzenia opakovanej námietky zaujatosti
 

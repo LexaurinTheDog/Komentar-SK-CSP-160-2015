@@ -134,6 +134,13 @@ Pri rozhodovaní bez pojednávania sa verejnosť zabezpečuje vopred zverejnený
 
 Odsek 4 zakotvuje okamih vzniku viazanosti súdu vlastným rozhodnutím — súd je viazaný rozsudkom už jeho vyhlásením, nie až jeho písomným vyhotovením či doručením.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/17/2025](https://obcan.justice.sk/content/public/item/8e468e97-2d24-4929-8164-f989a83309ce) — 23. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-17-2025.md)
+  > „V niektorých ďalších rozhodnutiach išiel s argumentáciou ďalej a konkretizoval, že k vade tejto povahy dochádza tiež vtedy, keď odvolací súd v rozpore s ustanovením § 214 ods. 3 OSP o mieste a čase verejného vyhlásenia rozsudku neupovedomí elektronickými prostriedkami účastníka, ktorý podľa § 45 ods. 4 OSP požiadal o také doručovanie písomností (viď napríklad rozhodnutia najvyššieho súdu sp. zn. 5Cdo/227/2013 a 7Cdo/192/2013). 56. Vyššie uvedené právne závery, súladné so závermi obsiahnutými medziiným v rozhodnutí sp. zn. 3Cdo/714/2015 (neskôr publikovanom ako judikát R 9/2016), zastáva dovolací súd aj v preskúmavanej veci a konštatuje, že postupom odvolacieho súdu, ktorý nerešpektoval § 219 ods. 3 CSP došlo k porušeniu práva na spravodlivé súdne konanie.“
+- *NS SR* [4Cdo/104/2023](https://obcan.justice.sk/content/public/item/a4f184af-5d54-4c7c-810e-597b896ec7f0) — 28. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-104-2023.md)
+  > „Platí, že technické zlyhanie na strane prijímateľa dátovej (elektronickej) správy nemožno pripisovať na vrub odosielateľa - v tomto prípade odvolacieho súdu, ktorý v súlade s § 219 ods. 3 CSP oznámil žalobkyni miesto a čas verejného vyhlásenia rozsudku elektronickými prostriedkami, ale pre nedostupnosť cieľového servera k jeho doručeniu nedošlo.“
+
 ### § 220 — Písomné vyhotovenie rozsudku
 
 > **§ 220**
@@ -348,6 +355,13 @@ Zákon výslovne stanovuje, že výrok o predbežnej vykonateľnosti sa na úče
 **Výklad:**
 
 Uznesenie je zostatková (reziduálna) forma rozhodnutia — súd ním rozhoduje vždy, keď nejde o rozhodnutie vo veci samej (to je vyhradené rozsudku podľa § 212). Odsek 2 zakotvuje subsidiárnu aplikáciu ustanovení o rozsudku na uznesenie, pokiaľ Piata hlava pre uznesenie neustanovuje osobitnú úpravu — týka sa to napríklad vyhlasovania, doručovania, opravy či právoplatnosti.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/173/2024](https://obcan.justice.sk/content/public/item/7bd01584-078a-4730-be81-419c92f5e086) — 11. 2. 2026, opravné uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-173-2024.md)
+  > „Je preto možné opraviť uznesenie podľa § 224 CSP len v prípadoch, že ide o chyby v písaní a počítaní a ďalej o také chyby, ktoré sú ako zrejmé nesprávnosti podobného pôvodu ako chyby v písaní a počítaní, t. j. ku ktorým došlo len zjavným a okamžitým zlyhaním v duševnej či mechanickej činnosti osoby, za účasti ktorej došlo k vydaniu uznesenia a ktoré sú každému zrejmé.“
+  >
+  > „Najvyšší súd Slovenskej republiky po zistení nepochybne zrejmej nesprávnosti v záhlaví ním vydaného uznesenia túto opravil postupom podľa citovaného ustanovenia § 224 CSP v spojení s ustanovením § 234 ods. 2 CSP a § 438 ods. 1 CSP.“
 
 ### § 235 — Vyhlásenie a doručenie uznesenia
 

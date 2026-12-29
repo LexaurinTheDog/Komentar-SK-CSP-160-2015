@@ -20,6 +20,15 @@ Pri uzneseniach je konštrukcia opačná: odvolanie je prípustné len vtedy, ak
 
 Rozlíšenie medzi oboma režimami má praktický význam pri posudzovaní, či konkrétne rozhodnutie možno napadnúť — pri rozsudku stačí, že žiadne ustanovenie zákona odvolanie nevylučuje, pri uznesení musí byť naopak nájdené konkrétne ustanovenie, ktoré ho pripúšťa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/64/2024](https://obcan.justice.sk/content/public/item/a755350e-5368-4bf8-80f0-edd582a8b77c) — 18. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-64-2024.md)
+  > „Proti uzneseniu súdu prvej inštancie je prípustné odvolanie, ak to zákon pripúšťa (§ 355 ods. 2 CSP). Uznesenia, proti ktorým zákon odvolanie pripúšťa, sú taxatívne vymenované v ustanovení § 357 CSP. Medzi týmito uzneseniami sa ale uznesenie súdu prvej inštancie, ktorým rozhodol o sťažnosti proti uzneseniu vydanému súdnym úradníkom, nenachádza, z čoho a contrario vyplýva, že proti nemu nie je odvolanie prípustné.“
+- *NSS SR* [7Ssk/92/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 14. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-92-2022.md)
+  > „S účinnosťou od 1.7.2016 bola zákonom (CSP) zúžená možnosť podať odvolanie proti uzneseniu súdu prvej inštancie, keďže v súlade s § 355 ods. 2 CSP je odvolanie proti uzneseniu súdu prvej inštancie prípustné, iba ak to zákon pripúšťa.“
+  >
+  > „V zmysle § 14 ods. 1 zákona o súdnych poplatkoch v platnom znení sa uznesenie súdu prvej inštancie o zastavení konania pre nezaplatenie súdneho poplatku nepovažuje za uznesenie o zastavení súdneho konania, proti ktorému by bolo prípustné odvolanie podľa § 355 ods. 2 CSP v spojení s § 357 CSP.“
+
 ### § 356 — Neprípustnosť odvolania proti rozsudku pre uznanie a pre zmeškanie
 
 > **§ 356**
