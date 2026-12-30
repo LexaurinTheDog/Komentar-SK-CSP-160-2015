@@ -231,6 +231,15 @@ Ak bolo neodkladné opatrenie nariadené ešte pred začatím konania vo veci sa
 
 Vo výroku uznesenia súd musí presne identifikovať strany a predmet budúceho konania vo veci samej, aby bola zrejmá previazanosť opatrenia s (dosiaľ nezačatým) sporom. Ak navrhovateľ žalobu v stanovenej lehote nepodá, súd uznesenie o neodkladnom opatrení zruší aj bez návrhu; ak žaloba bola podaná, ale bola odmietnutá, zamietnutá, alebo bolo konanie zastavené, uplatní sa primerane úprava zániku opatrenia podľa § 335.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Cdo/184/2021](https://obcan.justice.sk/content/public/item/d26fb0be-0036-4cf2-a0b0-463c20131c7d) — 31. 1. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-184-2021.md)
+  > „Zo znenia ustanovenia § 336 ods. 1 CSP totiž vyplýva, že súd ,,môže" vo výroku uznesenia uložiť navrhovateľovi povinnosť podať v určitej lehote žalobu vo veci, keď dospeje k záveru, že nárok zabezpečený neodkladným opatrením vyžaduje ďalšie pokračovanie v konaní vo veci samej, avšak nie je vylúčené (zákon túto možnosť pripúšťa) ani to, že túto povinnosť neuloží“
+  >
+  > „Len skutočnosť, že súd povinnosť podania žaloby vo veci navrhovateľovi neuloží, nespôsobuje, že rozhodnutie o neodkladnom opatrení je následkom toho rozhodnutím vo veci samej, t. j. konečným rozhodnutím. Charakter dočasnosti a provizórnosti neodkladného opatrenia totiž nemusí vyplývať len zo súdom uloženej procesnej povinnosti podať žalobu vo veci samej, ale aj ako je tomu v prejednávanej veci, z iného vymedzenia jeho dočasnosti a provizórnosti vyplývajúceho zo znenia enunciátu rozhodnutia, prípadne aj len zo samotného odôvodnenia rozhodnutia.“
+- *NS SR* [1CdoPr/4/2023](https://obcan.justice.sk/content/public/item/8033db6b-f80e-433b-aa56-1a77b3159f21) — 25. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoPr-4-2023.md)
+  > „Rozhodnutie o neodkladnom opatrení má povahu rozhodnutia vo veci samej vtedy, ak samotné neodkladné opatrenie konzumuje vec samu. Takáto situácia môže nastať v prípade návrhu na nariadenie neodkladného opatrenia, podaného po skončení konania (pri splnení podmienok § 325 ods. 1 CSP), ako aj v prípade návrhu na nariadenie neodkladného opatrenia, podaného pred začatím konania, na ktoré nenadväzuje žaloba podľa § 336 ods. 1 CSP a konanie tak končí rozhodnutím o návrhu na nariadenie neodkladného opatrenia a konzumuje vec samu (porovnaj uznesenie NS SR sp. zn. 5Cdo/154/2018 z 28. marca 2019).“
+
 ### § 337 — Poučenie strán a následky nepodania žaloby
 
 > **§ 337**

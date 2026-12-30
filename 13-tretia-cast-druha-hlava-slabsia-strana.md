@@ -22,6 +22,15 @@ Definícia je široká – postačuje, že spor „súvisí“ so spotrebiteľsk
 
 Súd musí povahu sporu posudzovať priebežne; ak sa charakter sporu ako spotrebiteľského prejaví až počas konania, uplatnia sa ochranné mechanizmy od tohto momentu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/85/2023](https://obcan.justice.sk/content/public/item/7393681b-a148-4f45-a2e7-a1b2332e6aae) — 28. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-85-2023.md)
+  > „Treba zároveň dodať, že spotrebiteľským sporom je aj spor medzi dodávateľom a spotrebiteľom, ktorý priamo súvisí so spotrebiteľskou zmluvou … V takom prípade za spotrebiteľský spor možno považovať spor o akejkoľvek otázke týkajúcej sa spotrebiteľskej zmluvy, napríklad či zmluva vznikla, či je platná … či naďalej trvá, ďalej otázky výkladu obsahu spotrebiteľskej zmluvy, posúdenie nárokov z nej vyplývajúcich, ako aj nárokov z jej porušenia a iné. Za spory súvisiace so spotrebiteľskou zmluvou môžu byť považované aj nároky z bezdôvodného obohatenia, nároky z mimozmluvnej zodpovednosti, nároky z nekalej súťaže a nekalých obchodných praktík, nároky zo zodpovednosti za škodu spôsobenú vadnou vecou a iné“
+  *Poznámka:* Rozhodnutie používa pojem „dodávateľ“ podľa skoršieho znenia; aktuálne znenie ustanovenia hovorí o „obchodníkovi“.
+- *NS SR* [7Cdo/86/2023](https://obcan.justice.sk/content/public/item/99ab407c-33c4-473d-ba34-5b94d80f68e0) — 26. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-86-2023.md)
+  > „Z definície spotrebiteľského sporu podľa § 290 CSP vyplývajú dva rozhodujúce predpoklady na to, aby v konaní mohli byť uplatnené ustanovenia § 290 až 300 CSP. Prvým predpokladom je, že ide o spor medzi dodávateľom a spotrebiteľom a druhým predpokladom je, že ide o spor vyplývajúci zo spotrebiteľskej zmluvy alebo spor so spotrebiteľskou zmluvou súvisiaci. Citované zákonné ustanovenia sú použiteľné na spory o individuálnom nároku dodávateľa voči spotrebiteľovi alebo spotrebiteľa voči dodávateľovi.“
+  *Poznámka:* Rozhodnutie používa pojem „dodávateľ“ podľa skoršieho znenia; aktuálne znenie ustanovenia hovorí o „obchodníkovi“.
+
 ### § 291 — Zastúpenie spotrebiteľa
 
 > **§ 291**
@@ -39,6 +48,11 @@ Odsek 1 zavádza osobitnú formu zastúpenia spotrebiteľa – právnickou osobo
 Odsek 2 objasňuje vzťah k všeobecnej úprave zastúpenia v prvej časti CSP – osobitná úprava zastúpenia spotrebiteľským združením ju dopĺňa, nenahrádza.
 
 Odsek 3 obsahuje výnimku z osobitnej (miernejšej) koncentrácie podľa § 296 – ak je spotrebiteľ zastúpený advokátom, dôvod pre zvýhodnenie odpadá, keďže advokát ako profesionál dokáže spotrebiteľa kvalifikovane zastupovať.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/232/2021](https://obcan.justice.sk/content/public/item/5ee0051c-d752-4292-b197-01ba87854379) — 27. 3. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-232-2021.md)
+  > „Treba prisvedčiť názoru, že spotrebiteľ, zastúpený advokátom, stráca postavenie slabšej strany s dôsledkom upraveným v § 291 CSP. Z hľadiska účelu a zmyslu ustanovenia § 291 ods. 3 v spojení s § 296 CSP je však potrebné skúmať a zodpovedať otázku, či strata postavenia slabšej strany s dôsledkom upraveným v § 291 CSP nastáva už okamihom prevzatia zastúpenia alebo k takému následku môže dôjsť až vtedy, ak zvolený advokát neuplatní prostriedok procesnej obrany (tu námietku premlčania) už pri (v) prvom úkone, ktorý mu voči súdu patrí“
 
 ### § 292 — Poučovacia povinnosť
 
@@ -59,6 +73,17 @@ Ustanovenie rozširuje všeobecnú poučovaciu povinnosť súdu o osobitný, kva
 Poučenie sa poskytuje „pri prvom procesnom úkone“ voči spotrebiteľovi a „vhodným spôsobom“ – zrozumiteľne, s ohľadom na to, že spotrebiteľ spravidla nemá právnické vzdelanie.
 
 Rozsah poučenia zahŕňa nielen možnosť zastúpenia, ale aj konkrétne procesné inštitúty relevantné pre uplatnenie alebo obranu práv. Nesplnenie poučovacej povinnosti môže zakladať procesnú vadu, ak malo vplyv na možnosť spotrebiteľa účinne hájiť svoje práva.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/131/2019](https://obcan.justice.sk/content/public/item/8be1f00d-e197-4cb8-8af0-b499cb53a2f3) — 31. 3. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-131-2019.md)
+  > „Pokiaľ dovolateľka súdom v základnom konaní vytýka, že v rozpore s § 292 písm. b) CSP nebola poučená aj podľa § 151 CSP, dovolací súd udáva, že povinnosťou súdu je, pri zachovaní princípu parity strán sporu a princípu rovnosti zbraní (ktoré sú už nalomené zosilnenou poučovacou povinnosťou o právach a povinnostiach spotrebiteľa, ktorý nie je zastúpený advokátom v zmysle § 291 ods. 3 CSP), vhodným spôsobom poučiť spotrebiteľa o jeho procesných právach a povinnostiach. Povinnosťou súdu nie je a z hľadiska rozsahu právnej úpravy ani nemôže byť poskytovanie, hoci aj spotrebiteľom ako slabšej strane sporu, kompletného poučenia o jednotlivých procesných inštitútoch.“
+- *NS SR* [1Cdo/42/2021](https://obcan.justice.sk/content/public/item/9bc0d009-cc3b-4874-a38d-6bf6ec2c8d2f) — 23. 11. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-42-2021.md)
+  > „Pokiaľ žalobkyňa tvrdila, že boli porušené ustanovenia o ochrane slabšej strany tým, že súdy nerealizovali poučovaciu povinnosť podľa § 292 CSP a že nebola poučená o tom, že si môže ako zástupcu zvoliť združenie na ochranu spotrebiteľov ani o tom, ktoré dôkazy je povinná predložiť na preukázanie svojich tvrdení … tak aj podľa dovolacieho súdu nesplnenie poučovacej povinnosti podľa § 292 CSP nemožno považovať za porušenie práva na spravodlivý proces na strane žalobkyne, keďže tá bola od počiatku zastúpená advokátom, pričom v tom prípade je podľa § 160 ods. 3 písm. b) CSP vylúčená všeobecná poučovacia povinnosť súdu (čl. 11 ods. 3 CSP).“
+- *NS SR* [2Cdo/83/2024](https://obcan.justice.sk/content/public/item/001129b5-ed62-4973-9d63-62191bee9a92) — 26. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-83-2024.md)
+  > „Odvolací súd konštatoval, že i keď poučovacia povinnosť súdu voči spotrebiteľovi je širšia ako všeobecná poučovacia povinnosť, nevyplýva z uvedeného ustanovenia povinnosť súdu poučiť spotrebiteľa o správnej formulácii petitu žaloby vyjadrením synalagmatických záväzkov oboch strán, obzvlášť, ak je v konaní zastúpený advokátom.“
+  >
+  > „Odvolací súd úplne a výstižne vyriešil otázku poučovacej povinnosti, dovolací súd k jeho záverom (aj vzhľadom na obsah dovolacej argumentácie) nemá čo dodať a na tieto závery poukazuje. … § 292 CSP nemožno vyložiť tak, že ukladá súdu povinnosť, a ani možnosť, poučovať slabšiu stranu sporu (spotrebiteľa) o formulácii petitu žaloby v prípade reivindikačnej žaloby, ako plnenia z neplatnej zmluvy, podľa ktorej je daná podmienenosť vzájomných plnení.“
 
 ### § 293 — Osobitné ustanovenie o spojení vecí
 
@@ -123,6 +148,13 @@ Ustanovenie predstavuje výraznú výnimku zo zásady koncentrácie konania – 
 
 Táto výhoda sa podľa § 291 ods. 3 neuplatní, ak je spotrebiteľ zastúpený advokátom – vtedy platia všeobecné pravidlá koncentrácie. Ustanovenie tak previazuje mieru právnej pomoci, ktorú spotrebiteľ má, s rozsahom procesných výhod.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/232/2021](https://obcan.justice.sk/content/public/item/5ee0051c-d752-4292-b197-01ba87854379) — 27. 3. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-232-2021.md)
+  > „Z hľadiska účelu a zmyslu ustanovenia § 291 ods. 3 v spojení s § 296 CSP je však potrebné skúmať a zodpovedať otázku, či strata postavenia slabšej strany s dôsledkom upraveným v § 291 CSP nastáva už okamihom prevzatia zastúpenia alebo k takému následku môže dôjsť až vtedy, ak zvolený advokát neuplatní prostriedok procesnej obrany (tu námietku premlčania) už pri (v) prvom úkone, ktorý mu voči súdu patrí“
+  >
+  > „Odvolací súd v odôvodnení svojho rozhodnutia nevysvetlil zrozumiteľne, presvedčivo, prečo, z akých zákonných a logicky odôvodnených východísk žalovaná 1/, ktorá, hoci by bez právneho zastúpenia mohla vzniesť námietku premlčania až do okamihu rozhodnutia odvolacieho súdu vo veci samej (keď ku koncentrácii konania nedošlo), takúto možnosť už mať nemôže len preto, že na zastúpenie v odvolacom konaní splnomocnila advokáta, ktorý námietku premlčania ako prostriedok procesnej obrany vzniesol pri prvom úkone právnej služby - v odvolaní proti rozsudku súdu prvej inštancie.“
+
 **Osobitné ustanovenia o pojednávaní**
 
 ### § 297 — Nariadenie pojednávania
@@ -158,6 +190,16 @@ Výnimky sú formulované reštriktívne v prospech spotrebiteľa: prvá (písm.
 Odsek 1 umožňuje súdu ex offo vysloviť neprijateľnosť konkrétnej zmluvnej podmienky vo výroku rozsudku – ide o prekročenie dispozičnej zásady v prospech transparentnosti a informovanosti (aj iných) spotrebiteľov o tom, ktoré podmienky boli posúdené ako neprijateľné. Povinnosť uviesť doslovné znenie podmienky vo výroku zabezpečuje určitosť a využiteľnosť rozhodnutia aj v obdobných sporoch.
 
 Odsek 2 ide ďalej – ak súd už rozhodol na základe neprijateľnosti podmienky (neplatnosť, nepriznanie plnenia, vydanie bezdôvodného obohatenia a pod.), musí kogentne, aj bez návrhu, uviesť znenie tejto podmienky vo výroku. Úprava reflektuje požiadavky práva EÚ na účinnú ochranu spotrebiteľa a transparentnosť rozhodovania o neprijateľných podmienkach.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/135/2022](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8) — 26. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-135-2022.md)
+  > „K námietke dovolateľa, že súdy nižších inštancií uvedené ustanovenie zákona neaplikovali, dovolací súd v prvom rade zdôrazňuje, že súdy v posudzovanom prípade dospeli k záveru, že zmluvná podmienka obsiahnutá v bode 5.5. zmluvy o termínovanom úvere je individuálne dojednaná, a teda o neprijateľnú zmluvnú podmienku nejde, preto ani nemohli postupovať v zmysle § 298 CSP a neprijateľnosť predmetnej zmluvnej podmienky nevyslovili“
+  >
+  > „Dovolací súd na okraj dodáva, že § 298 CSP dáva súdom možnosť, nie však povinnosť (por. „súd môže“).“
+- *NS SR* [8Cdo/59/2025](https://obcan.justice.sk/content/public/item/b1432e29-87d9-4f2c-a18b-dd4040da2b20) — 10. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-59-2025.md)
+  > „Práve pre vyššie uvedenú neznalosť právnych noriem aj v prípade iných spotrebiteľov (s ktorými má žalovaný uzavreté obdobné zmluvy) je namieste vyslovenie uvedenej podmienky za neprijateľnú súdom (a to v záujme ich ochrany, nakoľko dodávateľ je potom povinný zdržať sa používania takejto podmienky alebo podmienky s rovnakým významom v zmluvách so všetkými spotrebiteľmi - § 298 CSP).“
+  *Poznámka:* Rozhodnutie používa pojem „dodávateľ“ podľa skoršieho znenia; aktuálne znenie ustanovenia hovorí o „obchodníkovi“.
 
 ### § 299 — Rozsudok pre zmeškanie a platobný rozkaz
 
@@ -198,6 +240,11 @@ Záverečné ustanovenie prvého dielu vyjadruje subsidiárny vzťah k všeobecn
 Definícia antidiskriminačného sporu je vecná (nie subjektová ako pri spotrebiteľskom spore) – rozhodujúce je, že predmetom sporu je porušenie zásady rovnakého zaobchádzania podľa antidiskriminačných predpisov (najmä antidiskriminačný zákon). Strany sporu tak môžu byť rôznorodé (zamestnávateľ, poskytovateľ tovarov a služieb, orgán verejnej správy a pod.), spoločným menovateľom je len povaha uplatneného nároku.
 
 Kvalifikácia sporu ako antidiskriminačného aktivuje osobitnú procesnú ochranu žalobcu (spravidla osoby, ktorá tvrdí, že bola diskriminovaná) v nasledujúcich ustanoveniach tohto dielu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/174/2022](https://obcan.justice.sk/content/public/item/dbfc8ae5-61ac-4bf2-9093-bcb5cc1bce38) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-174-2022.md)
+  > „Podľa § 11 ods. 3 cit. zákona v spojení s § 307 Civilného sporového poriadku sa na konanie vo veciach súvisiacich s porušením zásady rovnakého zaobchádzania vzťahuje Civilný sporový poriadok, nie SSP. Rozhodovanie v rámci správneho súdnictva nie je možné považovať za antidiskriminačný spor podľa antidiskriminačného zákona (porov. III. ÚS 384/2020).“
 
 ### § 308 — Zastúpenie v antidiskriminačnom spore
 
@@ -310,6 +357,13 @@ Odsek 2 navyše výslovne rieši vzťah CSP k hmotnoprávnym (prípadne aj proce
 Odsek 1 definuje individuálny pracovnoprávny spor subjektovo (zamestnanec – zamestnávateľ) a vecne (vyplývajúci z pracovnoprávnych a iných obdobných pracovných vzťahov), pričom širšie vymedzenie „iných obdobných pracovných vzťahov“ umožňuje zahrnúť aj vzťahy mimo úzkeho rámca Zákonníka práce (napr. štátnozamestnanecké alebo obdobné vzťahy).
 
 Odsek 2 rieši prekryv s antidiskriminačnými spormi (druhý diel) – ak spor vyplývajúci zo zásady rovnakého zaobchádzania súvisí s individuálnym pracovnoprávnym sporom, posudzuje sa (aj) ako pracovnoprávny spor, čím sa naň vzťahuje procesná ochrana podľa tohto dielu popri prípadnej ochrane podľa druhého dielu. Ide o riešenie kolízie kvalifikácie v prospech zamestnanca.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/166/2020](https://obcan.justice.sk/content/public/item/f150a440-0fd4-4fb6-bf10-d168ac3a8dd1) — 30. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-166-2020.md)
+  > „Dovolací súd ďalej skonštatoval, že spor, v ktorom sa domáha svojich práv uchádzač uvedený v § 5 ods. 10 zákona č. 552/2003 Z.z., je individuálny pracovnoprávny spor vyplývajúci z „iných obdobných pracovných vzťahov“ … Ide teda o spor s ochranou slabšej strany. Aktívne vecne legitimovaný je v takom spore uchádzač, ktorý „sa cíti poškodený“ v dôsledku nedodržania podmienok pri výberovom konaní. Pasívne vecne legitimovaný je zamestnávateľ uskutočňujúci výberové konanie.“
+- *NS SR* [1Ndc/5/2020](https://www.nsud.sk/data/att/4fa/511166.381b36.pdf) — 29. 6. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndc-5-2020.md)
+  > „Najvyšší súd na základe vyššie uvedeného konštatuje, že v uvedenom prípade ide o antidiskriminačný spor, ktorý sa týka porušenia zásady rovnakého zaobchádzania podľa antidiskriminačného zákona, na ktorý sa nevzťahujú ustanovenia o kauzálnej príslušnosti súdu na konanie o individuálnych pracovnoprávnych sporoch v zmysle § 23 CSP v spojení s § 316 ods. 2 CSP, ale ustanovenia o osobitnej miestnej príslušnosti v zmysle § 19 písm. e) CSP“
 
 ### § 317 — Zastúpenie odborovou organizáciou
 

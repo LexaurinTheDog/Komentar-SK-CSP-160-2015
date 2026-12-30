@@ -293,6 +293,11 @@ Odsek 3 naopak rieši prípad kasačného postupu so zrušením a vrátením vec
 
 Ustanovenie rieši technickú otázku doručovania rozhodnutia dovolacieho súdu v prípadoch, keď bola vec vrátená na ďalšie konanie. Doručenie zabezpečí buď priamo dovolací súd, alebo, ak tak neurobí, súd, ktorému bola vec vrátená — čím sa zaručuje, že strany budú s rozhodnutím dovolacieho súdu riadne oboznámené aj v prípadoch, keď dovolací súd samotné doručenie nevykoná.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/81/2022](https://obcan.justice.sk/content/public/item/1dc92e9a-7c01-4cfc-992d-7adb88d60ab0) — 24. 1. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-81-2022.md)
+  > „Uznesenie mal podľa § 454 CSP procesným stranám doručiť odvolací súd, ktorý tak oznamuje stranám svojho pôvodného konania výsledok konania o dovolaní. Na to, aby rozhodnutie najvyššieho súdu mohlo voči procesným stranám vyvolať právne účinky, je potrebné jeho doručenie stranám.“
+
 ### § 455 — Viazanosť právnym názorom dovolacieho súdu
 
 > **§ 455**

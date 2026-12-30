@@ -180,6 +180,19 @@ Ustanovenie chráni právo strán na spravodlivý proces v situácii, keď odvol
 
 V takom prípade zákon ukladá odvolaciemu súdu, aby strany o možnom použití tohto ustanovenia informoval a umožnil im sa k nemu vyjadriť. Ide o prejav zákazu prekvapivých rozhodnutí — strany majú mať možnosť reagovať na právne posúdenie, s ktorým doteraz v konaní nepočítali, skôr než na jeho základe odvolací súd rozhodne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b) — 12. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VCdo-9-2025.md)
+  > „Účelom ust § 382 CSP je predchádzať vydávaniu tzv. prekvapivých rozhodnutí, t.j. takých, v ktorých sa odvolací súd v rozhodujúcich okolnostiach odklonil od rozhodnutia súdu prvej inštancie.“
+  >
+  > „Uvedené znamená, že prichádza do úvahy v prípade, ak odvolací súd dospeje k záveru, že žalovaný nárok treba posúdiť podľa iného právneho predpisu, ako ho posúdil súd prvej inštancie, alebo síce podľa toho istého právneho predpisu, ako ho posúdil súd prvej inštancie, ale podľa iného ustanovenia (iného paragrafu alebo iného jeho odseku). Zároveň musí byť "nové" ustanovenie právneho predpisu pre vec rozhodujúce.“
+  >
+  > „O tzv. prekvapivé rozhodnutie ide (o.i.) vtedy, ak odvolací súd nepostupoval v zmysle ustanovenia § 382 CSP, a zároveň pri svojom rozhodovaní použil ako rozhodujúce zákonné ustanovenie, ktoré v konaní pred súdom prvej inštancie nebolo použité, a ktorého aplikácie sa v priebehu sporu strany nedomáhali, a to ani v priebehu odvolacieho konania.“
+- *NS SR* [1Cdo/79/2024](https://obcan.justice.sk/content/public/item/4bc67a57-deb2-4619-9742-6bbbf47bd255) — 28. 4. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-79-2024.md)
+  > „Uvedené zákonné ustanovenie a jeho dodržiavanie má predísť vydávaniu tzv. prekvapivých rozhodnutí a vychádza z princípu predvídateľnosti súdneho rozhodnutia, ktorý je považovaný za komponent princípov právneho štátu, osobitne princípu právnej istoty. Predvídateľnosť rozhodnutia platí aj pre odvolací súd a ten ju môže dosiahnuť najmä tým, že zoznámi strany so svojím odlišným právnym názorom a dá i príležitosť sa k tomuto názoru vyjadriť. Strany tak vedia, že odvolací súd bude na vec nazerať inak a môžu tomu prispôsobiť svoje právne a skutkové námietky.“
+- *NS SR* [5Obdo/27/2024](https://obcan.justice.sk/content/public/item/956a26c9-be2d-4038-91ff-e826dca99b46) — 17. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-27-2024.md)
+  > „Pokiaľ strana sporu sama v niektorom zo svojich vyjadrení navrhne aplikáciu ustanovení nejakého právneho predpisu a toto vyjadrenie je zaslané na vyjadrenie druhej strane sporu, nemá odvolací súd povinnosť vyzývať strany sporu na vyjadrenie sa k jeho prípadnej aplikácii. Právnym predpisom (alebo aj zákonným ustanovením), ktorý pri doterajšom rozhodovaní nebol použitý, je právny predpis (zákonné ustanovenia), o ktorého výklad a použitie nežiadala v priebehu konania žiadna zo sporových strán (sp. zn. 5Cdo/80/2019 z 25.02.2021). Účelom ustanovenia § 382 CSP je mechanizmus, ktorý má zaistiť predvídateľnosť postupov a právo strán na vyjadrenie sa k právnym otázkam, ktoré môžu významne ovplyvniť výsledok sporu“
+
 ### § 383 — Viazanosť skutkovým stavom
 
 > **§ 383**

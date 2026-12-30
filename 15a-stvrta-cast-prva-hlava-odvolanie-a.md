@@ -113,6 +113,13 @@ Strana, ktorej bolo vyhovené v celom rozsahu, teda spravidla nemá legitimáciu
 
 Posúdenie existencie procesnej ujmy sa vykonáva porovnaním výroku rozhodnutia s tým, čoho sa strana v konaní domáhala alebo proti čomu sa bránila, nie porovnaním s odôvodnením alebo právnym názorom súdu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/46/2023](https://obcan.justice.sk/content/public/item/6afc9139-4dce-4a12-af5d-5f0d0f616091) — 30. 10. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-46-2023.md)
+  > „Kto je oprávnený podať odvolanie, rieši vo všeobecnosti ustanovenie § 359 CSP, podľa ktorého odvolanie môže podať strana, v ktorej neprospech bolo rozhodnutie vydané. Výkladom opaku možno konštatovať, že strana, v prospech ktorej bolo rozhodnutie vydané, odvolanie podať nemôže, keďže z povahy veci vyplýva, že jej odvolanie by nemalo náležitosti, ktoré zákon na podanie odvolania vyžaduje (§ 363 CSP). Takéhoto účastníka (sporovú stranu) nemožno považovať za oprávnenú osobu. Existencia ujmy spôsobenej napadnutým rozhodnutím je totiž podmienkou subjektívnej prípustnosti odvolania, pričom túto ujmu je potrebné posudzovať výlučne z hľadiska procesného s tým, že sa musí vychádzať z výroku rozhodnutia napadnutého odvolaním“
+- *NS SR* [2Obo/4/2022](https://obcan.justice.sk/content/public/item/d75a5bf1-2732-49cb-81ce-b98b9349d262) — 30. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obo-4-2022.md)
+  > „V predmetnom zákonnom ustanovení (§ 359 CSP) je vymedzené, ktorá zo strán sporu môže rozhodnutie súdu prvej inštancie napadnúť odvolaním. Odvolanie môže podať len tá strana sporu, ktorá bola rozhodnutím súdu prvej inštancie negatívne dotknutá na svojich právach. Naopak oprávnenie podať odvolanie nemá tá strana sporu v neprospech, ktorej rozhodnutie nevyznelo a ktorá týmto rozhodnutím nebola dotknutá na svojich právach, resp. strana, ktorej bolo rozhodnutím súdu prvej inštancie v celom rozsahu vyhovené (k tomu viď aj 3Obo/12/2018, 4Obo/130/2009, 3Cdo/240/2012 a 5Cdo/215/2010). … Pod stranou, v ktorej neprospech bolo rozhodnutie vydané, sa rozumie strana sporu, ktorá rozhodnutím súdu prvej inštancie utrpela formálnu ujmu.“
+
 ### § 360 — Odvolanie podané intervenientom
 
 > **§ 360**

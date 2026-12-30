@@ -277,6 +277,13 @@ Základným pravidlom subjektívnej záväznosti je, že výrok právoplatného 
 
 Odsek 2 rozširuje záväznosť rozsudku aj mimo okruh strán konania pri sporoch o určenie vecného práva k nehnuteľnosti alebo o neplatnosti dobrovoľnej dražby — viaže aj osobu, ktorá podala návrh na vklad vecného práva k tej istej nehnuteľnosti, ak bola v čase podania návrhu v katastri nehnuteľností zapísaná poznámka o prebiehajúcom súdnom konaní. Ide o mechanizmus ochrany výsledku súdneho sporu pred obchádzaním prostredníctvom rýchlejšieho katastrálneho konania, podmienený predchádzajúcim zápisom poznámky spornosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/136/2023](https://obcan.justice.sk/content/public/item/6b568a0d-837f-454f-b020-f9241183a010) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-136-2023.md)
+  > „Ak sa aj súdy v konaní pod sp. zn. 2C/31/2012 prípadne vyjadrili k vlastníckemu právu žalobcov (tam v postavení žalovaných), išlo o vyjadrenie nad rámec skutočností, ktoré bolo nevyhnutné posúdiť pre rozhodnutie o danej žalobe (tzv. obiter dictum) a takéto vyjadrenie nemôže byť právne záväzné pre neskoršie rozhodovanie v iných veciach.“
+  >
+  > „Ak teda odvolací súd odôvodnil zmenu výroku III. rozsudku súdu prvej inštancie výlučne z hľadiska právneho záveru o takej aplikácii § 228 ods. 1 CSP, § 230 CSP (a prípadne § 194 CSP, aj keď na toto ustanovenie výslovne neodkazoval), z ktorej vyvodil právnu záväznosť predchádzajúceho právoplatného rozhodnutia o vypratanie nehnuteľností aj vo vzťahu k žalobe o určenie vlastníckeho práva k týmto nehnuteľnostiam, jeho rozhodnutie spočívalo v nesprávnom právnom posúdení veci.“
+
 ### § 229 — Nahradenie prejavu vôle
 
 > **§ 229**

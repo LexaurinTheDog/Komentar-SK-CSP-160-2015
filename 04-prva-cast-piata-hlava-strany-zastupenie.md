@@ -47,6 +47,11 @@ Procesná subjektivita (spôsobilosť byť stranou) je odvodená od hmotnoprávn
 
 Nedostatok procesnej subjektivity je neodstrániteľnou prekážkou konania — súd v takom prípade konanie zastaví, keďže o veci nemožno meritórne rozhodnúť voči subjektu, ktorý nemôže byť nositeľom procesných práv a povinností. Na rozdiel od nedostatku procesnej spôsobilosti (§ 67 a nasl.), ktorý je odstrániteľný ustanovením zástupcu, ide tu o vadu na strane samotnej existencie subjektu ako nositeľa práv.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/166/2023](https://obcan.justice.sk/content/public/item/c5127889-b0e5-4fdf-b3cf-a1e27d76098e) — 28. 11. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-166-2023.md)
+  > „Procesná subjektivita predstavuje takú procesnú podmienku, ktorej neexistencia tvorí spravidla neodstrániteľnú vadu konania. V konkrétnostiach však treba rozlišovať, či strana nemá procesnú subjektivitu od samého začiatku konania, alebo ju v priebehu konania stratí. Ustanovenie § 62 normatívne pokrýva tie situácie, ak strana nedisponuje procesnou subjektivitou od samotného začiatku konania. Situácie, keď strana sporu procesnou subjektivitou disponovala, avšak v priebehu konania ju stratila, normatívne pokrývajú ustanovenia § 63 až 66 CSP. Ak súd zistí, že strana sporu nedisponuje procesnou subjektivitou v čase začatia konania, indikuje tzv. neodstrániteľnú vadu konania, ktorej následkom je obligatórne zastavenia konania.“
+
 ### § 63 — Smrť strany počas konania
 
 > **§ 63**

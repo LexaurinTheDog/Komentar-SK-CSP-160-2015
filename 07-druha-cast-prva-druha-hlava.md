@@ -220,6 +220,15 @@ Odsek 1 zakotvuje inštitút spojenia vecí na spoločné konanie, ktorého úč
 
 Odsek 2 upravuje opačný postup — vylúčenie veci na samostatné konanie. K nemu môže dôjsť v dvoch situáciách: buď ak sa v žalobe uvádzajú viaceré veci, ktoré sa na spoločné prejednanie nehodia (napríklad pre svoju odlišnú povahu alebo komplikáciu, ktorú by spoločné konanie spôsobovalo), alebo dodatočne, ak odpadnú dôvody, pre ktoré súd predtým konania spojil. Ide teda o flexibilný nástroj, ktorý umožňuje súdu priebežne prispôsobovať procesné usporiadanie vecí aktuálnym potrebám hospodárnosti a efektívnosti konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ObdoK/3/2025](https://obcan.justice.sk/content/public/item/15e279d4-1b69-4ca6-9d71-881f87b5c3b5) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ObdoK-3-2025.md)
+  > „V súvislosti s dovolacou námietkou súvisiacou s rozhodnutím o spojení vecí na spoločné konanie dovolací súd poukazuje na ust. § 166 CSP, ktoré normuje objektívnu kumuláciu - rozhodovanie o viacerých nárokoch v jednom konaní. Okrem objektívnej kumulácie existuje aj subjektívna kumulácia, ktorá predstavuje kumulovanie viacerých subjektov na jednej strane (na strane žalobcu alebo na strane žalovaného). Subjektívna kumulácia je upravená v ustanoveniach o procesnom spoločenstve (§ 75 až 78 CSP).“
+  >
+  > „Skutková súvislosť uplatnených nárokov nemusí byť úplná, postačí, ak je v konaniach potrebné posúdiť tie isté rozhodujúce skutočnosti. … Totožnosť strán je zachovaná, aj keď má strana v jednom konaní postavenie žalovaného a v druhom konaní žalobcu a naopak.“
+- *NS SR* [8CdoPr/3/2025](https://obcan.justice.sk/content/public/item/5ad426c2-36ec-433b-b735-4e4d9791e336) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-3-2025.md)
+  > „Rozhodnutie súdu o vylúčení veci na samostatné konanie je rozhodnutím, ktorým sa upravuje vedenie konania, proti ktorému nie je prípustné odvolanie. … Odvolací súd správne postupoval ak odvolanie proti uvedenému výroku odmietol ako neprípustné v súlade s ustanoveniami § 355 ods. 2, § 357 a § 386 písm. c) CSP.“
+
 ### § 167 — Doručenie žaloby a vyjadrení
 
 > **§ 167**

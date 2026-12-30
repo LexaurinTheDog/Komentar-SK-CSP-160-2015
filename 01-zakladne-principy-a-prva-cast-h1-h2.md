@@ -112,6 +112,11 @@ Ustanovenie výslovne postihuje tri typové situácie: zneužitie práva ako tak
 
 Odsek 2 zaväzuje súd zohľadňovať individuálne potreby strán vyplývajúce z ich zdravotného stavu a sociálneho postavenia — ide o procesný prejav zásady materiálnej (nie len formálnej) rovnosti, ktorý sa v praxi prejavuje napríklad pri určovaní lehôt, spôsobe komunikácie so súdom alebo pri poučovacej povinnosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/143/2024](https://obcan.justice.sk/content/public/item/3c958085-f40e-4ce8-936c-298a0bfb13eb) — 9. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-143-2024.md)
+  > „Obsahom princípu vyjadreného v článku 6 CSP je rovnosť subjektov jednej skupiny procesnoprávnych vzťahov, a to procesnoprávnych vzťahov vznikajúcich medzi sporovými stranami. Naopak, vo vzťahu k súdu je obsahom procesnoprávneho vzťahu súbor procesných práv a povinností, v ktorých sa prejavuje nadradené postavenie súdu vo vzťahu k sporovým stranám, ako je to normatívne vyjadrené predovšetkým v čl. 10 CSP (porovnaj komentár k tomuto ustanoveniu). Článok 6 tak normatívne pokrýva tú časť procesnoprávnych vzťahov, ktorá vzniká medzi dvoma sporovými stranami kontradiktórneho konania.“
+
 ### Čl. 7
 
 > **Čl. 7**
@@ -183,6 +188,11 @@ Odsek 3 osobitne zdôrazňuje oprávnenie súdu určiť záväzné procesné leh
 Čl. 11 ods. 1 stanovuje zásadu materiálneho (obsahového), nie formálneho posudzovania procesných úkonov strán — rozhodujúci je obsah úkonu, nie jeho formálne označenie. Odsek 2 k tomu dopĺňa vyvrátiteľnú domnienku štandardnej rozumovej spôsobilosti fyzickej osoby vnímať zmysel konania a jazyk zákona, čím zákon stanovuje istý „objektivizovaný" štandard, voči ktorému sa posudzuje zrozumiteľnosť procesných úkonov a poučení.
 
 Odsek 3 zavádza zvýšený štandard očakávanej znalosti pre osoby, ktoré sa v styku so súdom alebo verejne prihlásia k profesijnej odbornosti (napríklad advokáti alebo iní kvalifikovaní zástupcovia) — od takejto osoby sa očakáva konanie s náležitou odbornou znalosťou. Odsek 4 napokon vyjadruje zásadu koncentrácie skutkového základu rozhodnutia na konkrétne konanie — súd vychádza len zo skutočností, ktoré vyšli najavo v danom konaní, s výnimkou všeobecne známych skutočností (notoriet) a skutočností ustanovených priamo zákonom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/102/2025](https://obcan.justice.sk/content/public/item/96fb3674-329a-40df-acd1-062886e9e954) — 19. 8. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-102-2025.md)
+  > „Dovolací súd v tejto súvislosti poukazuje na jeden zo základných princípov civilného sporového konania, a to princíp preferencie obsahu procesných úkonov sporových strán stanovený v článku 11 CSP, podľa ktorého podania strán sporu sa posudzujú s prihliadnutím na ich obsah. Z odvolania a pripojených plných mocí je zrejmé, kto ho podal, teda odvolací súd správne v súlade s článkom 11 a § 124 a § 369 CSP identifikoval odvolateľky a na chybu v označení poukázal aj v odôvodnení rozhodnutia.“
 
 ### Čl. 12
 

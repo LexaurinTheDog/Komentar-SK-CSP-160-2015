@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [160/2015 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/160/)
 
-Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
+Vyťažených bolo 137 judikatúrnych téz z 127 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -28,32 +28,15 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NSS SR* [7Ssk/64/2025](judikatura/NSS-SR-7Ssk-64-2025.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 25. 11. 2025, rozsudok, citovaná pasáž
   > „Na záver kasačný súd konštatuje, že nie je dôvodná ani sťažnostná námietka, že správny súd mal (resp. že kasačný súd má) pristúpiť k aplikovaniu analógie legis či analógie iuris podľa čl. 4 ods. 2 CSP. Ako správne žalobca uviedol, aplikácia tohto článku je možná, len ak na riešenie konkrétnej životnej situácie zákonodarca nedáva žiaden návod a vtedy musí sudca právo „dotvoriť“.“
 
-### [Čl. 17](01-zakladne-principy-a-prva-cast-h1-h2.md)
+### [Čl. 6](01-zakladne-principy-a-prva-cast-h1-h2.md)
 
-- *NS SR* [3Obdo/40/2024](judikatura/NS-SR-3Obdo-40-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/813e8d2a-9e1e-4ee3-9b9f-4e749c64833a)) — 11. 12. 2025, uznesenie, citovaná pasáž
-  > „Najvyšší súd v prvom rade uvádza, že právnu úpravu obsiahnutú v § 178 ods. 2 CSP je potrebné vykladať v kontexte s princípom hospodárnosti konania vyjadrenom v čl. 17 CSP, následne premietnutom aj v § 157 ods. 1 CSP, pričom zo samotného znenia § 178 ods. 2 CSP vyplýva, že: „predvolanie na pojednávanie má byť doručené „spravidla“ najmenej 5 dní predo dňom, keď sa má konať. Spravidla znamená, že táto lehota môže byť aj kratšia.“ (uznesenie najvyššieho súdu z 25. júna 2025 sp. zn . 6CdoR/10/2024). Poskytnutie dostatočnej lehoty na prípravu pojednávania je potrebné posudzovať s ohľadom na okolnosti konkrétneho sporu, pričom podstatnou je aj tá skutočnosť, či sa sporové strany predmetného pojednávania zúčastnia a či dostatočnú lehotu na prípravu na pojednávanie namietajú a žiadajú z tohto dôvodu pojednávania odročiť.“
-- *NS SR* [2Obdo/34/2023](judikatura/NS-SR-2Obdo-34-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/09572270-6c7b-4165-9ae4-dc62b28cbb02)) — 26. 9. 2024, uznesenie, citovaná pasáž
-  > „Z koncepcie CSP je zrejmé, že sporové konanie je postavené v súlade s čl. 17 CSP okrem iného aj na princípe hospodárnosti a rýchlosti sporového konania s dôrazom na rešpektovanie práva na konanie v primeranej lehote podľa čl. 6 Dohovoru o ochrane ľudských práv a základných slobôd a podľa čl. 48 ods. 2 Ústavy SR. V dôsledku tejto skutočnosti je do istej miery preferovaná v odvolacom konaní zmena rozhodnutia a rozhodnutie odvolacieho súdu vo veci samej (porovnaj § 388 CSP, § 390 CSP) pred zrušením rozhodnutia (porovnaj § 389 CSP), pri ktorom je upravený taxatívny výpočet dôvodov, kedy tak odvolací súd môže urobiť.“
+- *NS SR* [1Cdo/143/2024](judikatura/NS-SR-1Cdo-143-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/3c958085-f40e-4ce8-936c-298a0bfb13eb)) — 9. 7. 2025, uznesenie, citovaná pasáž
+  > „Obsahom princípu vyjadreného v článku 6 CSP je rovnosť subjektov jednej skupiny procesnoprávnych vzťahov, a to procesnoprávnych vzťahov vznikajúcich medzi sporovými stranami. Naopak, vo vzťahu k súdu je obsahom procesnoprávneho vzťahu súbor procesných práv a povinností, v ktorých sa prejavuje nadradené postavenie súdu vo vzťahu k sporovým stranám, ako je to normatívne vyjadrené predovšetkým v čl. 10 CSP (porovnaj komentár k tomuto ustanoveniu). Článok 6 tak normatívne pokrýva tú časť procesnoprávnych vzťahov, ktorá vzniká medzi dvoma sporovými stranami kontradiktórneho konania.“
 
-### [§ 3](01-zakladne-principy-a-prva-cast-h1-h2.md)
+### [Čl. 11](01-zakladne-principy-a-prva-cast-h1-h2.md)
 
-- *NS SR* [7Cdo/113/2024](judikatura/NS-SR-7Cdo-113-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/976c472e-f8f0-4e91-9283-9109d30db3a5)) — 28. 1. 2026, uznesenie, citovaná pasáž
-  > „Rozhodujúce je materiálne hľadisko právneho vzťahu, teda povaha práv a povinností jeho účastníkov a ich vzájomné postavenie.“
-  >
-  > „Z uvedeného vyplýva, že ani skutočnosť, že vecné bremeno vzniklo zo zákona, nemení súkromnoprávnu povahu sporu o jeho existenciu alebo rozsah.“
-- *NS SR* [3Cdo/28/2024](judikatura/NS-SR-3Cdo-28-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/fcd4ba1a-d9dd-483f-b55d-756fafc4c633)) — 25. 2. 2026, uznesenie, citovaná pasáž
-  > „Vyriešenie otázky, či vec patrí do právomoci súdu v zmysle § 3 a § 4 Civilného sporového poriadku spočíva v ustálení právneho vzťahu, z ktorého žalobca vyvodzuje žalobou uplatnený nárok (predmet súdneho konania). Žalobca je preto povinný svoj nárok v zmysle § 132 ods. 1 CSP skutkovo vymedziť.“
-  >
-  > „Pokiaľ žalobca aj po výzve zotrvá na žalobe o náhradu škody voči žalovanej Slovenskej republike, za ktorú koná Ministerstvo vnútra Slovenskej republiky, s poukazom na zákon č. 514/2003 Z. z., ide o súkromnoprávny spor t. j. spor medzi dvoma navzájom rovnocennými nepodriadenými subjektmi, ktorý podľa § 3 CSP spadá do právomoci súdov. Bude tak splnená procesná podmienka právomoci súdu pre konanie a rozhodnutie o veci.“
-
-### [§ 11](01-zakladne-principy-a-prva-cast-h1-h2.md)
-
-- *NSS SR* [18SKomp/3/2024](judikatura/NSS-SR-18SKomp-3-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 12. 6. 2024, uznesenie, citovaná pasáž
-  > „Prieskum správnosti postupu všeobecného súdu v prebiehajúcom občianskoprávnom spore, ktorý neakceptoval procesnú obranu strany sporu, pojmovo nespadá pod spor o právomoc, ktorý môže riešiť kompetenčný senát. Inak povedané, na posudzovanie správnosti procesného postupu súdu prvej inštancie pri riešení sporu (aj z hľadiska existencie podmienok, za ktorých môže konať) je povolaný odvolací súd v opravnom konaní, nie kompetenčný senát.“
-  >
-  > „Ak neexistuje kompetenčný spor medzi súdom a orgánom verejnej moci v zmysle citovaného ustanovenia, nie je splnená základná procesná podmienka na to, aby kompetenčný senát mohol konať. Keďže úprava kompetenčného senátu je zaradená v Civilnom sporovom poriadku, možno na konanie pred ním primerane použiť ustanovenia tohto zákona. Podľa § 161 ods. 2 CSP potom platí, že súd konanie zastaví, ak ide o nedostatok procesnej podmienky, ktorý nemožno odstrániť.“
-- *NS SR* [1KO/15/2020](judikatura/NS-SR-1KO-15-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/4eb83356-803e-4c13-b996-f11954e02623)) — 25. 11. 2020, uznesenie, citovaná pasáž
-  > „Z ustanovenia § 11 ods. 1 Civilného sporového poriadku vyplýva, že kompetenčným sporom je spor o právomoc medzi súdom a iným orgánom ako súdom. Stranami kompetenčného sporu podľa ustanovenia § 11 ods. 1 Civilného sporového poriadku (sporu o právomoc) sú teda na jednej strane vždy súd a na druhej iný orgán ako súd.“
+- *NS SR* [6Cdo/102/2025](judikatura/NS-SR-6Cdo-102-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/96fb3674-329a-40df-acd1-062886e9e954)) — 19. 8. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd v tejto súvislosti poukazuje na jeden zo základných princípov civilného sporového konania, a to princíp preferencie obsahu procesných úkonov sporových strán stanovený v článku 11 CSP, podľa ktorého podania strán sporu sa posudzujú s prihliadnutím na ich obsah. Z odvolania a pripojených plných mocí je zrejmé, kto ho podal, teda odvolací súd správne v súlade s článkom 11 a § 124 a § 369 CSP identifikoval odvolateľky a na chybu v označení poukázal aj v odôvodnení rozhodnutia.“
 
 ### [§ 12 — Vecná príslušnosť súdu](02-prva-cast-tretia-hlava-prislusnost.md)
 
@@ -62,30 +45,14 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NS SR* [2Ndob/37/2024](judikatura/NS-SR-2Ndob-37-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/08c36017-d648-4b60-84a5-cfcd82e7f4a4)) — 24. 10. 2024, uznesenie, citovaná pasáž
   > „V tomto prípade sa neuplatnia iné ustanovenia zákona, pretože nevyšli najavo iné okolnosti určujúce príslušnosť súdu ako adresa sídla žalovaného v zmysle § 15 ods. 1 CSP. 12. Vzhľadom na adresu sídla žalovaného a povahu sporu, v ktorom nie je daná kauzálna príslušnosť súdu, je (vecne a miestne) príslušný súd na prejednanie veci Okresný súd Levice v zmysle § 12 ods. 1 CSP v spojení s § 13 CSP, § 15 ods. 1 CSP a § 2 ods. 12 zákona č. 371/2004 Z. z.“
 
-### [§ 13 — Základné pravidlo všeobecnej miestnej príslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
+### [§ 43 — Postup pri zistení nepríslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
 
-- *NS SR* [4Ndob/50/2024](judikatura/NS-SR-4Ndob-50-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0ab9b9ca-c3c6-46b2-ba1c-ddf12f772263)) — 30. 6. 2025, uznesenie, citovaná pasáž
-  > „Ako vyplýva z § 22 písm. e) CSP Okresný súd Prešov je príslušným na konanie v obchodnoprávnych sporoch len pre obvod Krajského súdu v Prešove. Rovnako však je miestne príslušným súdom aj pre spory občianskoprávnej povahy, ak je táto miestna príslušnosť daná v zmysle § 13 až § 15 CSP podľa sídla, resp. trvalého pobytu žalovaného (prípadne je daná táto miestna príslušnosť podľa § 16 až § 20 CSP).“
-- *NS SR* [5Ndc/12/2019](judikatura/NS-SR-5Ndc-12-2019.md) ([plný text](https://www.nsud.sk/data/att/c0d/643213.bfe0bc.pdf)) — 27. 11. 2019, uznesenie, citovaná pasáž
-  > „Súdom príslušným na prejednanie veci podľa Civilného sporového poriadku v zmysle uvedeného ustanovenia sa rozumie ten súd, u ktorého je daná nielen miestna príslušnosť, ale aj príslušnosť vecná, kauzálna a funkčná.“
+- *NS SR* [2Obdo/6/2026](judikatura/NS-SR-2Obdo-6-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/8d7cc233-f762-440e-a12f-b8aa5e697bbd)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „Podľa najvyššieho súdu je z jazykového výkladu § 43 ods. 2 a § 34 ods. 1 a 2 CSP zrejmé, že Civilný sporový poriadok rozlišuje medzi nadriadeným súdom a súdom príslušným na konanie o odvolaní, a teda rozhodnutím nadriadeného súdu a rozhodnutím odvolacieho súdu. … Najvyšší súd zdôrazňuje, že predmetom sporu o príslušnosť je výlučne posúdenie dôvodnosti nesúhlasu s postúpením sporu predkladajúceho súdu, pričom nadriadený súd v spore o príslušnosť nerozhoduje v merite veci.“
   >
-  > „Na konanie v individuálnych pracovnoprávnych sporoch a v sporoch z kolektívnych pracovnoprávnych vzťahov, štrajku a výluky sú príslušné okresné súdy podľa § 23 písm. a/ až h/ CSP, a to vždy pre celý obvod krajského súdu, v ktorom sa daný okresný súd nachádza. 14. Pre určenie obvodu je rozhodujúci všeobecný súd žalovaného, ak nie je ustanovené inak (§ 13 CSP).“
-
-### [§ 34 — Funkčná príslušnosť pre odvolacie konanie](02-prva-cast-tretia-hlava-prislusnost.md)
-
-- *NS SR* [2Ndob/129/2023](judikatura/NS-SR-2Ndob-129-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d680d459-10cd-42df-8c44-04808941cc05)) — 22. 8. 2024, uznesenie, citovaná pasáž
-  > „Najvyšší súd k tejto argumentácii uvádza, že v súlade s vyššie ozrejmeným výkladom § 471c CSP, z ktorého znenia (na rozdiel od § 470 ods. 4 CSP) a contrario vyplýva, že sa nevzťahuje na funkčnú príslušnosť a ani na kauzálnu príslušnosť a vzhľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy, je za konanie podľa § 22 CSP (na ktoré odkazuje § 34 ods. 2 CSP) potrebné rozumieť konania v obchodnoprávnych sporoch vedené na ktoromkoľvek okresnom súde (prípadne mestskom súde), a to bez ohľadu na to, kedy bolo konanie začaté.“
-- *NS SR* [5Ndob/20/2024](judikatura/NS-SR-5Ndob-20-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/698af588-65e1-4e09-8908-d9d2b1e89e7c)) — 30. 7. 2024, uznesenie, citovaná pasáž
-  > „Podľa tohto judikátu, pri rozhodovaní o funkčnej príslušnosti súdu podľa § 34 ods. 1 a 2 CSP na konanie o odvolaní proti rozhodnutiu vydanému v obchodnoprávnom spore súdom prvej inštancie, bez ohľadu na to, či je tento súd expressis verbis vymenovaný v § 22 CSP, pod funkčnú príslušnosť krajských súdov vymenovaných v § 34 ods. 2 písm. a) až c) CSP je potrebné zahrnúť všetky obchodnoprávne spory riešené na všetkých súdoch prvej inštancie spadajúcich tak do obvodov týchto troch krajských súdov, ako aj do obvodov krajských súdov vymenovaných v § 22 písm. d) až h) CSP.“
-  >
-  > „V tomto kontexte je na odkaz na ustanovenie § 22 (ako aj § 23) uvádzanom v § 34 ods. 2 CSP potrebné nahliadať tak, že pokiaľ základom súdnej reformy je špecializácia súdov/sudcov, ustanovenie § 22 z hľadiska kauzálnej príslušnosti súdov prvej inštancie stanovuje, ktoré z týchto súdov konajú v obchodnoprávnych sporoch, a to s dôrazom na kauzu - právny charakter týchto sporov, potom ich majú riešiť pre celý obvod krajského súdu.“
-
-### [§ 40 — Skúmanie vecnej, kauzálnej a funkčnej príslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
-
-- *NS SR* [3Ndob/47/2023](judikatura/NS-SR-3Ndob-47-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/93a5d500-9f84-4dda-8a78-ba086e906aa2)) — 11. 12. 2023, uznesenie, citovaná pasáž
-  > „Takáto dvojkoľajnosť však nebola nielen zákonodarcom v rámci prijímania tzv. reformy súdnej mapy sledovaná, ale nie je ani právnym poriadkom predpokladaná ako je to naopak v prípade kauzálnej príslušnosti v obchodnoprávnych sporoch. Totiž naproti danej príslušnosti súd skúma funkčnú príslušnosť podľa § 40 CSP počas celého konania, pričom jej nedostatok nie je možné nijako zhojiť.“
-- *NS SR* [3Ndob/65/2023](judikatura/NS-SR-3Ndob-65-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/80e7905c-8c56-45ae-85bf-b23ff1662590)) — 14. 11. 2023, uznesenie, citovaná pasáž
-  > „Pri namietanom faktickom prechode výkonu súdnictva, ku ktorému dochádza zmenou funkčnej príslušnosti v odvolacích konaniach začatých do 31. mája 2023, najvyšší súd uvádza, že krajský súd je povinný skúmať svoju funkčnú príslušnosť počas celého konania (§ 40 CSP). Preto pokiaľ v priebehu odvolacieho konania príde k zmene právnej úpravy funkčnej príslušnosti, je na zákonodarcovi, aby zrozumiteľne a jednoznačne upravil, či s ohľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy a s ohľadom na povinnosť súdu skúmať svoju funkčnú príslušnosť počas celého konania podľa § 40 CSP, zostáva zachovaná funkčná príslušnosť v konaniach začatých podľa prechádzajúcej právnej úpravy, a to prijatím prechodného ustanovenia, ktoré v rámci novely prijaté nebolo.“
+  > „Nadriadenosť je teda potrebné vnímať v organizačnom zmysle cez organizačné členenie súdnej sústavy, a nie cez procesnú inštančnosť.“
+- *NS SR* [2Ndob/41/2025](judikatura/NS-SR-2Ndob-41-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/031b85a7-28cc-428e-83ad-8c78182671a8)) — 29. 1. 2026, uznesenie, citovaná pasáž
+  > „Postup Okresného súdu Banská Bystrica podľa § 14 ods. 3 zákona č. 307/2016 Z. z. o upomínacom konaní a o doplnení niektorých zákonov v znení neskorších predpisov … nie je postupom podľa § 43 CSP, preto Okresný súd Prešov nie je súd, ktorému bola vec postúpená nepríslušným súdom podľa § 43 ods. 1 CSP.“
 
 ### [§ 48 — Veľký senát](03-prva-cast-stvrta-hlava-zlozenie-sudu.md)
 
@@ -93,13 +60,6 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „dovolací súd uvádza, že v zmysle ustálenej rozhodovacej praxe najvyššieho súdu trojčlenný senát najvyššieho súdu má povinnosť postúpiť vec na prejednanie a rozhodnutie veľkému senátu príslušného kolégia najvyššieho súdu postupom podľa ustanovenia § 48 ods. 1 CSP jednak v situácii, ak sa chce odkloniť od právneho názoru vyjadreného v rozhodnutí iného senátu najvyššieho súdu, ako aj v situácii, kedy pri rozhodovaní o určitej otázke existuje rozdielna rozhodovacia prax najvyššieho súdu (pozri rozhodnutia najvyššieho súdu sp. zn. 1VCdo/3/2019, 1VCdo/4/2019, 1VObdo/1/2020).“
   >
   > „odlišná rozhodovacia prax súdov nižšej inštancie nie je dôvodom na postup podľa § 48 ods. 1 CSP.“
-
-### [§ 52 — Uplatnenie námietky zaujatosti stranou a jej náležitosti](03-prva-cast-stvrta-hlava-zlozenie-sudu.md)
-
-- *NS SR* [2Obdo/6/2024](judikatura/NS-SR-2Obdo-6-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f7c367cb-5355-4cf3-81b6-a9553d86ed9e)) — 20. 2. 2025, uznesenie, citovaná pasáž
-  > „Nad rámec uvedeného dovolací súd pre úplnosť poznamenáva, že sa stotožňuje so záverom odvolacieho súdu, že súd prvej inštancie postupoval procesne správne, keď na predložené námietky zaujatosti neprihliadol. Vo vzťahu k prvej námietke zaujatosti dovolací súd uvádza, že ňou žalobca zjavne napádal len procesný postup sudkyne a v časti tvrdení o priateľskom vzťahu medzi právnym zástupcom žalovaného a sudkyňou žalobca neuviedol, kedy o dôvode na vylúčenie sudcu sa dozvedel, pričom išlo tiež o príliš neurčité vymedzenie dôvodov na vylúčenie sudcu pre jeho pomer k zástupcovi strany sporu, ktorým žalobca bez bližšej konkretizácie nedokázal naplniť požadované zákonné náležitosti námietky zaujatosti podľa § 52 ods. 2 CSP.“
-- *NS SR* [4Nc/4/2024](judikatura/NS-SR-4Nc-4-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f01537da-d6d6-4193-bba6-4f296ec699cd)) — 6. 5. 2024, uznesenie, citovaná pasáž
-  > „V súvislosti s návrhom na vylúčenie ostatných sudcov Krajského súdu v Košiciach, najvyšší súd poukazuje na § 52 CSP. Vzhľadom na bližšie nekonkretizované námietky, resp. absenciu dôkazov sa na túto námietku neprihliada a v takom prípade sa vec nadriadenému súdu nepredkladá; najvyšší súd preto o námietke v tejto časti nerozhodoval.“
 
 ### [§ 61 — Procesná subjektivita](04-prva-cast-piata-hlava-strany-zastupenie.md)
 
@@ -112,25 +72,10 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NS SR* [1Obdo/16/2018](judikatura/NS-SR-1Obdo-16-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/41a448fe-86c1-4858-bba0-423133c451f0)) — 27. 8. 2018, uznesenie, citovaná pasáž
   > „Z bodov 5.2 a 5.3 uznesenia Ústavného súdu SR sp. zn. II. ÚS 414/2014 z 24. júla 2014 vyplýva, že úvahy Ústavného súdu SR o priznaní spôsobilosti byť účastníkom konania ad hoc sa týkajú statusových vecí, kde spôsobilosť na práva a tým aj spôsobilosť byť účastníkom konania, ktorá je aj jednou z procesných podmienok, je súčasne predmetom meritórneho konania, o prípad ktorý však nejde v posudzovanej právnej veci (o nariadenie neodkladného opatrenia a o určenie vlastníckeho práva k nehnuteľnostiam). Dovolací súd preto dospel k záveru, že v posudzovanej právnej veci nie je možné priznať právnu subjektivitu žalobcovi ad hoc.“
 
-### [§ 63 — Smrť strany počas konania](04-prva-cast-piata-hlava-strany-zastupenie.md)
+### [§ 62 — Zastavenie konania pre nedostatok procesnej subjektivity](04-prva-cast-piata-hlava-strany-zastupenie.md)
 
-- *NSS SR* [8Sfk/58/2025](judikatura/NSS-SR-8Sfk-58-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/ca475ce6-9bba-448d-901b-a643c0aff50f)) — 29. 1. 2026, uznesenie, citovaná pasáž
-  > „Kasačný súd konštatuje, že v prípade smrti fyzickej osoby počas prebiehajúceho správneho súdneho konania je správny súd povinný posúdiť, či ide o dôvod na zastavenie súdneho konania, jeho prerušenie do ukončenia dedičského konania alebo či v konaní možno pokračovať aj pred právoplatným ukončením dedičského konania“
-  >
-  > „S ohľadom na vyššie uvedené kasačný súd nepovažuje za nesprávny postup správneho súdu, keď tento akcentujúc celkom zjavne neprimeranú (excesívnu) dĺžku dedičského konania po zosnulej žalobkyni, identifikoval odpadnutie dôvodu na prerušenie súdneho konania podľa … § 100 ods. 3 SSP (aj s odkazom na závery Ústavného súdu Slovenskej republiky obsiahnuté mutatis mutandis v rozhodnutí sp. zn. IV. ÚS 246/2021 zo dňa 7. septembra 2021, publikované v ZNaUÚS ako judikát č. 41/2021) a rozhodol o pokračovaní v správnom súdnom konaní s potenciálnymi dedičmi pôvodnej žalobkyne podľa § 25 SSP v spojení s § 63 ods. 3 CSP.“
-  >
-  > „Postup správneho súdu predstavuje len riešenie procesnej prekážky v postupe predmetnej veci (a umožňuje vyriešiť spochybnenú zákonnosť dlhu), ktorý umožňuje všetkým potenciálnym dedičom pôvodnej žalobkyne rovnako procesne hájiť svoje práva a právom chránené záujmy spojené s predmetom tohto súdneho konania. Žiadnym spôsobom však neprejudikuje, ktorý z potenciálneho okruhu dedičov a v akom rozsahu nadobudne dedičstvo po pôvodnej žalobkyni.“
-- *NS SR* [5Cdo/5/2025](judikatura/NS-SR-5Cdo-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3242fc4f-f24e-456c-a6e4-0262a1546836)) — 22. 1. 2026, uznesenie, citovaná pasáž
-  > „Nedostatok procesnej subjektivity je spravidla neodstrániteľnou vadou konania. Treba ale zvažovať, či strana nemá procesnú subjektivitu od začiatku konania, alebo ju stratila v priebehu konania.“
-  >
-  > „Ak dôjde k strate procesnej subjektivity fyzickej osoby počas konania, súd konanie zastaví, alebo v konaní (najmä ak ide o majetkový spor, ktorého legálnu definíciu zákonná úprava neobsahuje) pokračuje s dedičmi fyzickej osoby, prípadne s tými, na ktorých prešlo právo alebo povinnosť, o ktorú v konaní ide. Ustanovenie § 63 ods. 1 CSP treba vykladať ako objektívnu možnosť či nemožnosť v konaní pokračovať … Uznesenie o pokračovaní v majetkovom spore vydá súd podľa § 63 ods. 2 CSP bezodkladne po skončení konania o dedičstve, avšak vo výnimočných prípadoch môže v konaní pokračovať aj pred skončením konania o dedičstve (§ 63 ods. 3 CSP).“
-
-### [§ 64 — Zánik strany počas konania](04-prva-cast-piata-hlava-strany-zastupenie.md)
-
-- *NS SR* [5Obdo/3/2020](judikatura/NS-SR-5Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/5ef/515068.053c6a.pdf)) — 25. 2. 2020, rozsudok, citovaná pasáž
-  > „Rozhodnutie podľa § 64 C. s. p. predstavuje osobitné uznesenie v prípade straty procesnej subjektivity právnickej osoby, ktorá je stranou sporu. Súd je povinný toto uznesenie vydať bezprostredne po tom čo zistí, že strana sporu (právnická osoba) zanikla, pričom je povinný zohľadniť existenciu právneho nástupcu zaniknutej právnickej osoby. V prípade, že právnická osoba zanikla bez právneho nástupcu, súd vydá uznesenie o zastavení konania, keďže ide o neodstrániteľnú procesnú podmienku (§ 161 ods. 2 C. s. p.) a toto uznesenie súd doručí všetkým existujúcim subjektom v spore. Ak však právnická osoba zanikla s právnym nástupcom, súd vydá uznesenie, ktorým rozhodne o pokračovaní v konaní s právnym nástupcom zaniknutej strany a uznesenie doručí všetkým existujúcim subjektom v spore.“
-- *NS SR* [4Cdo/322/2020](judikatura/NS-SR-4Cdo-322-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/6f0094f5-51d3-47ae-92f2-18d3708ab3c4)) — 30. 11. 2022, rozsudok, citovaná pasáž
-  > „Postup podľa § 64 CSP je tak možný iba v spojení s § 66 CSP. Postupom podľa § 64 CSP sa rozumie vydanie uznesenia o pokračovaní v konaní s právnym nástupcom strany, ktorá stratila procesnú subjektivitu. Podľa názoru dovolacieho súdu je § 66 CSP aplikovateľné aj na prípady, keď k strate procesnej subjektivity strany došlo po právoplatnom skončení konania, avšak za predpokladu, že nasleduje konanie o mimoriadnom opravnom prostriedku“
+- *NS SR* [5Cdo/166/2023](judikatura/NS-SR-5Cdo-166-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/c5127889-b0e5-4fdf-b3cf-a1e27d76098e)) — 28. 11. 2024, uznesenie, citovaná pasáž
+  > „Procesná subjektivita predstavuje takú procesnú podmienku, ktorej neexistencia tvorí spravidla neodstrániteľnú vadu konania. V konkrétnostiach však treba rozlišovať, či strana nemá procesnú subjektivitu od samého začiatku konania, alebo ju v priebehu konania stratí. Ustanovenie § 62 normatívne pokrýva tie situácie, ak strana nedisponuje procesnou subjektivitou od samotného začiatku konania. Situácie, keď strana sporu procesnou subjektivitou disponovala, avšak v priebehu konania ju stratila, normatívne pokrývajú ustanovenia § 63 až 66 CSP. Ak súd zistí, že strana sporu nedisponuje procesnou subjektivitou v čase začatia konania, indikuje tzv. neodstrániteľnú vadu konania, ktorej následkom je obligatórne zastavenia konania.“
 
 ### [§ 121 — Počítanie lehôt](05-prva-cast-siesta-siedma-hlava.md)
 
@@ -141,15 +86,30 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   >
   > „Z tohto pohľadu je rozhodným moment, keď bola e-mailová správa doručená príslušnému súdu, a nie moment odoslania tejto e-mailovej správy“
 
+### [§ 129 — Vady podania vo veci samej](06-prva-cast-osma-hlava-ukony-stran.md)
+
+- *NS SR* [2ObdoK/5/2023](judikatura/NS-SR-2ObdoK-5-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6caf21c1-f373-4a71-98b8-a242e8b6a0dd)) — 24. 10. 2024, uznesenie, citovaná pasáž
+  > „Aplikácia procesného postupu podľa § 129 CSP je v prípade splnenia zákonom ustanovených predpokladov obligatórnym procesným postupom, na ktorý má strana sporu právo. Ustanovenie § 129 predovšetkým zjemňuje niektoré neprimerane prísne dôsledky vadného procesného úkonu pre žalobcu, medzi ktoré patrí príkladmo zánik vymožiteľnosti nároku v dôsledku uplynutia premlčacích alebo prekluzívnych lehôt. Procesný postup podľa § 129 CSP je potrebné vnímať ako zákonom priznaný spôsob varovania dotknutého subjektu súdom, že jeho procesný úkon vykazuje vady a je potrebné ho opraviť.“
+- *NS SR* [1Cdo/65/2025](judikatura/NS-SR-1Cdo-65-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/9cb63632-3aae-4c7d-98a0-72d3eb7c24b8)) — 9. 7. 2025, uznesenie, citovaná pasáž
+  > „Keďže súdne konanie sa začína doručením žaloby, žaloba musí zákonom vyžadované náležitosti vykazovať už v čase jeho začatia. Ak žaloba neobsahuje zákonom stanovené obligatórne náležitosti, pre ktoré nemožno v konaní ďalej pokračovať, súd uznesením vyzve toho, kto ju podáva, na jej opravu a doplnenie, pričom uvedie, ako jej vady (nedostatky) treba odstrániť, a zároveň žalobcu poučí o možnosti žalobu odmietnuť (§ 129 ods. 1 a 2 CSP). Ak sa takýto nedostatok ani na výzvu súdu nepodarilo odstrániť, súd takúto žalobu pre jej vecnú neprejednateľnosť odmietne (§ 129 ods. 3 CSP).“
+  >
+  > „K uvedenému je potrebné poznamenať, že požiadavku na presný, určitý a zrozumiteľný žalobný návrh (t.j. ako má súd rozhodnúť) nemožno vykladať tak, že by žalobca bol povinný formulovať presný návrh na znenie výroku rozsudku súdu. Civilný sporový poriadok žalobcovi neukladá takúto povinnosť, ale len to, aby zo žaloby bolo zrejmé, čoho sa žalobca domáha.“
+- *NS SR* [2ObdoK/3/2025](judikatura/NS-SR-2ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/15e279d4-1b69-4ca6-9d71-881f87b5c3b5)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „Takéto označenie strany nezameniteľným obchodným menom a tiež jednoznačne označeným sídlom nebránilo jej identifikácii, kedy na takúto vadu žaloby nemuseli aplikovať postup podľa § 129 CSP. Splnenie určitých formálnych náležitostí podania totiž nemôže byť vyžadované v miere bezpodmienečnej neomylnosti subjektov konania. Vo vzťahu k prípadným nedostatkom úkonov (podaní) subjektov konania by mala existovať určitá primeraná tolerancia (ÚS SR II. ÚS 350/2021).“
+
 ### [§ 132 — Náležitosti žaloby](06-prva-cast-osma-hlava-ukony-stran.md)
 
 - *NS SR* [1Obdo/29/2018](judikatura/NS-SR-1Obdo-29-2018.md) ([plný text](https://www.nsud.sk/data/att/4e3/523350.ab64ef.pdf)) — 20. 6. 2019, uznesenie, citovaná pasáž
   > „Okrem všeobecných náležitostí, ktoré vymedzuje ust. § 127 ods. 1 CSP, v sporovom konaní žaloba musí obsahovať osobitné náležitosti podania uvedené v ust. § 132 ods. 1 CSP, medzi ktoré patrí aj žalobný návrh t. j. petit, ktorý musí byť určitý, zrozumiteľný a presne vyjadrený tak, aby bola splnená požiadavka materiálnej vykonateľnosti rozsudku. Teda, na rozdiel od predchádzajúcej právnej úpravy v Občianskom súdnom poriadku, nový procesný právny predpis - Civilný sporový poriadok (účinný od 1. júla 2016) expressis verbis vyžaduje ako osobitnú náležitosť žaloby uvedenie žalobného návrhu (petit, výrok).“
 
-### [§ 137 — Obsah žaloby](06-prva-cast-osma-hlava-ukony-stran.md)
+### [§ 151 — Popretie skutkových tvrdení protistrany](06-prva-cast-osma-hlava-ukony-stran.md)
 
-- *NS SR* [1Cdo/70/2024](judikatura/NS-SR-1Cdo-70-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/dd62d865-6972-4e0d-8e0a-725ccc373363)) — 28. 4. 2026, uznesenie, citovaná pasáž
-  > „Nesprávny procesný postup súdu, resp. v tomto prípade súdneho komisára nemôže ísť na ujmu účastníka konania domáhajúceho sa svojho práva. Ak boli žalobcovia nesprávne odkázaní na podanie žaloby o určenie, že sú dedičmi poručiteľa, je nutné ich žalobu o určenie, že listina o vydedení, prípadne závet poručiteľa sú neplatnými právnymi úkonmi považovať za žalobu, ktorou sa domáhajú v zmysle odkazu dedičského súdu určenia svojho dedičského práva a teda za žalobu, na podanie ktorej boli dedičským súdom odkázaní podľa § 194 ods. 1 CMP. Ich žaloba je preto procesne prípustná podľa § 137 písm. d) CSP, keď ide o žalobu na určenie právnej skutočnosti, ktorá vyplýva z osobitného zákona. Príliš formalistický a reštriktívny výklad bez zohľadnenia špecifických osobitostí prejednávaného prípadu uplatnený v tejto veci súdmi nižších inštancií viedol k odmietnutiu prístupu k súdu, ktorý tvorí imanentnú zložku práva na spravodlivé súdne konanie.“
+- *NS SR* [9Cdo/89/2024](judikatura/NS-SR-9Cdo-89-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/24178960-6bb7-4081-9733-d6a41affae9e)) — 28. 5. 2025, uznesenie, citovaná pasáž
+  > „Porušenie povinnosti tvrdenia sa považuje za procesnú pasivitu strany sporu, ktorá má za následok procesnú sankciu vo forme buď nespornosti nepopretých skutkových tvrdení protistrany (§ 151 ods. 1 CSP), alebo neúčinnosti nekvalifikovaného popretia skutkového tvrdenia protistrany (§ 151 ods. 2 CSP). Na odvrátenie fikcie nespornosti … skutkových tvrdení protistrany nepostačuje ich generálne popretie, ako to tvrdí dovolateľ, ak strana neuvedie vlastné tvrdenia o skutkových okolnostiach“
+- *NS SR* [1Obdo/41/2024](judikatura/NS-SR-1Obdo-41-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/5ab65c5c-99e6-4ec3-a5c1-0fffd1f6fee9)) — 17. 12. 2025, uznesenie, citovaná pasáž
+  > „Ak sú skutkové tvrdenia strán sporné, je povinnosťou súdu vyhodnotiť ich pravdivosť na základe vykonaných dôkazov. V sporovom konaní však súd nevykonáva dôkazy na preukázanie nesporných skutkových tvrdení strán. Nesporné skutkové tvrdenia si súd osvojí ako zistený skutkový stav, z ktorého vychádza v meritórnom rozhodnutí. Identifikácia, či je skutkové tvrdenie strany sporné alebo nesporné, sa vykoná podľa toho, či bolo tvrdenie účinne popreté protistranou. Iba účinné popreté skutkové tvrdenie sa považuje za sporné.“
+  >
+  > „Predloženie iného skutkového tvrdenia o predmetných skutkových okolnostiach je potrebné považovať za výslovné popretie skutkového tvrdenia protistrany, ak je z jeho obsahu dostatočne jasné, že skutkové tvrdenie protistrany pri ňom neobstojí.“
 
 ### [§ 161 — Skúmanie procesných podmienok](07-druha-cast-prva-druha-hlava.md)
 
@@ -157,6 +117,24 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „Najvyšší súd úvodom zdôrazňuje, že povinné právne zastúpenie je procesnou podmienkou, ktorú je konajúci súd povinný skúmať kedykoľvek (§ 161 ods. 1 CSP). Nedostatok procesnej podmienky predstavuje pre konajúci súd takú prekážku, pre ktorú nie je možné v konaní ďalej konať a rozhodnúť. Nedostatok povinného právneho zastúpenia je považovaný za odstrániteľný nedostatok procesnej podmienky, pri jeho odstránení súd postupuje podľa právnej úpravy obsiahnutej v ust. § 90 ods. 2 CSP, ktorá predstavuje osobitnú úpravu odstraňovania a následkov nedostatku povinného právneho zastúpenia (ako konkrétneho nedostatku procesnej podmienky) vo vzťahu k všeobecnej úprave odstraňovania a následkov nedostatku procesnej podmienky obsiahnutej v ust. § 161 ods. 2 a 3 CSP.“
 - *NS SR* [4Cdo/11/2023](judikatura/NS-SR-4Cdo-11-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d442bd36-4c39-418c-96c4-55c9c78b59a1)) — 25. 9. 2023, uznesenie, citovaná pasáž
   > „Medzi základné procesné podmienky, ktoré má súd povinnosť skúmať aj bez návrhu v priebehu celého konania, patrí aj civilno-procesná subjektivita, t. j. spôsobilosť byť stranou sporu. Táto spôsobilosť je zásadne konštruovaná tak, že sa prekrýva s hmotnoprávnou subjektivitou vo význame spôsobilosti mať práva a povinnosti podľa hmotného práva, teda so samotnou existenciou subjektu, ktorému má patriť.“
+
+### [§ 166 — Spojenie vecí](07-druha-cast-prva-druha-hlava.md)
+
+- *NS SR* [2ObdoK/3/2025](judikatura/NS-SR-2ObdoK-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/15e279d4-1b69-4ca6-9d71-881f87b5c3b5)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „V súvislosti s dovolacou námietkou súvisiacou s rozhodnutím o spojení vecí na spoločné konanie dovolací súd poukazuje na ust. § 166 CSP, ktoré normuje objektívnu kumuláciu - rozhodovanie o viacerých nárokoch v jednom konaní. Okrem objektívnej kumulácie existuje aj subjektívna kumulácia, ktorá predstavuje kumulovanie viacerých subjektov na jednej strane (na strane žalobcu alebo na strane žalovaného). Subjektívna kumulácia je upravená v ustanoveniach o procesnom spoločenstve (§ 75 až 78 CSP).“
+  >
+  > „Skutková súvislosť uplatnených nárokov nemusí byť úplná, postačí, ak je v konaniach potrebné posúdiť tie isté rozhodujúce skutočnosti. … Totožnosť strán je zachovaná, aj keď má strana v jednom konaní postavenie žalovaného a v druhom konaní žalobcu a naopak.“
+- *NS SR* [8CdoPr/3/2025](judikatura/NS-SR-8CdoPr-3-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/5ad426c2-36ec-433b-b735-4e4d9791e336)) — 30. 9. 2025, uznesenie, citovaná pasáž
+  > „Rozhodnutie súdu o vylúčení veci na samostatné konanie je rozhodnutím, ktorým sa upravuje vedenie konania, proti ktorému nie je prípustné odvolanie. … Odvolací súd správne postupoval ak odvolanie proti uvedenému výroku odmietol ako neprípustné v súlade s ustanoveniami § 355 ods. 2, § 357 a § 386 písm. c) CSP.“
+
+### [§ 181 — Prednesy strán na pojednávaní](08-druha-cast-tretia-hlava-pojednavanie.md)
+
+- *NS SR* [1Cdo/21/2024](judikatura/NS-SR-1Cdo-21-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce)) — 25. 2. 2026, rozsudok, citovaná pasáž
+  > „Porušenie citovaného ustanovenia žiadnym spôsobom nediskvalifikuje stranu sporu napr. v práve zúčastniť sa pojednávania, robiť prednesy, navrhovať dôkazy, vyjadrovať sa k vykonaným dôkazom, v práve na záver pojednávania zhrnúť svoje návrhy a pod., čo napokon v prejednávanej veci vyplýva aj z obsahu zápisnice z pojednávania pred súdom prvej inštancie.“
+  >
+  > „Dovolací súd tak zastáva názor, že opomenutie aplikácie § 181 ods. 2 CSP v prejednávanom prípade sa konvalidovalo vydaním rozhodnutia vo veci samej súdom prvej inštancie, v ktorom rozhodnutí súd oznámil svoje názory a tým zhojil tento procesný nedostatok.“
+- *NS SR* [5Obdo/28/2024](judikatura/NS-SR-5Obdo-28-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b846db54-eb68-4011-9e00-00a8c0e7c8a9)) — 27. 1. 2026, rozsudok, citovaná pasáž
+  > „Princíp právnej istoty znamená, že strany môžu predvídať obsah súdneho rozhodnutia v konkrétnej právnej veci. O nečakané (prekvapivé) rozhodnutie odvolacieho súdu ide vtedy, ak sa odvolací súd v rozhodujúcich okolnostiach odklonil od rozhodnutia súdu prvej inštancie alebo ak odvolací súd založí svoje rozhodnutie vo veci na iných právnych záveroch ako súd prvej inštancie, za súčasného naplnenia tej okolnosti, že proti týmto iným právnym záverom odvolacieho súdu nemá strana sporu možnosť vyjadrovať sa, právo argumentovať, prípadne predkladať nové dôkazy, ktoré sa z hľadiska právnych záverov súdu prvej inštancie nejavili ako významné. V danej súvislosti je teda zrejmé, že prípadné porušenie ustanovenia § 181 ods. 2 CSP nemôže mať za následok prekvapivé rozhodnutie v zmysle vyššie uvedeného.“
 
 ### [§ 185 — Rozhodnutie o vykonaní dôkazov](09-druha-cast-stvrta-hlava-dokazovanie.md)
 
@@ -187,22 +165,82 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NS SR* [4Cdo/104/2023](judikatura/NS-SR-4Cdo-104-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/a4f184af-5d54-4c7c-810e-597b896ec7f0)) — 28. 5. 2024, uznesenie, citovaná pasáž
   > „Platí, že technické zlyhanie na strane prijímateľa dátovej (elektronickej) správy nemožno pripisovať na vrub odosielateľa - v tomto prípade odvolacieho súdu, ktorý v súlade s § 219 ods. 3 CSP oznámil žalobkyni miesto a čas verejného vyhlásenia rozsudku elektronickými prostriedkami, ale pre nedostupnosť cieľového servera k jeho doručeniu nedošlo.“
 
-### [§ 234 — Rozhodovanie uznesením](10-druha-cast-piata-hlava-rozhodnutia.md)
+### [§ 228 — Subjektívna záväznosť rozsudku](10-druha-cast-piata-hlava-rozhodnutia.md)
 
-- *NS SR* [5Cdo/173/2024](judikatura/NS-SR-5Cdo-173-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7bd01584-078a-4730-be81-419c92f5e086)) — 11. 2. 2026, opravné uznesenie, citovaná pasáž
-  > „Je preto možné opraviť uznesenie podľa § 224 CSP len v prípadoch, že ide o chyby v písaní a počítaní a ďalej o také chyby, ktoré sú ako zrejmé nesprávnosti podobného pôvodu ako chyby v písaní a počítaní, t. j. ku ktorým došlo len zjavným a okamžitým zlyhaním v duševnej či mechanickej činnosti osoby, za účasti ktorej došlo k vydaniu uznesenia a ktoré sú každému zrejmé.“
+- *NS SR* [9Cdo/136/2023](judikatura/NS-SR-9Cdo-136-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6b568a0d-837f-454f-b020-f9241183a010)) — 30. 9. 2025, uznesenie, citovaná pasáž
+  > „Ak sa aj súdy v konaní pod sp. zn. 2C/31/2012 prípadne vyjadrili k vlastníckemu právu žalobcov (tam v postavení žalovaných), išlo o vyjadrenie nad rámec skutočností, ktoré bolo nevyhnutné posúdiť pre rozhodnutie o danej žalobe (tzv. obiter dictum) a takéto vyjadrenie nemôže byť právne záväzné pre neskoršie rozhodovanie v iných veciach.“
   >
-  > „Najvyšší súd Slovenskej republiky po zistení nepochybne zrejmej nesprávnosti v záhlaví ním vydaného uznesenia túto opravil postupom podľa citovaného ustanovenia § 224 CSP v spojení s ustanovením § 234 ods. 2 CSP a § 438 ods. 1 CSP.“
+  > „Ak teda odvolací súd odôvodnil zmenu výroku III. rozsudku súdu prvej inštancie výlučne z hľadiska právneho záveru o takej aplikácii § 228 ods. 1 CSP, § 230 CSP (a prípadne § 194 CSP, aj keď na toto ustanovenie výslovne neodkazoval), z ktorej vyvodil právnu záväznosť predchádzajúceho právoplatného rozhodnutia o vypratanie nehnuteľností aj vo vzťahu k žalobe o určenie vlastníckeho práva k týmto nehnuteľnostiam, jeho rozhodnutie spočívalo v nesprávnom právnom posúdení veci.“
 
 ### [§ 255 — Náhrada trov konania podľa úspechu vo veci](11-druha-cast-siesta-hlava-trovy.md)
 
 - *NS SR* [1Cdo/77/2025](judikatura/NS-SR-1Cdo-77-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/4d3735b2-e834-45e0-94ac-3b2bce35e041)) — 27. 5. 2026, uznesenie, citovaná pasáž
   > „Rozhodovanie o trovách konania je v sporovom konaní založené na zásade úspechu v spore vyplývajúcej z § 255 CSP, ktorá sa uplatní tak, že neúspešná strana sporu je povinná nahradiť v spore úspešnej strane trovy konania, ktoré jej vznikli. Každé rozhodnutie súdu, ktorým sporovej strane neprizná náhradu trov konania, musí byť zo svojej podstaty výnimočným rozhodnutím, prijatým na základe riadneho zváženia všetkých relevantných okolností konkrétneho prípadu a na základe prísne reštriktívneho výkladu ustanovenia § 257 CSP a v ňom obsiahnutej formulácie „existencie dôvodov hodných osobitného zreteľa“. Ustanovenie § 257 CSP predstavuje odchýlku zo zásady zodpovednosti za výsledok (§ 255 CSP), aj zo zásady zodpovednosti za zavinenie (§ 256 ods. 1 CSP).“
 
+### [§ 290 — Vymedzenie spotrebiteľského sporu](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [4Cdo/85/2023](judikatura/NS-SR-4Cdo-85-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/7393681b-a148-4f45-a2e7-a1b2332e6aae)) — 28. 5. 2024, uznesenie, citovaná pasáž
+  > „Treba zároveň dodať, že spotrebiteľským sporom je aj spor medzi dodávateľom a spotrebiteľom, ktorý priamo súvisí so spotrebiteľskou zmluvou … V takom prípade za spotrebiteľský spor možno považovať spor o akejkoľvek otázke týkajúcej sa spotrebiteľskej zmluvy, napríklad či zmluva vznikla, či je platná … či naďalej trvá, ďalej otázky výkladu obsahu spotrebiteľskej zmluvy, posúdenie nárokov z nej vyplývajúcich, ako aj nárokov z jej porušenia a iné. Za spory súvisiace so spotrebiteľskou zmluvou môžu byť považované aj nároky z bezdôvodného obohatenia, nároky z mimozmluvnej zodpovednosti, nároky z nekalej súťaže a nekalých obchodných praktík, nároky zo zodpovednosti za škodu spôsobenú vadnou vecou a iné“
+- *NS SR* [7Cdo/86/2023](judikatura/NS-SR-7Cdo-86-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/99ab407c-33c4-473d-ba34-5b94d80f68e0)) — 26. 9. 2023, uznesenie, citovaná pasáž
+  > „Z definície spotrebiteľského sporu podľa § 290 CSP vyplývajú dva rozhodujúce predpoklady na to, aby v konaní mohli byť uplatnené ustanovenia § 290 až 300 CSP. Prvým predpokladom je, že ide o spor medzi dodávateľom a spotrebiteľom a druhým predpokladom je, že ide o spor vyplývajúci zo spotrebiteľskej zmluvy alebo spor so spotrebiteľskou zmluvou súvisiaci. Citované zákonné ustanovenia sú použiteľné na spory o individuálnom nároku dodávateľa voči spotrebiteľovi alebo spotrebiteľa voči dodávateľovi.“
+
+### [§ 291 — Zastúpenie spotrebiteľa](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [2Cdo/232/2021](judikatura/NS-SR-2Cdo-232-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5ee0051c-d752-4292-b197-01ba87854379)) — 27. 3. 2024, uznesenie, citovaná pasáž
+  > „Treba prisvedčiť názoru, že spotrebiteľ, zastúpený advokátom, stráca postavenie slabšej strany s dôsledkom upraveným v § 291 CSP. Z hľadiska účelu a zmyslu ustanovenia § 291 ods. 3 v spojení s § 296 CSP je však potrebné skúmať a zodpovedať otázku, či strata postavenia slabšej strany s dôsledkom upraveným v § 291 CSP nastáva už okamihom prevzatia zastúpenia alebo k takému následku môže dôjsť až vtedy, ak zvolený advokát neuplatní prostriedok procesnej obrany (tu námietku premlčania) už pri (v) prvom úkone, ktorý mu voči súdu patrí“
+
+### [§ 292 — Poučovacia povinnosť](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [5Cdo/131/2019](judikatura/NS-SR-5Cdo-131-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/8be1f00d-e197-4cb8-8af0-b499cb53a2f3)) — 31. 3. 2021, rozsudok, citovaná pasáž
+  > „Pokiaľ dovolateľka súdom v základnom konaní vytýka, že v rozpore s § 292 písm. b) CSP nebola poučená aj podľa § 151 CSP, dovolací súd udáva, že povinnosťou súdu je, pri zachovaní princípu parity strán sporu a princípu rovnosti zbraní (ktoré sú už nalomené zosilnenou poučovacou povinnosťou o právach a povinnostiach spotrebiteľa, ktorý nie je zastúpený advokátom v zmysle § 291 ods. 3 CSP), vhodným spôsobom poučiť spotrebiteľa o jeho procesných právach a povinnostiach. Povinnosťou súdu nie je a z hľadiska rozsahu právnej úpravy ani nemôže byť poskytovanie, hoci aj spotrebiteľom ako slabšej strane sporu, kompletného poučenia o jednotlivých procesných inštitútoch.“
+- *NS SR* [1Cdo/42/2021](judikatura/NS-SR-1Cdo-42-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9bc0d009-cc3b-4874-a38d-6bf6ec2c8d2f)) — 23. 11. 2022, uznesenie, citovaná pasáž
+  > „Pokiaľ žalobkyňa tvrdila, že boli porušené ustanovenia o ochrane slabšej strany tým, že súdy nerealizovali poučovaciu povinnosť podľa § 292 CSP a že nebola poučená o tom, že si môže ako zástupcu zvoliť združenie na ochranu spotrebiteľov ani o tom, ktoré dôkazy je povinná predložiť na preukázanie svojich tvrdení … tak aj podľa dovolacieho súdu nesplnenie poučovacej povinnosti podľa § 292 CSP nemožno považovať za porušenie práva na spravodlivý proces na strane žalobkyne, keďže tá bola od počiatku zastúpená advokátom, pričom v tom prípade je podľa § 160 ods. 3 písm. b) CSP vylúčená všeobecná poučovacia povinnosť súdu (čl. 11 ods. 3 CSP).“
+- *NS SR* [2Cdo/83/2024](judikatura/NS-SR-2Cdo-83-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/001129b5-ed62-4973-9d63-62191bee9a92)) — 26. 6. 2025, uznesenie, citovaná pasáž
+  > „Odvolací súd konštatoval, že i keď poučovacia povinnosť súdu voči spotrebiteľovi je širšia ako všeobecná poučovacia povinnosť, nevyplýva z uvedeného ustanovenia povinnosť súdu poučiť spotrebiteľa o správnej formulácii petitu žaloby vyjadrením synalagmatických záväzkov oboch strán, obzvlášť, ak je v konaní zastúpený advokátom.“
+  >
+  > „Odvolací súd úplne a výstižne vyriešil otázku poučovacej povinnosti, dovolací súd k jeho záverom (aj vzhľadom na obsah dovolacej argumentácie) nemá čo dodať a na tieto závery poukazuje. … § 292 CSP nemožno vyložiť tak, že ukladá súdu povinnosť, a ani možnosť, poučovať slabšiu stranu sporu (spotrebiteľa) o formulácii petitu žaloby v prípade reivindikačnej žaloby, ako plnenia z neplatnej zmluvy, podľa ktorej je daná podmienenosť vzájomných plnení.“
+
+### [§ 296 — Koncentrácia konania](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [2Cdo/232/2021](judikatura/NS-SR-2Cdo-232-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/5ee0051c-d752-4292-b197-01ba87854379)) — 27. 3. 2024, uznesenie, citovaná pasáž
+  > „Z hľadiska účelu a zmyslu ustanovenia § 291 ods. 3 v spojení s § 296 CSP je však potrebné skúmať a zodpovedať otázku, či strata postavenia slabšej strany s dôsledkom upraveným v § 291 CSP nastáva už okamihom prevzatia zastúpenia alebo k takému následku môže dôjsť až vtedy, ak zvolený advokát neuplatní prostriedok procesnej obrany (tu námietku premlčania) už pri (v) prvom úkone, ktorý mu voči súdu patrí“
+  >
+  > „Odvolací súd v odôvodnení svojho rozhodnutia nevysvetlil zrozumiteľne, presvedčivo, prečo, z akých zákonných a logicky odôvodnených východísk žalovaná 1/, ktorá, hoci by bez právneho zastúpenia mohla vzniesť námietku premlčania až do okamihu rozhodnutia odvolacieho súdu vo veci samej (keď ku koncentrácii konania nedošlo), takúto možnosť už mať nemôže len preto, že na zastúpenie v odvolacom konaní splnomocnila advokáta, ktorý námietku premlčania ako prostriedok procesnej obrany vzniesol pri prvom úkone právnej služby - v odvolaní proti rozsudku súdu prvej inštancie.“
+
+### [§ 298 — Neprijateľné zmluvné podmienky vo výroku rozsudku](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [9Cdo/135/2022](judikatura/NS-SR-9Cdo-135-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8)) — 26. 7. 2023, uznesenie, citovaná pasáž
+  > „K námietke dovolateľa, že súdy nižších inštancií uvedené ustanovenie zákona neaplikovali, dovolací súd v prvom rade zdôrazňuje, že súdy v posudzovanom prípade dospeli k záveru, že zmluvná podmienka obsiahnutá v bode 5.5. zmluvy o termínovanom úvere je individuálne dojednaná, a teda o neprijateľnú zmluvnú podmienku nejde, preto ani nemohli postupovať v zmysle § 298 CSP a neprijateľnosť predmetnej zmluvnej podmienky nevyslovili“
+  >
+  > „Dovolací súd na okraj dodáva, že § 298 CSP dáva súdom možnosť, nie však povinnosť (por. „súd môže“).“
+- *NS SR* [8Cdo/59/2025](judikatura/NS-SR-8Cdo-59-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/b1432e29-87d9-4f2c-a18b-dd4040da2b20)) — 10. 3. 2026, rozsudok, citovaná pasáž
+  > „Práve pre vyššie uvedenú neznalosť právnych noriem aj v prípade iných spotrebiteľov (s ktorými má žalovaný uzavreté obdobné zmluvy) je namieste vyslovenie uvedenej podmienky za neprijateľnú súdom (a to v záujme ich ochrany, nakoľko dodávateľ je potom povinný zdržať sa používania takejto podmienky alebo podmienky s rovnakým významom v zmluvách so všetkými spotrebiteľmi - § 298 CSP).“
+
+### [§ 307 — Vymedzenie antidiskriminačného sporu](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NSS SR* [7Ssk/174/2022](judikatura/NSS-SR-7Ssk-174-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/dbfc8ae5-61ac-4bf2-9093-bcb5cc1bce38)) — 29. 11. 2023, rozsudok, citovaná pasáž
+  > „Podľa § 11 ods. 3 cit. zákona v spojení s § 307 Civilného sporového poriadku sa na konanie vo veciach súvisiacich s porušením zásady rovnakého zaobchádzania vzťahuje Civilný sporový poriadok, nie SSP. Rozhodovanie v rámci správneho súdnictva nie je možné považovať za antidiskriminačný spor podľa antidiskriminačného zákona (porov. III. ÚS 384/2020).“
+
+### [§ 316 — Vymedzenie individuálneho pracovnoprávneho sporu](13-tretia-cast-druha-hlava-slabsia-strana.md)
+
+- *NS SR* [9Cdo/166/2020](judikatura/NS-SR-9Cdo-166-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/f150a440-0fd4-4fb6-bf10-d168ac3a8dd1)) — 30. 6. 2022, uznesenie, citovaná pasáž
+  > „Dovolací súd ďalej skonštatoval, že spor, v ktorom sa domáha svojich práv uchádzač uvedený v § 5 ods. 10 zákona č. 552/2003 Z.z., je individuálny pracovnoprávny spor vyplývajúci z „iných obdobných pracovných vzťahov“ … Ide teda o spor s ochranou slabšej strany. Aktívne vecne legitimovaný je v takom spore uchádzač, ktorý „sa cíti poškodený“ v dôsledku nedodržania podmienok pri výberovom konaní. Pasívne vecne legitimovaný je zamestnávateľ uskutočňujúci výberové konanie.“
+- *NS SR* [1Ndc/5/2020](judikatura/NS-SR-1Ndc-5-2020.md) ([plný text](https://www.nsud.sk/data/att/4fa/511166.381b36.pdf)) — 29. 6. 2020, uznesenie, citovaná pasáž
+  > „Najvyšší súd na základe vyššie uvedeného konštatuje, že v uvedenom prípade ide o antidiskriminačný spor, ktorý sa týka porušenia zásady rovnakého zaobchádzania podľa antidiskriminačného zákona, na ktorý sa nevzťahujú ustanovenia o kauzálnej príslušnosti súdu na konanie o individuálnych pracovnoprávnych sporoch v zmysle § 23 CSP v spojení s § 316 ods. 2 CSP, ale ustanovenia o osobitnej miestnej príslušnosti v zmysle § 19 písm. e) CSP“
+
 ### [§ 325 — Obsah neodkladného opatrenia](14-tretia-cast-tretia-stvrta-hlava-neodkladne-opatrenia.md)
 
 - *NS SR* [4CdoPr/2/2025](judikatura/NS-SR-4CdoPr-2-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/529a2715-935d-4c36-bc6b-27e930d999dc)) — 27. 5. 2025, uznesenie, citovaná pasáž
   > „Úlohou všeobecného súdu pri rozhodovaní o neodkladnom opatrení je zistiť na základe dostupných dôkazných prostriedkov najvýznamnejšie relevantné skutočnosti, a to bez potreby dodržania formalizovaného postupu štandardného procesného dokazovania, a na podklade osvedčených skutočností následne vo veci rozhodnúť. Najvyšší súd konštatuje, že argumentácia odvolacieho súdu zodpovedá príslušným ustanoveniam CSP týkajúcim sa predpokladov vydania neodkladného opatrenia pre potrebu bezodkladnej úpravy pomerov medzi stranami (§ 325 ods. 1 CSP).“
+
+### [§ 336 — Povinnosť podať žalobu vo veci samej (opatrenie pred začatím konania)](14-tretia-cast-tretia-stvrta-hlava-neodkladne-opatrenia.md)
+
+- *NS SR* [7Cdo/184/2021](judikatura/NS-SR-7Cdo-184-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/d26fb0be-0036-4cf2-a0b0-463c20131c7d)) — 31. 1. 2022, uznesenie, citovaná pasáž
+  > „Zo znenia ustanovenia § 336 ods. 1 CSP totiž vyplýva, že súd ,,môže" vo výroku uznesenia uložiť navrhovateľovi povinnosť podať v určitej lehote žalobu vo veci, keď dospeje k záveru, že nárok zabezpečený neodkladným opatrením vyžaduje ďalšie pokračovanie v konaní vo veci samej, avšak nie je vylúčené (zákon túto možnosť pripúšťa) ani to, že túto povinnosť neuloží“
+  >
+  > „Len skutočnosť, že súd povinnosť podania žaloby vo veci navrhovateľovi neuloží, nespôsobuje, že rozhodnutie o neodkladnom opatrení je následkom toho rozhodnutím vo veci samej, t. j. konečným rozhodnutím. Charakter dočasnosti a provizórnosti neodkladného opatrenia totiž nemusí vyplývať len zo súdom uloženej procesnej povinnosti podať žalobu vo veci samej, ale aj ako je tomu v prejednávanej veci, z iného vymedzenia jeho dočasnosti a provizórnosti vyplývajúceho zo znenia enunciátu rozhodnutia, prípadne aj len zo samotného odôvodnenia rozhodnutia.“
+- *NS SR* [1CdoPr/4/2023](judikatura/NS-SR-1CdoPr-4-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8033db6b-f80e-433b-aa56-1a77b3159f21)) — 25. 10. 2023, uznesenie, citovaná pasáž
+  > „Rozhodnutie o neodkladnom opatrení má povahu rozhodnutia vo veci samej vtedy, ak samotné neodkladné opatrenie konzumuje vec samu. Takáto situácia môže nastať v prípade návrhu na nariadenie neodkladného opatrenia, podaného po skončení konania (pri splnení podmienok § 325 ods. 1 CSP), ako aj v prípade návrhu na nariadenie neodkladného opatrenia, podaného pred začatím konania, na ktoré nenadväzuje žaloba podľa § 336 ods. 1 CSP a konanie tak končí rozhodnutím o návrhu na nariadenie neodkladného opatrenia a konzumuje vec samu (porovnaj uznesenie NS SR sp. zn. 5Cdo/154/2018 z 28. marca 2019).“
 
 ### [§ 355 — Prípustnosť odvolania](15a-stvrta-cast-prva-hlava-odvolanie-a.md)
 
@@ -213,10 +251,12 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   >
   > „V zmysle § 14 ods. 1 zákona o súdnych poplatkoch v platnom znení sa uznesenie súdu prvej inštancie o zastavení konania pre nezaplatenie súdneho poplatku nepovažuje za uznesenie o zastavení súdneho konania, proti ktorému by bolo prípustné odvolanie podľa § 355 ods. 2 CSP v spojení s § 357 CSP.“
 
-### [§ 357 — Prípustnosť odvolania proti uzneseniu súdu prvej inštancie](15a-stvrta-cast-prva-hlava-odvolanie-a.md)
+### [§ 359 — Odvolanie podané stranou](15a-stvrta-cast-prva-hlava-odvolanie-a.md)
 
-- *NS SR* [8Cdo/165/2025](judikatura/NS-SR-8Cdo-165-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/911d1ea4-068e-450d-bc83-5c40096421f9)) — 31. 3. 2026, uznesenie, citovaná pasáž
-  > „Prípustnosť dovolania z dôvodu nesprávneho právneho posúdenia proti uzneseniu odvolacieho súdu, ktorým bolo potvrdené uznesenie súdu prvej inštancie o odmietnutí žaloby na obnovu konania, je vzhľadom na uvedené vylúčená ustanovením § 421 ods. 2 CSP v spojení s § 357 písm. c) CSP.“
+- *NS SR* [4Obdo/46/2023](judikatura/NS-SR-4Obdo-46-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6afc9139-4dce-4a12-af5d-5f0d0f616091)) — 30. 10. 2025, uznesenie, citovaná pasáž
+  > „Kto je oprávnený podať odvolanie, rieši vo všeobecnosti ustanovenie § 359 CSP, podľa ktorého odvolanie môže podať strana, v ktorej neprospech bolo rozhodnutie vydané. Výkladom opaku možno konštatovať, že strana, v prospech ktorej bolo rozhodnutie vydané, odvolanie podať nemôže, keďže z povahy veci vyplýva, že jej odvolanie by nemalo náležitosti, ktoré zákon na podanie odvolania vyžaduje (§ 363 CSP). Takéhoto účastníka (sporovú stranu) nemožno považovať za oprávnenú osobu. Existencia ujmy spôsobenej napadnutým rozhodnutím je totiž podmienkou subjektívnej prípustnosti odvolania, pričom túto ujmu je potrebné posudzovať výlučne z hľadiska procesného s tým, že sa musí vychádzať z výroku rozhodnutia napadnutého odvolaním“
+- *NS SR* [2Obo/4/2022](judikatura/NS-SR-2Obo-4-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/d75a5bf1-2732-49cb-81ce-b98b9349d262)) — 30. 11. 2023, uznesenie, citovaná pasáž
+  > „V predmetnom zákonnom ustanovení (§ 359 CSP) je vymedzené, ktorá zo strán sporu môže rozhodnutie súdu prvej inštancie napadnúť odvolaním. Odvolanie môže podať len tá strana sporu, ktorá bola rozhodnutím súdu prvej inštancie negatívne dotknutá na svojich právach. Naopak oprávnenie podať odvolanie nemá tá strana sporu v neprospech, ktorej rozhodnutie nevyznelo a ktorá týmto rozhodnutím nebola dotknutá na svojich právach, resp. strana, ktorej bolo rozhodnutím súdu prvej inštancie v celom rozsahu vyhovené (k tomu viď aj 3Obo/12/2018, 4Obo/130/2009, 3Cdo/240/2012 a 5Cdo/215/2010). … Pod stranou, v ktorej neprospech bolo rozhodnutie vydané, sa rozumie strana sporu, ktorá rozhodnutím súdu prvej inštancie utrpela formálnu ujmu.“
 
 ### [§ 378 — Konanie na odvolacom súde](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
@@ -225,28 +265,32 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   >
   > „V danom prípade takouto alternatívou je obmedzená retrospektíva, ktorá umožňuje aplikáciu novej judikatúry veľkého senátu len na spory začaté po jej vydaní, pričom na spor, ktorý prebieha od roku 2008 a v ktorom žalobca nemal procesnú možnosť reagovať na zásadnú zmenu judikatúry (§ 378 ods. 2 CSP), sa aj naďalej uplatní dovtedajší výklad.“
 
-### [§ 380 — Viazanosť odvolacími dôvodmi](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+### [§ 382 — Povinnosť upozorniť strany na iné právne posúdenie](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
-- *NS SR* [5Obdo/12/2025](judikatura/NS-SR-5Obdo-12-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/61c4e511-3855-44d9-812f-2e531cc737c1)) — 22. 12. 2025, uznesenie, citovaná pasáž
-  > „K nesprávnemu postupu odvolacieho súdu (s poukazom na R 61/2023) v rozsahu vady zmätočnosti konania podľa § 420 písm. f) CSP došlo tým, že odvolací súd sa v odvolacom konaní a vo svojom rozhodnutí nezaoberal skúmaním procesných podmienok podľa § 380 ods. 2 CSP, ktoré je povinný skúmať ex offo (t.j. bez ohľadu na to, či ich strana sporu namietne alebo nie), a to aj v prípade tzv. blanketového odvolania.“
+- *NS SR* [1VCdo/9/2025](judikatura/NS-SR-1VCdo-9-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b)) — 12. 5. 2026, uznesenie, citovaná pasáž
+  > „Účelom ust § 382 CSP je predchádzať vydávaniu tzv. prekvapivých rozhodnutí, t.j. takých, v ktorých sa odvolací súd v rozhodujúcich okolnostiach odklonil od rozhodnutia súdu prvej inštancie.“
   >
-  > „Ak dospeje k názoru, že neboli splnené procesné podmienky na konanie, rozhodnutie súdu prvej inštancie zruší a vec vráti súdu prvej inštancie na ďalšie konanie, v ktorom nariadi odstrániť zistený nedostatok odstrániteľnej procesnej podmienky konania, prípadne rozhodne iným spôsobom s prihliadnutím na charakter zisteného nedostatku procesných podmienok konania.“
-- *NS SR* [7Cdo/13/2025](judikatura/NS-SR-7Cdo-13-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/969804a3-caf3-45eb-af3b-e6c0b8246371)) — 28. 1. 2026, uznesenie, citovaná pasáž
-  > „Z uvedeného právneho záveru Veľkého senátu vyplýva, že zo strany odvolacieho súdu bude vždy jeho povinnosťou v zmysle uvedeného zákonného imperatívu, zduplikovaného v § 380 ods. 2 CSP aj v prípade tzv. blanketového odvolania skúmať procesné podmienky, tak ako to má dané ustanovenia na mysli.“
+  > „Uvedené znamená, že prichádza do úvahy v prípade, ak odvolací súd dospeje k záveru, že žalovaný nárok treba posúdiť podľa iného právneho predpisu, ako ho posúdil súd prvej inštancie, alebo síce podľa toho istého právneho predpisu, ako ho posúdil súd prvej inštancie, ale podľa iného ustanovenia (iného paragrafu alebo iného jeho odseku). Zároveň musí byť "nové" ustanovenie právneho predpisu pre vec rozhodujúce.“
   >
-  > „Veľký senát vyslovil názor, že ak odvolací súd v zmysle prieskumu podľa § 380 ods. 2 CSP nezistí vadu v procesných podmienkach, rozhodnutie súdu prvej inštancie potvrdí podľa § 387 ods. 1 CSP, za použitia základných princípov uvedených v čl. 4 ods. 1 CSP“
+  > „O tzv. prekvapivé rozhodnutie ide (o.i.) vtedy, ak odvolací súd nepostupoval v zmysle ustanovenia § 382 CSP, a zároveň pri svojom rozhodovaní použil ako rozhodujúce zákonné ustanovenie, ktoré v konaní pred súdom prvej inštancie nebolo použité, a ktorého aplikácie sa v priebehu sporu strany nedomáhali, a to ani v priebehu odvolacieho konania.“
+- *NS SR* [1Cdo/79/2024](judikatura/NS-SR-1Cdo-79-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/4bc67a57-deb2-4619-9742-6bbbf47bd255)) — 28. 4. 2026, uznesenie, citovaná pasáž
+  > „Uvedené zákonné ustanovenie a jeho dodržiavanie má predísť vydávaniu tzv. prekvapivých rozhodnutí a vychádza z princípu predvídateľnosti súdneho rozhodnutia, ktorý je považovaný za komponent princípov právneho štátu, osobitne princípu právnej istoty. Predvídateľnosť rozhodnutia platí aj pre odvolací súd a ten ju môže dosiahnuť najmä tým, že zoznámi strany so svojím odlišným právnym názorom a dá i príležitosť sa k tomuto názoru vyjadriť. Strany tak vedia, že odvolací súd bude na vec nazerať inak a môžu tomu prispôsobiť svoje právne a skutkové námietky.“
+- *NS SR* [5Obdo/27/2024](judikatura/NS-SR-5Obdo-27-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/956a26c9-be2d-4038-91ff-e826dca99b46)) — 17. 2. 2026, uznesenie, citovaná pasáž
+  > „Pokiaľ strana sporu sama v niektorom zo svojich vyjadrení navrhne aplikáciu ustanovení nejakého právneho predpisu a toto vyjadrenie je zaslané na vyjadrenie druhej strane sporu, nemá odvolací súd povinnosť vyzývať strany sporu na vyjadrenie sa k jeho prípadnej aplikácii. Právnym predpisom (alebo aj zákonným ustanovením), ktorý pri doterajšom rozhodovaní nebol použitý, je právny predpis (zákonné ustanovenia), o ktorého výklad a použitie nežiadala v priebehu konania žiadna zo sporových strán (sp. zn. 5Cdo/80/2019 z 25.02.2021). Účelom ustanovenia § 382 CSP je mechanizmus, ktorý má zaistiť predvídateľnosť postupov a právo strán na vyjadrenie sa k právnym otázkam, ktoré môžu významne ovplyvniť výsledok sporu“
 
-### [§ 383 — Viazanosť skutkovým stavom](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+### [§ 393 — Náležitosti písomného vyhotovenia rozhodnutia](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
-- *NS SR* [1Obdo/57/2019](judikatura/NS-SR-1Obdo-57-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/4e473d58-eb29-4da3-b50e-60b55e64c1d3)) — 20. 5. 2020, uznesenie, citovaná pasáž
-  > „Dovolací súd pripomína, že odvolací súd je viazaný skutkovým stavom, tak ako ho zistil súd prvej inštancie s výnimkami ustanovenými v § 383 CSP. Ak ma odvolací súd za to, že súd prvej inštancie dospel na základe vykonaných dôkazov k nesprávnym skutkovým zisteniam, dokazovanie v potrebnom rozsahu opakuje sám v zmysle § 384 CSP. Uvedené ustanovenie umožňuje odvolaciemu súdu, aby na základe opakovaného dokazovania dospel k vlastnému zisteniu skutkového stavu, ktoré môže byť odlišné od skutkového zistenia súdu prvej inštancie. Je neprípustné, aby odvolací súd ku svojim odlišným skutkovým zisteniam, vedúcim k odlišnému právnemu záveru, dospel bez vykonania riadneho dokazovania.“
+- *NS SR* [2Cdo/320/2021](judikatura/NS-SR-2Cdo-320-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/0c1f8361-5478-46a1-a063-76a954091297)) — 26. 10. 2023, rozhodnutie, citovaná pasáž
+  > „Dovolací súd akcentuje, že súd nemusí dať odpoveď na všetky otázky nastolené stranou sporu (aj keď táto ich vníma ako relevantné), ale je povinný dať odpoveď na tie otázky, ktoré majú pre vec podstatný význam, prípadne dostatočne objasňujú skutkový a právny základ rozhodnutia.“
   >
-  > „Len takýto postup zodpovedá zásade priamosti a ústnosti civilného sporového konania.“
+  > „Dovolací súd zdôrazňuje, že možnosť praktického prevzatia argumentácie súdu prvej inštancie odvolacím súdom nezbavuje odvolací súd povinnosti hoc aj len stručne, ale vždy úmerne okolnostiam konkrétneho prípadu reagovať na argumentáciu z odvolania - prinajmenšom tak, že sa poukáže na tie odvolacie námietky, ktoré sú iba opakovaním už súdom prvej inštancie neprijatej argumentácie (ku ktorej však takýto súd zaujal adresné stanovisko alebo aspoň zrozumiteľne vysvetlil, prečo táto bola bez právneho významu) a v prípade iných námietok odvolací súd ozrejmí, prečo spôsob nazerania na problém neboli spôsobilé ovplyvniť (v tejto súv. por. i uznesenie najvyššieho súdu z 13. februára 2019 sp. zn. 7Cdo 226/2017).“
+- *NS SR* [5Obdo/7/2025](judikatura/NS-SR-5Obdo-7-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/01c54883-8525-4dd9-b452-3706fd268504)) — 16. 4. 2026, uznesenie, citovaná pasáž
+  > „Štruktúra práva na odôvodnenie je rámcovo upravená v § 220 ods. 2 CSP (v prípade uznesení v spojení s § 234 ods. 2 CSP). Pre odôvodnenie rozhodnutia odvolacieho súdu taktiež platí osobitná úprava obsiahnutá v § 393 ods. 2 až 4 CSP.“
 
-### [§ 389 — Zrušenie rozhodnutia súdu prvej inštancie](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+### [§ 396 — Trovy odvolacieho konania](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
-- *NS SR* [1Cdo/187/2024](judikatura/NS-SR-1Cdo-187-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/2cf06ddd-0011-4ff2-b5f5-ed76ee8cfa87)) — 26. 3. 2025, uznesenie, citovaná pasáž
-  > „Dovolací súd konštatuje, že nie je pritom možné vychádzať z rozhodnutia R 52/2012 (pozri vety z bodu 11. nálezu ústavného súdu:,, Východiská rozhodnutia najvyššieho súdu, ktoré viedli k odmietnutiu dovolania sťažovateľov, sú tak zjavne nesprávne, a preto v rozpore s ich ústavnými právami na súdnu ochranu a spravodlivé súdne konanie. Je tomu tak preto, že najvyšší súd pri svojich úvahách vychádzal z rozhodnutia R 52/2012, ktoré bolo prijaté v období účinnosti Občianskeho súdneho poriadku, ktorý neobsahoval konštrukcie obsiahnuté v § 365 ods. 2 a § 389 ods. 2 CSP.“). Preto túto právnu otázku procesného charakteru, otázku ne/pripustenia zmeny žaloby posudzoval ako novú právnu otázku (§ 421 ods. 1 písm. b) CSP) s ohľadom na ust. § 365 ods. 1, 2 a § 389 ods. 2 CSP.“
+- *NS SR* [8Cdo/75/2023](judikatura/NS-SR-8Cdo-75-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/35f7ace3-6e31-4cf5-ac63-1fc85c6f4326)) — 11. 12. 2024, uznesenie, citovaná pasáž
+  > „Výrok o trovách odvolacieho konania najvyšší súd zmenil a rozhodol podľa § 255 ods.2 CSP v spojení s § 396 ods.1 CSP pretože obidve strany mali úspech v odvolacom konaní len čiastočný, ktoré okolnosti neodôvodňovali záver o priznaní trov odvolacieho konania žalobkyni v plnom rozsahu odvolacím súdom.“
 
 ### [§ 422 — Vylúčenie dovolania pri nízkej hodnote peňažného plnenia](17a-stvrta-cast-tretia-hlava-dovolanie-a.md)
 
@@ -258,6 +302,13 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „Citované ustanovenie § 422 ods. 1 CSP obmedzuje prípustnosť dovolania pre nesprávne právne posúdenie veci tzv. majetkovým cenzom (ratione valoris).“
   >
   > „V prípade príslušenstva pohľadávky sa prípustnosť dovolania odvíja od rovnakých limitov, ako pri istine.“
+
+### [§ 439 — Viazanosť rozsahom dovolania](17a-stvrta-cast-tretia-hlava-dovolanie-a.md)
+
+- *NS SR* [3Obdo/28/2025](judikatura/NS-SR-3Obdo-28-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/64bb4016-3848-432f-84fb-9c288f5f0096)) — 23. 10. 2025, uznesenie, citovaná pasáž
+  > „V prípade závislosti výrokov môže dovolací súd prejednať aj závislý výrok bez toho, aby bol dovolateľom napadnutý a účinky dovolania sa vzťahujú aj na tento nenapadnutý, ale závislý výrok. Závislosť výrokov od seba závisí od konkrétneho právneho vzťahu. O závislosti možno hovoriť vtedy, ak medzi výrokmi existuje istý vzťah prejudiciality. Judikatúra najvyššieho súdu (R 73/2004) ustálila, že závislým výrokom môže byť nielen dovolaním nedotknutý výrok tvoriaci súčasť napadnutého rozhodnutia, ale aj výrok, ktorý je obsahom iného, samostatného rozhodnutia v danej veci. Vydanie uznesenia o výške náhrady trov konania je jednostranne závislé od existencie rozhodnutia vo veci samej.“
+- *NS SR* [1Cdo/52/2025](judikatura/NS-SR-1Cdo-52-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/a30fc060-04c1-4faa-be43-e781db9f88bd)) — 28. 4. 2026, uznesenie, citovaná pasáž
+  > „Vydanie uznesenia o náhrade trov konania v konkrétnej výške je jednostranne závislé od existencie právoplatného rozhodnutia vo veci. Zrušením rozsudku odvolacieho súdu uznesenie o výške náhrady trov konania ako závislé rozhodnutie stratilo svoj podklad. Bez nadväznosti na predchádzajúce (zrušené) rozhodnutie by zostalo uznesenie o výške náhrady trov konania osamotené, strácalo by rozumný zmysel, čo by zároveň odporovalo princípu právnej istoty (sp. zn. 4Obdo7/2018, 3Obo/9/2017).“
 
 ### [§ 440 — Viazanosť dovolacími dôvodmi](17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md)
 
@@ -272,6 +323,11 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 
 - *NS SR* [3Obdo/9/2022](judikatura/NS-SR-3Obdo-9-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/286731a3-0c98-4717-82fa-4b6f488f19d2)) — 31. 3. 2022, uznesenie, citovaná pasáž
   > „Obiter dictum dovolací súd dodáva, že vzhľadom na späťvzatie dovolania dovolateľom, ku ktorému došlo skôr, ako súd prvej inštancie vykonal úkony podľa § 436 Civilného sporového poriadku, dovolací súd nepovažoval za hospodárne odstraňovať vady postupu súdu prvej inštancie podľa § 436 Civilného sporového poriadku a o späťvzatí dovolania bez ďalšieho rozhodol.“
+
+### [§ 454 — Doručenie rozhodnutia o dovolaní](17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md)
+
+- *NS SR* [2Cdo/81/2022](judikatura/NS-SR-2Cdo-81-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/1dc92e9a-7c01-4cfc-992d-7adb88d60ab0)) — 24. 1. 2024, uznesenie, citovaná pasáž
+  > „Uznesenie mal podľa § 454 CSP procesným stranám doručiť odvolací súd, ktorý tak oznamuje stranám svojho pôvodného konania výsledok konania o dovolaní. Na to, aby rozhodnutie najvyššieho súdu mohlo voči procesným stranám vyvolať právne účinky, je potrebné jeho doručenie stranám.“
 
 ### [§ 470 — Prechodné ustanovenia k účinnosti zákona (1. júla 2016)](18-piata-cast-zaverecne-ustanovenia.md)
 
@@ -340,20 +396,6 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „Jediným možným prostriedkom nápravy porušenia uvedených práv žalobcu odvolacím súdom ako aj súdom prvej inštancie je tak zrušenie napadnutého rozhodnutia odvolacieho súdu aj rozhodnutia súdu prvej inštancie a vrátenie veci na ďalšie konanie a nové rozhodnutie, ktoré už bude zodpovedať požiadavkám spravodlivého súdneho procesu a bude obsahovať odpovede na všetky pre rozhodovaný spor podstatné (skutkové a právne) otázky.“
   >
   > „Dovolací súd zrušil napadnuté rozhodnutie odvolacieho súdu ako aj rozhodnutie súdu prvej inštancie, keďže nápravu zistenej zmätočnostnej vady, dopadajúcej aj na konanie súdu prvej inštancie, nemožno dosiahnuť iba zrušením rozhodnutia odvolacieho súdu (§ 449 ods. 1 a 2 CSP) a vrátil vec v rozsahu zrušenia súdu prvej inštancie na ďalšie konanie (§ 450 CSP).“
-
-### [§ 396 — Trovy odvolacieho konania](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
-
-- *NS SR* [8Cdo/75/2023](judikatura/NS-SR-8Cdo-75-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/35f7ace3-6e31-4cf5-ac63-1fc85c6f4326)) — 11. 12. 2024, uznesenie, citovaná pasáž
-  > „Výrok o trovách odvolacieho konania najvyšší súd zmenil a rozhodol podľa § 255 ods.2 CSP v spojení s § 396 ods.1 CSP pretože obidve strany mali úspech v odvolacom konaní len čiastočný, ktoré okolnosti neodôvodňovali záver o priznaní trov odvolacieho konania žalobkyni v plnom rozsahu odvolacím súdom.“
-
-### [§ 393 — Náležitosti písomného vyhotovenia rozhodnutia](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
-
-- *NS SR* [2Cdo/320/2021](judikatura/NS-SR-2Cdo-320-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/0c1f8361-5478-46a1-a063-76a954091297)) — 26. 10. 2023, rozhodnutie, citovaná pasáž
-  > „Dovolací súd akcentuje, že súd nemusí dať odpoveď na všetky otázky nastolené stranou sporu (aj keď táto ich vníma ako relevantné), ale je povinný dať odpoveď na tie otázky, ktoré majú pre vec podstatný význam, prípadne dostatočne objasňujú skutkový a právny základ rozhodnutia.“
-  >
-  > „Dovolací súd zdôrazňuje, že možnosť praktického prevzatia argumentácie súdu prvej inštancie odvolacím súdom nezbavuje odvolací súd povinnosti hoc aj len stručne, ale vždy úmerne okolnostiam konkrétneho prípadu reagovať na argumentáciu z odvolania - prinajmenšom tak, že sa poukáže na tie odvolacie námietky, ktoré sú iba opakovaním už súdom prvej inštancie neprijatej argumentácie (ku ktorej však takýto súd zaujal adresné stanovisko alebo aspoň zrozumiteľne vysvetlil, prečo táto bola bez právneho významu) a v prípade iných námietok odvolací súd ozrejmí, prečo spôsob nazerania na problém neboli spôsobilé ovplyvniť (v tejto súv. por. i uznesenie najvyššieho súdu z 13. februára 2019 sp. zn. 7Cdo 226/2017).“
-- *NS SR* [5Obdo/7/2025](judikatura/NS-SR-5Obdo-7-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/01c54883-8525-4dd9-b452-3706fd268504)) — 16. 4. 2026, uznesenie, citovaná pasáž
-  > „Štruktúra práva na odôvodnenie je rámcovo upravená v § 220 ods. 2 CSP (v prípade uznesení v spojení s § 234 ods. 2 CSP). Pre odôvodnenie rozhodnutia odvolacieho súdu taktiež platí osobitná úprava obsiahnutá v § 393 ods. 2 až 4 CSP.“
 
 ### [§ 162 — Dôvody prerušenia konania](07-druha-cast-prva-druha-hlava.md)
 
@@ -425,6 +467,11 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NS SR* [1ECdo/19/2018](judikatura/NS-SR-1ECdo-19-2018.md) ([plný text](https://obcan.justice.sk/content/public/item/c96d6421-a971-49c8-b336-fee63b2f4cdb)) — 28. 11. 2018, uznesenie, citovaná pasáž
   > „Ide o osobitné podmienky dovolacieho konania, ktorých nesplnenie má za následok odmietnutie dovolania. Súd prvej inštancie je povinný vyzvať dovolateľa na odstránenie týchto vád a poučiť ho o následkoch ich neodstránenia len vtedy, ak dovolateľ nebol riadne o povinnosti podľa § 429 CSP poučený v odvolacom konaní.“
 
+### [§ 357 — Prípustnosť odvolania proti uzneseniu súdu prvej inštancie](15a-stvrta-cast-prva-hlava-odvolanie-a.md)
+
+- *NS SR* [8Cdo/165/2025](judikatura/NS-SR-8Cdo-165-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/911d1ea4-068e-450d-bc83-5c40096421f9)) — 31. 3. 2026, uznesenie, citovaná pasáž
+  > „Prípustnosť dovolania z dôvodu nesprávneho právneho posúdenia proti uzneseniu odvolacieho súdu, ktorým bolo potvrdené uznesenie súdu prvej inštancie o odmietnutí žaloby na obnovu konania, je vzhľadom na uvedené vylúčená ustanovením § 421 ods. 2 CSP v spojení s § 357 písm. c) CSP.“
+
 ### [§ 385 — Pojednávanie](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
 - *NS SR* [4Cdo/131/2024](judikatura/NS-SR-4Cdo-131-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/c871172a-07b8-4821-b182-2f93266e2eca)) — 25. 2. 2026, uznesenie, citovaná pasáž
@@ -435,6 +482,17 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „Pokiaľ teda odvolací súd v naznačenom smere dopĺňal dokazovanie, na základe ktorého následne došlo k modifikácii skutkového stavu, na ktorom bolo založené rozhodnutie súdu prvej inštancie, bol povinný postupovať podľa § 385 ods. 1 CSP a nariadiť (odvolacie) pojednávanie. Pokiaľ tak odvolací súd nepostupoval, zaťažil svoje konanie vadou zmätočnosti podľa § 420 písm. f) CSP.“
 - *NS SR* [4Cdo/224/2020](judikatura/NS-SR-4Cdo-224-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/2705367c-5e9c-44e2-921e-55b16bede11c)) — 25. 5. 2022, uznesenie, citovaná pasáž
   > „Či v konkrétnom prípade je nevyhnutné zopakovať alebo doplniť dokazovanie, je však vecou úvahy odvolacieho súdu a nie strán sporu. Ak odvolací súd dospeje k záveru, že súd prvej inštancie zistil náležitým spôsobom skutkový stav veci a preto nie je potrebné dokazovanie zopakovať alebo doplniť, nič mu nebráni o odvolaní rozhodnúť bez nariadenia pojednávania.“
+
+### [§ 380 — Viazanosť odvolacími dôvodmi](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+
+- *NS SR* [5Obdo/12/2025](judikatura/NS-SR-5Obdo-12-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/61c4e511-3855-44d9-812f-2e531cc737c1)) — 22. 12. 2025, uznesenie, citovaná pasáž
+  > „K nesprávnemu postupu odvolacieho súdu (s poukazom na R 61/2023) v rozsahu vady zmätočnosti konania podľa § 420 písm. f) CSP došlo tým, že odvolací súd sa v odvolacom konaní a vo svojom rozhodnutí nezaoberal skúmaním procesných podmienok podľa § 380 ods. 2 CSP, ktoré je povinný skúmať ex offo (t.j. bez ohľadu na to, či ich strana sporu namietne alebo nie), a to aj v prípade tzv. blanketového odvolania.“
+  >
+  > „Ak dospeje k názoru, že neboli splnené procesné podmienky na konanie, rozhodnutie súdu prvej inštancie zruší a vec vráti súdu prvej inštancie na ďalšie konanie, v ktorom nariadi odstrániť zistený nedostatok odstrániteľnej procesnej podmienky konania, prípadne rozhodne iným spôsobom s prihliadnutím na charakter zisteného nedostatku procesných podmienok konania.“
+- *NS SR* [7Cdo/13/2025](judikatura/NS-SR-7Cdo-13-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/969804a3-caf3-45eb-af3b-e6c0b8246371)) — 28. 1. 2026, uznesenie, citovaná pasáž
+  > „Z uvedeného právneho záveru Veľkého senátu vyplýva, že zo strany odvolacieho súdu bude vždy jeho povinnosťou v zmysle uvedeného zákonného imperatívu, zduplikovaného v § 380 ods. 2 CSP aj v prípade tzv. blanketového odvolania skúmať procesné podmienky, tak ako to má dané ustanovenia na mysli.“
+  >
+  > „Veľký senát vyslovil názor, že ak odvolací súd v zmysle prieskumu podľa § 380 ods. 2 CSP nezistí vadu v procesných podmienkach, rozhodnutie súdu prvej inštancie potvrdí podľa § 387 ods. 1 CSP, za použitia základných princípov uvedených v čl. 4 ods. 1 CSP“
 
 ### [§ 191 — Hodnotenie dôkazov](09-druha-cast-stvrta-hlava-dokazovanie.md)
 
@@ -452,14 +510,19 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 - *NS SR* [7Cdo/44/2025](judikatura/NS-SR-7Cdo-44-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3521bd1a-3d2c-4aa8-b011-1688755141f1)) — 31. 3. 2026, uznesenie, citovaná pasáž
   > „Odvolací súd len spresnil formuláciu výroku pri zachovaní rovnakého výsledku, ako bol dosiahnutý pred súdom prvej inštancie. Zmena formulácie výroku z dôvodu potreby jeho precizovania, ktorá nemení procesný úspech strán, ani rozsah priznanej ochrany, nepredstavuje rozhodnutie v prospech strany, ktorá nepodala odvolanie.“
 
-### [§ 43 — Postup pri zistení nepríslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
+### [§ 137 — Obsah žaloby](06-prva-cast-osma-hlava-ukony-stran.md)
 
-- *NS SR* [2Obdo/6/2026](judikatura/NS-SR-2Obdo-6-2026.md) ([plný text](https://obcan.justice.sk/content/public/item/8d7cc233-f762-440e-a12f-b8aa5e697bbd)) — 31. 3. 2026, uznesenie, citovaná pasáž
-  > „Podľa najvyššieho súdu je z jazykového výkladu § 43 ods. 2 a § 34 ods. 1 a 2 CSP zrejmé, že Civilný sporový poriadok rozlišuje medzi nadriadeným súdom a súdom príslušným na konanie o odvolaní, a teda rozhodnutím nadriadeného súdu a rozhodnutím odvolacieho súdu. … Najvyšší súd zdôrazňuje, že predmetom sporu o príslušnosť je výlučne posúdenie dôvodnosti nesúhlasu s postúpením sporu predkladajúceho súdu, pričom nadriadený súd v spore o príslušnosť nerozhoduje v merite veci.“
+- *NS SR* [1Cdo/70/2024](judikatura/NS-SR-1Cdo-70-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/dd62d865-6972-4e0d-8e0a-725ccc373363)) — 28. 4. 2026, uznesenie, citovaná pasáž
+  > „Nesprávny procesný postup súdu, resp. v tomto prípade súdneho komisára nemôže ísť na ujmu účastníka konania domáhajúceho sa svojho práva. Ak boli žalobcovia nesprávne odkázaní na podanie žaloby o určenie, že sú dedičmi poručiteľa, je nutné ich žalobu o určenie, že listina o vydedení, prípadne závet poručiteľa sú neplatnými právnymi úkonmi považovať za žalobu, ktorou sa domáhajú v zmysle odkazu dedičského súdu určenia svojho dedičského práva a teda za žalobu, na podanie ktorej boli dedičským súdom odkázaní podľa § 194 ods. 1 CMP. Ich žaloba je preto procesne prípustná podľa § 137 písm. d) CSP, keď ide o žalobu na určenie právnej skutočnosti, ktorá vyplýva z osobitného zákona. Príliš formalistický a reštriktívny výklad bez zohľadnenia špecifických osobitostí prejednávaného prípadu uplatnený v tejto veci súdmi nižších inštancií viedol k odmietnutiu prístupu k súdu, ktorý tvorí imanentnú zložku práva na spravodlivé súdne konanie.“
+
+### [§ 34 — Funkčná príslušnosť pre odvolacie konanie](02-prva-cast-tretia-hlava-prislusnost.md)
+
+- *NS SR* [2Ndob/129/2023](judikatura/NS-SR-2Ndob-129-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/d680d459-10cd-42df-8c44-04808941cc05)) — 22. 8. 2024, uznesenie, citovaná pasáž
+  > „Najvyšší súd k tejto argumentácii uvádza, že v súlade s vyššie ozrejmeným výkladom § 471c CSP, z ktorého znenia (na rozdiel od § 470 ods. 4 CSP) a contrario vyplýva, že sa nevzťahuje na funkčnú príslušnosť a ani na kauzálnu príslušnosť a vzhľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy, je za konanie podľa § 22 CSP (na ktoré odkazuje § 34 ods. 2 CSP) potrebné rozumieť konania v obchodnoprávnych sporoch vedené na ktoromkoľvek okresnom súde (prípadne mestskom súde), a to bez ohľadu na to, kedy bolo konanie začaté.“
+- *NS SR* [5Ndob/20/2024](judikatura/NS-SR-5Ndob-20-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/698af588-65e1-4e09-8908-d9d2b1e89e7c)) — 30. 7. 2024, uznesenie, citovaná pasáž
+  > „Podľa tohto judikátu, pri rozhodovaní o funkčnej príslušnosti súdu podľa § 34 ods. 1 a 2 CSP na konanie o odvolaní proti rozhodnutiu vydanému v obchodnoprávnom spore súdom prvej inštancie, bez ohľadu na to, či je tento súd expressis verbis vymenovaný v § 22 CSP, pod funkčnú príslušnosť krajských súdov vymenovaných v § 34 ods. 2 písm. a) až c) CSP je potrebné zahrnúť všetky obchodnoprávne spory riešené na všetkých súdoch prvej inštancie spadajúcich tak do obvodov týchto troch krajských súdov, ako aj do obvodov krajských súdov vymenovaných v § 22 písm. d) až h) CSP.“
   >
-  > „Nadriadenosť je teda potrebné vnímať v organizačnom zmysle cez organizačné členenie súdnej sústavy, a nie cez procesnú inštančnosť.“
-- *NS SR* [2Ndob/41/2025](judikatura/NS-SR-2Ndob-41-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/031b85a7-28cc-428e-83ad-8c78182671a8)) — 29. 1. 2026, uznesenie, citovaná pasáž
-  > „Postup Okresného súdu Banská Bystrica podľa § 14 ods. 3 zákona č. 307/2016 Z. z. o upomínacom konaní a o doplnení niektorých zákonov v znení neskorších predpisov … nie je postupom podľa § 43 CSP, preto Okresný súd Prešov nie je súd, ktorému bola vec postúpená nepríslušným súdom podľa § 43 ods. 1 CSP.“
+  > „V tomto kontexte je na odkaz na ustanovenie § 22 (ako aj § 23) uvádzanom v § 34 ods. 2 CSP potrebné nahliadať tak, že pokiaľ základom súdnej reformy je špecializácia súdov/sudcov, ustanovenie § 22 z hľadiska kauzálnej príslušnosti súdov prvej inštancie stanovuje, ktoré z týchto súdov konajú v obchodnoprávnych sporoch, a to s dôrazom na kauzu - právny charakter týchto sporov, potom ich majú riešiť pre celý obvod krajského súdu.“
 
 ### [§ 36 — Zásada väzby konania na príslušný súd a moment posudzovania príslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
 
@@ -467,6 +530,13 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
   > „Aplikáciou novej právnej úpravy spôsobom uvedeným v odôvodnení tohto rozhodnutia nedochádza k porušeniu procesnoprávnej zásady perpetuatio fori zakotvenej v § 36 ods. 2 CSP, keďže v tomto prípade došlo k zmene funkčnej príslušnosti súdu, na základe okamžitej aplikácie novej právnej úpravy s prihliadnutím na okolnosti, ktoré boli dané v čase začatia konania, a to konkrétne povaha sporu. Tieto rozhodujúce okolnosti nespočívajú v procesných normách upravujúcich príslušnosť súdu, ale v okolnostiach, podľa ktorých sa príslušnosť určuje, a teda ktoré sú obsiahnuté v daných procesných normách.“
 - *NS SR* [7Nds/1/2021](judikatura/NS-SR-7Nds-1-2021.md) ([plný text](https://www.nsud.sk/data/att/ae3/502137.1e442a.pdf)) — 26. 5. 2021, uznesenie, citovaná pasáž
   > „Citované ustanovenie § 9 ods. 1 SSP, (§ 36 ods. 1,2 CSP v spojení s § 25 SSP) zakotvuje zásadu perpetuatio fori, podľa ktorej je pre určenie miestnej príslušnosti rozhodujúci stav v čase začatia konania a trvá až do skončenia sporu. Na uvedenom nič nemení ani skutočnosť, ak by sa podmienky miestnej príslušnosti počas konania zmenili.“
+
+### [§ 383 — Viazanosť skutkovým stavom](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+
+- *NS SR* [1Obdo/57/2019](judikatura/NS-SR-1Obdo-57-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/4e473d58-eb29-4da3-b50e-60b55e64c1d3)) — 20. 5. 2020, uznesenie, citovaná pasáž
+  > „Dovolací súd pripomína, že odvolací súd je viazaný skutkovým stavom, tak ako ho zistil súd prvej inštancie s výnimkami ustanovenými v § 383 CSP. Ak ma odvolací súd za to, že súd prvej inštancie dospel na základe vykonaných dôkazov k nesprávnym skutkovým zisteniam, dokazovanie v potrebnom rozsahu opakuje sám v zmysle § 384 CSP. Uvedené ustanovenie umožňuje odvolaciemu súdu, aby na základe opakovaného dokazovania dospel k vlastnému zisteniu skutkového stavu, ktoré môže byť odlišné od skutkového zistenia súdu prvej inštancie. Je neprípustné, aby odvolací súd ku svojim odlišným skutkovým zisteniam, vedúcim k odlišnému právnemu záveru, dospel bez vykonania riadneho dokazovania.“
+  >
+  > „Len takýto postup zodpovedá zásade priamosti a ústnosti civilného sporového konania.“
 
 ### [§ 392 — Forma rozhodnutia odvolacieho súdu](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
 
@@ -479,3 +549,85 @@ Vyťažených bolo 102 judikatúrnych téz z 96 miestnych rozhodnutí.
 
 - *NSS SR* [9Sžsk/134/2020](judikatura/NSS-SR-9Sžsk-134-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/2b5644ce-bc86-4e9c-bd55-0a1bf47b9283)) — 30. 9. 2021, uznesenie, citovaná pasáž
   > „Čo sa týka nesprávneho poučenia správneho súdu o lehote na podanie kasačnej sťažnosti kasačný súd uvádza, že Správny súdny poriadok nestanovuje výnimky pre včasnosť kasačnej sťažnosti pre prípad, že správny súd nesprávne poučí účastníkov o prípustnosti alebo dĺžke lehoty na podanie kasačnej sťažnosti. Takúto právnu úpravu obsahuje len Civilný sporový poriadok v ustanovení § 362 ods. 3 Civilného sporového poriadku vo vzťahu k lehote na podanie odvolania. Hoci z ustanovenia § 25 SSP vyplýva, že na konanie v správnom súdnictve nemožno priamo aplikovať ustanovenia o opravných prostriedkoch - štvrtú časť Civilného sporového poriadku, z dôvodu zamedzenia prípadného ukrátenia sťažovateľa o tento mimoriadny opravný prostriedok chybou správneho súdu, aplikujúc § 5 ods. 1, ods. 2 SSP v spojení s čl. 4 CSP, je potrebné analogicky aplikovať toto ustanovenie CSP na tieto prípady nesprávneho poučenia správneho súdu.“
+
+### [§ 389 — Zrušenie rozhodnutia súdu prvej inštancie](15b-stvrta-cast-prva-hlava-odvolanie-b.md)
+
+- *NS SR* [1Cdo/187/2024](judikatura/NS-SR-1Cdo-187-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/2cf06ddd-0011-4ff2-b5f5-ed76ee8cfa87)) — 26. 3. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd konštatuje, že nie je pritom možné vychádzať z rozhodnutia R 52/2012 (pozri vety z bodu 11. nálezu ústavného súdu:,, Východiská rozhodnutia najvyššieho súdu, ktoré viedli k odmietnutiu dovolania sťažovateľov, sú tak zjavne nesprávne, a preto v rozpore s ich ústavnými právami na súdnu ochranu a spravodlivé súdne konanie. Je tomu tak preto, že najvyšší súd pri svojich úvahách vychádzal z rozhodnutia R 52/2012, ktoré bolo prijaté v období účinnosti Občianskeho súdneho poriadku, ktorý neobsahoval konštrukcie obsiahnuté v § 365 ods. 2 a § 389 ods. 2 CSP.“). Preto túto právnu otázku procesného charakteru, otázku ne/pripustenia zmeny žaloby posudzoval ako novú právnu otázku (§ 421 ods. 1 písm. b) CSP) s ohľadom na ust. § 365 ods. 1, 2 a § 389 ods. 2 CSP.“
+
+### [§ 40 — Skúmanie vecnej, kauzálnej a funkčnej príslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
+
+- *NS SR* [3Ndob/47/2023](judikatura/NS-SR-3Ndob-47-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/93a5d500-9f84-4dda-8a78-ba086e906aa2)) — 11. 12. 2023, uznesenie, citovaná pasáž
+  > „Takáto dvojkoľajnosť však nebola nielen zákonodarcom v rámci prijímania tzv. reformy súdnej mapy sledovaná, ale nie je ani právnym poriadkom predpokladaná ako je to naopak v prípade kauzálnej príslušnosti v obchodnoprávnych sporoch. Totiž naproti danej príslušnosti súd skúma funkčnú príslušnosť podľa § 40 CSP počas celého konania, pričom jej nedostatok nie je možné nijako zhojiť.“
+- *NS SR* [3Ndob/65/2023](judikatura/NS-SR-3Ndob-65-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/80e7905c-8c56-45ae-85bf-b23ff1662590)) — 14. 11. 2023, uznesenie, citovaná pasáž
+  > „Pri namietanom faktickom prechode výkonu súdnictva, ku ktorému dochádza zmenou funkčnej príslušnosti v odvolacích konaniach začatých do 31. mája 2023, najvyšší súd uvádza, že krajský súd je povinný skúmať svoju funkčnú príslušnosť počas celého konania (§ 40 CSP). Preto pokiaľ v priebehu odvolacieho konania príde k zmene právnej úpravy funkčnej príslušnosti, je na zákonodarcovi, aby zrozumiteľne a jednoznačne upravil, či s ohľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy a s ohľadom na povinnosť súdu skúmať svoju funkčnú príslušnosť počas celého konania podľa § 40 CSP, zostáva zachovaná funkčná príslušnosť v konaniach začatých podľa prechádzajúcej právnej úpravy, a to prijatím prechodného ustanovenia, ktoré v rámci novely prijaté nebolo.“
+
+### [§ 3](01-zakladne-principy-a-prva-cast-h1-h2.md)
+
+- *NS SR* [7Cdo/113/2024](judikatura/NS-SR-7Cdo-113-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/976c472e-f8f0-4e91-9283-9109d30db3a5)) — 28. 1. 2026, uznesenie, citovaná pasáž
+  > „Rozhodujúce je materiálne hľadisko právneho vzťahu, teda povaha práv a povinností jeho účastníkov a ich vzájomné postavenie.“
+  >
+  > „Z uvedeného vyplýva, že ani skutočnosť, že vecné bremeno vzniklo zo zákona, nemení súkromnoprávnu povahu sporu o jeho existenciu alebo rozsah.“
+- *NS SR* [3Cdo/28/2024](judikatura/NS-SR-3Cdo-28-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/fcd4ba1a-d9dd-483f-b55d-756fafc4c633)) — 25. 2. 2026, uznesenie, citovaná pasáž
+  > „Vyriešenie otázky, či vec patrí do právomoci súdu v zmysle § 3 a § 4 Civilného sporového poriadku spočíva v ustálení právneho vzťahu, z ktorého žalobca vyvodzuje žalobou uplatnený nárok (predmet súdneho konania). Žalobca je preto povinný svoj nárok v zmysle § 132 ods. 1 CSP skutkovo vymedziť.“
+  >
+  > „Pokiaľ žalobca aj po výzve zotrvá na žalobe o náhradu škody voči žalovanej Slovenskej republike, za ktorú koná Ministerstvo vnútra Slovenskej republiky, s poukazom na zákon č. 514/2003 Z. z., ide o súkromnoprávny spor t. j. spor medzi dvoma navzájom rovnocennými nepodriadenými subjektmi, ktorý podľa § 3 CSP spadá do právomoci súdov. Bude tak splnená procesná podmienka právomoci súdu pre konanie a rozhodnutie o veci.“
+
+### [Čl. 17](01-zakladne-principy-a-prva-cast-h1-h2.md)
+
+- *NS SR* [3Obdo/40/2024](judikatura/NS-SR-3Obdo-40-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/813e8d2a-9e1e-4ee3-9b9f-4e749c64833a)) — 11. 12. 2025, uznesenie, citovaná pasáž
+  > „Najvyšší súd v prvom rade uvádza, že právnu úpravu obsiahnutú v § 178 ods. 2 CSP je potrebné vykladať v kontexte s princípom hospodárnosti konania vyjadrenom v čl. 17 CSP, následne premietnutom aj v § 157 ods. 1 CSP, pričom zo samotného znenia § 178 ods. 2 CSP vyplýva, že: „predvolanie na pojednávanie má byť doručené „spravidla“ najmenej 5 dní predo dňom, keď sa má konať. Spravidla znamená, že táto lehota môže byť aj kratšia.“ (uznesenie najvyššieho súdu z 25. júna 2025 sp. zn . 6CdoR/10/2024). Poskytnutie dostatočnej lehoty na prípravu pojednávania je potrebné posudzovať s ohľadom na okolnosti konkrétneho sporu, pričom podstatnou je aj tá skutočnosť, či sa sporové strany predmetného pojednávania zúčastnia a či dostatočnú lehotu na prípravu na pojednávanie namietajú a žiadajú z tohto dôvodu pojednávania odročiť.“
+- *NS SR* [2Obdo/34/2023](judikatura/NS-SR-2Obdo-34-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/09572270-6c7b-4165-9ae4-dc62b28cbb02)) — 26. 9. 2024, uznesenie, citovaná pasáž
+  > „Z koncepcie CSP je zrejmé, že sporové konanie je postavené v súlade s čl. 17 CSP okrem iného aj na princípe hospodárnosti a rýchlosti sporového konania s dôrazom na rešpektovanie práva na konanie v primeranej lehote podľa čl. 6 Dohovoru o ochrane ľudských práv a základných slobôd a podľa čl. 48 ods. 2 Ústavy SR. V dôsledku tejto skutočnosti je do istej miery preferovaná v odvolacom konaní zmena rozhodnutia a rozhodnutie odvolacieho súdu vo veci samej (porovnaj § 388 CSP, § 390 CSP) pred zrušením rozhodnutia (porovnaj § 389 CSP), pri ktorom je upravený taxatívny výpočet dôvodov, kedy tak odvolací súd môže urobiť.“
+
+### [§ 13 — Základné pravidlo všeobecnej miestnej príslušnosti](02-prva-cast-tretia-hlava-prislusnost.md)
+
+- *NS SR* [4Ndob/50/2024](judikatura/NS-SR-4Ndob-50-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0ab9b9ca-c3c6-46b2-ba1c-ddf12f772263)) — 30. 6. 2025, uznesenie, citovaná pasáž
+  > „Ako vyplýva z § 22 písm. e) CSP Okresný súd Prešov je príslušným na konanie v obchodnoprávnych sporoch len pre obvod Krajského súdu v Prešove. Rovnako však je miestne príslušným súdom aj pre spory občianskoprávnej povahy, ak je táto miestna príslušnosť daná v zmysle § 13 až § 15 CSP podľa sídla, resp. trvalého pobytu žalovaného (prípadne je daná táto miestna príslušnosť podľa § 16 až § 20 CSP).“
+- *NS SR* [5Ndc/12/2019](judikatura/NS-SR-5Ndc-12-2019.md) ([plný text](https://www.nsud.sk/data/att/c0d/643213.bfe0bc.pdf)) — 27. 11. 2019, uznesenie, citovaná pasáž
+  > „Súdom príslušným na prejednanie veci podľa Civilného sporového poriadku v zmysle uvedeného ustanovenia sa rozumie ten súd, u ktorého je daná nielen miestna príslušnosť, ale aj príslušnosť vecná, kauzálna a funkčná.“
+  >
+  > „Na konanie v individuálnych pracovnoprávnych sporoch a v sporoch z kolektívnych pracovnoprávnych vzťahov, štrajku a výluky sú príslušné okresné súdy podľa § 23 písm. a/ až h/ CSP, a to vždy pre celý obvod krajského súdu, v ktorom sa daný okresný súd nachádza. 14. Pre určenie obvodu je rozhodujúci všeobecný súd žalovaného, ak nie je ustanovené inak (§ 13 CSP).“
+
+### [§ 234 — Rozhodovanie uznesením](10-druha-cast-piata-hlava-rozhodnutia.md)
+
+- *NS SR* [5Cdo/173/2024](judikatura/NS-SR-5Cdo-173-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/7bd01584-078a-4730-be81-419c92f5e086)) — 11. 2. 2026, opravné uznesenie, citovaná pasáž
+  > „Je preto možné opraviť uznesenie podľa § 224 CSP len v prípadoch, že ide o chyby v písaní a počítaní a ďalej o také chyby, ktoré sú ako zrejmé nesprávnosti podobného pôvodu ako chyby v písaní a počítaní, t. j. ku ktorým došlo len zjavným a okamžitým zlyhaním v duševnej či mechanickej činnosti osoby, za účasti ktorej došlo k vydaniu uznesenia a ktoré sú každému zrejmé.“
+  >
+  > „Najvyšší súd Slovenskej republiky po zistení nepochybne zrejmej nesprávnosti v záhlaví ním vydaného uznesenia túto opravil postupom podľa citovaného ustanovenia § 224 CSP v spojení s ustanovením § 234 ods. 2 CSP a § 438 ods. 1 CSP.“
+
+### [§ 63 — Smrť strany počas konania](04-prva-cast-piata-hlava-strany-zastupenie.md)
+
+- *NSS SR* [8Sfk/58/2025](judikatura/NSS-SR-8Sfk-58-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/ca475ce6-9bba-448d-901b-a643c0aff50f)) — 29. 1. 2026, uznesenie, citovaná pasáž
+  > „Kasačný súd konštatuje, že v prípade smrti fyzickej osoby počas prebiehajúceho správneho súdneho konania je správny súd povinný posúdiť, či ide o dôvod na zastavenie súdneho konania, jeho prerušenie do ukončenia dedičského konania alebo či v konaní možno pokračovať aj pred právoplatným ukončením dedičského konania“
+  >
+  > „S ohľadom na vyššie uvedené kasačný súd nepovažuje za nesprávny postup správneho súdu, keď tento akcentujúc celkom zjavne neprimeranú (excesívnu) dĺžku dedičského konania po zosnulej žalobkyni, identifikoval odpadnutie dôvodu na prerušenie súdneho konania podľa … § 100 ods. 3 SSP (aj s odkazom na závery Ústavného súdu Slovenskej republiky obsiahnuté mutatis mutandis v rozhodnutí sp. zn. IV. ÚS 246/2021 zo dňa 7. septembra 2021, publikované v ZNaUÚS ako judikát č. 41/2021) a rozhodol o pokračovaní v správnom súdnom konaní s potenciálnymi dedičmi pôvodnej žalobkyne podľa § 25 SSP v spojení s § 63 ods. 3 CSP.“
+  >
+  > „Postup správneho súdu predstavuje len riešenie procesnej prekážky v postupe predmetnej veci (a umožňuje vyriešiť spochybnenú zákonnosť dlhu), ktorý umožňuje všetkým potenciálnym dedičom pôvodnej žalobkyne rovnako procesne hájiť svoje práva a právom chránené záujmy spojené s predmetom tohto súdneho konania. Žiadnym spôsobom však neprejudikuje, ktorý z potenciálneho okruhu dedičov a v akom rozsahu nadobudne dedičstvo po pôvodnej žalobkyni.“
+- *NS SR* [5Cdo/5/2025](judikatura/NS-SR-5Cdo-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/3242fc4f-f24e-456c-a6e4-0262a1546836)) — 22. 1. 2026, uznesenie, citovaná pasáž
+  > „Nedostatok procesnej subjektivity je spravidla neodstrániteľnou vadou konania. Treba ale zvažovať, či strana nemá procesnú subjektivitu od začiatku konania, alebo ju stratila v priebehu konania.“
+  >
+  > „Ak dôjde k strate procesnej subjektivity fyzickej osoby počas konania, súd konanie zastaví, alebo v konaní (najmä ak ide o majetkový spor, ktorého legálnu definíciu zákonná úprava neobsahuje) pokračuje s dedičmi fyzickej osoby, prípadne s tými, na ktorých prešlo právo alebo povinnosť, o ktorú v konaní ide. Ustanovenie § 63 ods. 1 CSP treba vykladať ako objektívnu možnosť či nemožnosť v konaní pokračovať … Uznesenie o pokračovaní v majetkovom spore vydá súd podľa § 63 ods. 2 CSP bezodkladne po skončení konania o dedičstve, avšak vo výnimočných prípadoch môže v konaní pokračovať aj pred skončením konania o dedičstve (§ 63 ods. 3 CSP).“
+
+### [§ 11](01-zakladne-principy-a-prva-cast-h1-h2.md)
+
+- *NSS SR* [18SKomp/3/2024](judikatura/NSS-SR-18SKomp-3-2024.md) ([plný text](https://www.nssud.sk/rozhodovacia-cinnost/)) — 12. 6. 2024, uznesenie, citovaná pasáž
+  > „Prieskum správnosti postupu všeobecného súdu v prebiehajúcom občianskoprávnom spore, ktorý neakceptoval procesnú obranu strany sporu, pojmovo nespadá pod spor o právomoc, ktorý môže riešiť kompetenčný senát. Inak povedané, na posudzovanie správnosti procesného postupu súdu prvej inštancie pri riešení sporu (aj z hľadiska existencie podmienok, za ktorých môže konať) je povolaný odvolací súd v opravnom konaní, nie kompetenčný senát.“
+  >
+  > „Ak neexistuje kompetenčný spor medzi súdom a orgánom verejnej moci v zmysle citovaného ustanovenia, nie je splnená základná procesná podmienka na to, aby kompetenčný senát mohol konať. Keďže úprava kompetenčného senátu je zaradená v Civilnom sporovom poriadku, možno na konanie pred ním primerane použiť ustanovenia tohto zákona. Podľa § 161 ods. 2 CSP potom platí, že súd konanie zastaví, ak ide o nedostatok procesnej podmienky, ktorý nemožno odstrániť.“
+- *NS SR* [1KO/15/2020](judikatura/NS-SR-1KO-15-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/4eb83356-803e-4c13-b996-f11954e02623)) — 25. 11. 2020, uznesenie, citovaná pasáž
+  > „Z ustanovenia § 11 ods. 1 Civilného sporového poriadku vyplýva, že kompetenčným sporom je spor o právomoc medzi súdom a iným orgánom ako súdom. Stranami kompetenčného sporu podľa ustanovenia § 11 ods. 1 Civilného sporového poriadku (sporu o právomoc) sú teda na jednej strane vždy súd a na druhej iný orgán ako súd.“
+
+### [§ 64 — Zánik strany počas konania](04-prva-cast-piata-hlava-strany-zastupenie.md)
+
+- *NS SR* [5Obdo/3/2020](judikatura/NS-SR-5Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/5ef/515068.053c6a.pdf)) — 25. 2. 2020, rozsudok, citovaná pasáž
+  > „Rozhodnutie podľa § 64 C. s. p. predstavuje osobitné uznesenie v prípade straty procesnej subjektivity právnickej osoby, ktorá je stranou sporu. Súd je povinný toto uznesenie vydať bezprostredne po tom čo zistí, že strana sporu (právnická osoba) zanikla, pričom je povinný zohľadniť existenciu právneho nástupcu zaniknutej právnickej osoby. V prípade, že právnická osoba zanikla bez právneho nástupcu, súd vydá uznesenie o zastavení konania, keďže ide o neodstrániteľnú procesnú podmienku (§ 161 ods. 2 C. s. p.) a toto uznesenie súd doručí všetkým existujúcim subjektom v spore. Ak však právnická osoba zanikla s právnym nástupcom, súd vydá uznesenie, ktorým rozhodne o pokračovaní v konaní s právnym nástupcom zaniknutej strany a uznesenie doručí všetkým existujúcim subjektom v spore.“
+- *NS SR* [4Cdo/322/2020](judikatura/NS-SR-4Cdo-322-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/6f0094f5-51d3-47ae-92f2-18d3708ab3c4)) — 30. 11. 2022, rozsudok, citovaná pasáž
+  > „Postup podľa § 64 CSP je tak možný iba v spojení s § 66 CSP. Postupom podľa § 64 CSP sa rozumie vydanie uznesenia o pokračovaní v konaní s právnym nástupcom strany, ktorá stratila procesnú subjektivitu. Podľa názoru dovolacieho súdu je § 66 CSP aplikovateľné aj na prípady, keď k strate procesnej subjektivity strany došlo po právoplatnom skončení konania, avšak za predpokladu, že nasleduje konanie o mimoriadnom opravnom prostriedku“
+
+### [§ 52 — Uplatnenie námietky zaujatosti stranou a jej náležitosti](03-prva-cast-stvrta-hlava-zlozenie-sudu.md)
+
+- *NS SR* [2Obdo/6/2024](judikatura/NS-SR-2Obdo-6-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f7c367cb-5355-4cf3-81b6-a9553d86ed9e)) — 20. 2. 2025, uznesenie, citovaná pasáž
+  > „Nad rámec uvedeného dovolací súd pre úplnosť poznamenáva, že sa stotožňuje so záverom odvolacieho súdu, že súd prvej inštancie postupoval procesne správne, keď na predložené námietky zaujatosti neprihliadol. Vo vzťahu k prvej námietke zaujatosti dovolací súd uvádza, že ňou žalobca zjavne napádal len procesný postup sudkyne a v časti tvrdení o priateľskom vzťahu medzi právnym zástupcom žalovaného a sudkyňou žalobca neuviedol, kedy o dôvode na vylúčenie sudcu sa dozvedel, pričom išlo tiež o príliš neurčité vymedzenie dôvodov na vylúčenie sudcu pre jeho pomer k zástupcovi strany sporu, ktorým žalobca bez bližšej konkretizácie nedokázal naplniť požadované zákonné náležitosti námietky zaujatosti podľa § 52 ods. 2 CSP.“
+- *NS SR* [4Nc/4/2024](judikatura/NS-SR-4Nc-4-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/f01537da-d6d6-4193-bba6-4f296ec699cd)) — 6. 5. 2024, uznesenie, citovaná pasáž
+  > „V súvislosti s návrhom na vylúčenie ostatných sudcov Krajského súdu v Košiciach, najvyšší súd poukazuje na § 52 CSP. Vzhľadom na bližšie nekonkretizované námietky, resp. absenciu dôkazov sa na túto námietku neprihliada a v takom prípade sa vec nadriadenému súdu nepredkladá; najvyšší súd preto o námietke v tejto časti nerozhodoval.“

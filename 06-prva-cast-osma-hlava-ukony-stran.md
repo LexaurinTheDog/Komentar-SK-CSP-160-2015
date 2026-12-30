@@ -157,6 +157,17 @@ Následkom márneho uplynutia lehoty je odmietnutie podania uznesením — na ro
 
 Odsek 4 zavádza tzv. autoremedúru — ak strana podanie v plnom rozsahu doplní alebo opraví v súlade s výzvou, a to najneskôr do uplynutia odvolacej lehoty proti uzneseniu o odmietnutí, môže o odvolaní rozhodnúť sám súd, ktorý uznesenie vydal (typicky tak, že mu vyhovie a uznesenie zruší), bez nutnosti postúpiť vec odvolaciemu súdu. Ide o procesne hospodárne riešenie, ktoré umožňuje rýchlu nápravu bez zaťaženia vyššej inštancie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ObdoK/5/2023](https://obcan.justice.sk/content/public/item/6caf21c1-f373-4a71-98b8-a242e8b6a0dd) — 24. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ObdoK-5-2023.md)
+  > „Aplikácia procesného postupu podľa § 129 CSP je v prípade splnenia zákonom ustanovených predpokladov obligatórnym procesným postupom, na ktorý má strana sporu právo. Ustanovenie § 129 predovšetkým zjemňuje niektoré neprimerane prísne dôsledky vadného procesného úkonu pre žalobcu, medzi ktoré patrí príkladmo zánik vymožiteľnosti nároku v dôsledku uplynutia premlčacích alebo prekluzívnych lehôt. Procesný postup podľa § 129 CSP je potrebné vnímať ako zákonom priznaný spôsob varovania dotknutého subjektu súdom, že jeho procesný úkon vykazuje vady a je potrebné ho opraviť.“
+- *NS SR* [1Cdo/65/2025](https://obcan.justice.sk/content/public/item/9cb63632-3aae-4c7d-98a0-72d3eb7c24b8) — 9. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-65-2025.md)
+  > „Keďže súdne konanie sa začína doručením žaloby, žaloba musí zákonom vyžadované náležitosti vykazovať už v čase jeho začatia. Ak žaloba neobsahuje zákonom stanovené obligatórne náležitosti, pre ktoré nemožno v konaní ďalej pokračovať, súd uznesením vyzve toho, kto ju podáva, na jej opravu a doplnenie, pričom uvedie, ako jej vady (nedostatky) treba odstrániť, a zároveň žalobcu poučí o možnosti žalobu odmietnuť (§ 129 ods. 1 a 2 CSP). Ak sa takýto nedostatok ani na výzvu súdu nepodarilo odstrániť, súd takúto žalobu pre jej vecnú neprejednateľnosť odmietne (§ 129 ods. 3 CSP).“
+  >
+  > „K uvedenému je potrebné poznamenať, že požiadavku na presný, určitý a zrozumiteľný žalobný návrh (t.j. ako má súd rozhodnúť) nemožno vykladať tak, že by žalobca bol povinný formulovať presný návrh na znenie výroku rozsudku súdu. Civilný sporový poriadok žalobcovi neukladá takúto povinnosť, ale len to, aby zo žaloby bolo zrejmé, čoho sa žalobca domáha.“
+- *NS SR* [2ObdoK/3/2025](https://obcan.justice.sk/content/public/item/15e279d4-1b69-4ca6-9d71-881f87b5c3b5) — 31. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ObdoK-3-2025.md)
+  > „Takéto označenie strany nezameniteľným obchodným menom a tiež jednoznačne označeným sídlom nebránilo jej identifikácii, kedy na takúto vadu žaloby nemuseli aplikovať postup podľa § 129 CSP. Splnenie určitých formálnych náležitostí podania totiž nemôže byť vyžadované v miere bezpodmienečnej neomylnosti subjektov konania. Vo vzťahu k prípadným nedostatkom úkonov (podaní) subjektov konania by mala existovať určitá primeraná tolerancia (ÚS SR II. ÚS 350/2021).“
+
 ### § 130 — Predvolanie na výsluch
 
 > **§ 130**
@@ -499,6 +510,15 @@ Odsek 2 dáva súdu procesný nástroj aktívne vyzvať strany na doplnenie ďal
 Ustanovenie zavádza fikciu nespornosti — ak protistrana výslovne nepoprie skutkové tvrdenia druhej strany, považujú sa za nesporné, a teda nevyžadujú dokazovanie. Ide o významný procesný nástroj koncentrácie sporu na skutočne sporné otázky, ktorý zároveň kladie na strany zvýšenú povinnosť aktívne reagovať na tvrdenia protistrany, inak sa vystavujú riziku, že tieto tvrdenia budú považované za nesporné.
 
 Odsek 2 stanovuje kvalifikovanú požiadavku na popretie tvrdení, ktoré sa týkajú vlastného konania alebo vnímania popierajúcej strany — také jednoduché popretie nestačí; strana musí uviesť vlastnú, konkurujúcu verziu skutkových okolností. Ak tak neurobí, je jej popretie neúčinné, teda tvrdenie protistrany sa napriek formálnemu popretiu považuje za nesporné. Zmyslom je zabrániť čisto formálnemu, obštrukčnému popieraniu bez vecného obsahu tam, kde strana má bezprostrednú vedomosť o vlastnom konaní alebo vnímaní.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/89/2024](https://obcan.justice.sk/content/public/item/24178960-6bb7-4081-9733-d6a41affae9e) — 28. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-89-2024.md)
+  > „Porušenie povinnosti tvrdenia sa považuje za procesnú pasivitu strany sporu, ktorá má za následok procesnú sankciu vo forme buď nespornosti nepopretých skutkových tvrdení protistrany (§ 151 ods. 1 CSP), alebo neúčinnosti nekvalifikovaného popretia skutkového tvrdenia protistrany (§ 151 ods. 2 CSP). Na odvrátenie fikcie nespornosti … skutkových tvrdení protistrany nepostačuje ich generálne popretie, ako to tvrdí dovolateľ, ak strana neuvedie vlastné tvrdenia o skutkových okolnostiach“
+- *NS SR* [1Obdo/41/2024](https://obcan.justice.sk/content/public/item/5ab65c5c-99e6-4ec3-a5c1-0fffd1f6fee9) — 17. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-41-2024.md)
+  > „Ak sú skutkové tvrdenia strán sporné, je povinnosťou súdu vyhodnotiť ich pravdivosť na základe vykonaných dôkazov. V sporovom konaní však súd nevykonáva dôkazy na preukázanie nesporných skutkových tvrdení strán. Nesporné skutkové tvrdenia si súd osvojí ako zistený skutkový stav, z ktorého vychádza v meritórnom rozhodnutí. Identifikácia, či je skutkové tvrdenie strany sporné alebo nesporné, sa vykoná podľa toho, či bolo tvrdenie účinne popreté protistranou. Iba účinné popreté skutkové tvrdenie sa považuje za sporné.“
+  >
+  > „Predloženie iného skutkového tvrdenia o predmetných skutkových okolnostiach je potrebné považovať za výslovné popretie skutkového tvrdenia protistrany, ak je z jeho obsahu dostatočne jasné, že skutkové tvrdenie protistrany pri ňom neobstojí.“
 
 ### § 152 — Hmotnoprávna námietka
 

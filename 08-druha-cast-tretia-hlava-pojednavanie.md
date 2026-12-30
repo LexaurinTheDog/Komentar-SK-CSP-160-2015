@@ -183,6 +183,15 @@ Odsek 5 upravuje dôsledky odročenia pojednávania v dôsledku postupu podľa o
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/21/2024](https://obcan.justice.sk/content/public/item/52b75127-dab5-44ef-b30c-b6e5e5e860ce) — 25. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-21-2024.md)
+  > „Porušenie citovaného ustanovenia žiadnym spôsobom nediskvalifikuje stranu sporu napr. v práve zúčastniť sa pojednávania, robiť prednesy, navrhovať dôkazy, vyjadrovať sa k vykonaným dôkazom, v práve na záver pojednávania zhrnúť svoje návrhy a pod., čo napokon v prejednávanej veci vyplýva aj z obsahu zápisnice z pojednávania pred súdom prvej inštancie.“
+  >
+  > „Dovolací súd tak zastáva názor, že opomenutie aplikácie § 181 ods. 2 CSP v prejednávanom prípade sa konvalidovalo vydaním rozhodnutia vo veci samej súdom prvej inštancie, v ktorom rozhodnutí súd oznámil svoje názory a tým zhojil tento procesný nedostatok.“
+- *NS SR* [5Obdo/28/2024](https://obcan.justice.sk/content/public/item/b846db54-eb68-4011-9e00-00a8c0e7c8a9) — 27. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-28-2024.md)
+  > „Princíp právnej istoty znamená, že strany môžu predvídať obsah súdneho rozhodnutia v konkrétnej právnej veci. O nečakané (prekvapivé) rozhodnutie odvolacieho súdu ide vtedy, ak sa odvolací súd v rozhodujúcich okolnostiach odklonil od rozhodnutia súdu prvej inštancie alebo ak odvolací súd založí svoje rozhodnutie vo veci na iných právnych záveroch ako súd prvej inštancie, za súčasného naplnenia tej okolnosti, že proti týmto iným právnym záverom odvolacieho súdu nemá strana sporu možnosť vyjadrovať sa, právo argumentovať, prípadne predkladať nové dôkazy, ktoré sa z hľadiska právnych záverov súdu prvej inštancie nejavili ako významné. V danej súvislosti je teda zrejmé, že prípadné porušenie ustanovenia § 181 ods. 2 CSP nemôže mať za následok prekvapivé rozhodnutie v zmysle vyššie uvedeného.“
+
 ### § 182 — Záverečné reči a skončenie dokazovania
 
 > **§ 182**
