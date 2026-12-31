@@ -406,6 +406,14 @@ Celkové späťvzatie žaloby má za následok zastavenie celého konania. Pri �
 
 Rovnako ako pri zmene žaloby (§ 141), aj pri čiastočnom späťvzatí pred doručením žaloby žalovanému zákon nevyžaduje formálne rozhodovanie o zastavení konania v tejto časti — súd jednoducho koná ďalej len o zostávajúcej časti nároku, keďže žalovaný ešte nebol so späťvzatou časťou žaloby konfrontovaný.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7CdoPr/12/2023](https://obcan.justice.sk/content/public/item/4ca41e3d-d82d-4da4-85e1-f78384136eb0) — 31. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7CdoPr-12-2023.md)
+  > „Späťvzatie žaloby predstavuje taký procesný úkon, ktorý je realizovaný vo vzťahu k súdu, a ktorého účinky nastávajú okamihom, keď sa dostanú do dispozície súdu. Po tomto okamihu už nie je možné späťvzatie žaloby vziať ďalším úkonom späť. Preto súd prvej inštancie nepochybil, keď na základe späťvzatia žaloby konanie v súlade s ustanovením § 145 CSP zastavil.“
+- *NS SR* [4Obo/9/2020](https://obcan.justice.sk/content/public/item/291a422b-c673-44cd-b122-b84b2ddf8a2a) — 30. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obo-9-2020.md)
+  > „Podľa úpravy CSP o čiastočnom späťvzatí žaloby rozhodne súd v rozhodnutí vo veci samej. Tým spôsobom mohol súd už za účinnosti novej procesnej úpravy predchádzajúce pochybenie v procesnom postupe napraviť, čo však súd neurobil a z jeho rozhodnutia nie je zrozumiteľne zrejmé ako ustálil rozsah predmetu konania a ako sa vysporiadal s podaniami žalobcu vykonanými vo vzťahu k predmetu žaloby. Nerozhodnutím o celej prejednávanej veci tým, že súd nerozhodoval o procesným úkonoch strany sporu tak ako mu to vyplývalo z ust. § 95 a § 96 O.s.p., resp. po 1.7.2016 ako mu to vyplývalo z § 142 a § 145 CSP, a to ani v konečnom rozhodnutí, došlo k nesprávnemu procesnému postupu, ktorým sa odňala možnosť strane sporu konať pred súdom.“
+  *Poznámka:* Najvyšší súd rozhodoval ako súd odvolací.
+
 ### § 146 — Nesúhlas žalovaného so späťvzatím žaloby
 
 > **§ 146**
@@ -551,6 +559,17 @@ Sudcovská koncentrácia konania je flexibilnejším modelom koncentrácie oprot
 Sankciou za oneskorené uplatnenie nie je automatická nemožnosť prihliadnutia, ale diskrečná právomoc súdu — súd na oneskorene predložené prostriedky nemusí prihliadnuť, najmä ak by ich zohľadnenie vyžadovalo nariadenie ďalšieho pojednávania alebo vykonanie ďalších procesných úkonov. Ide teda o vyváženie hospodárnosti konania a práva strany na to, aby súd zohľadnil všetky relevantné skutočnosti a dôkazy.
 
 Ak súd rozhodne neprihliadnuť na oneskorene predložené prostriedky, musí túto skutočnosť a jej dôvody uviesť v odôvodnení rozhodnutia vo veci samej — ide o transparentnostnú požiadavku umožňujúcu stranám (a prípadne odvolaciemu súdu) preskúmať správnosť tohto postupu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2CdoNš/8/2026](https://obcan.justice.sk/content/public/item/bd5defa3-06b3-4795-b57a-2bcbed69c519) — 27. 5. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2CdoNš-8-2026.md)
+  > „Koncentrácia konania predstavuje efektívny nástroj racionálneho a odôvodneného zrýchlenia sporového konania, tvorí funkčnú a teleologickú jednotu s jedným z nosných princípov novej právnej úpravy sporového konania, a to s princípom arbitrárneho poriadku (čl. 10 CSP).“
+- *NS SR* [7Cdo/113/2024](https://obcan.justice.sk/content/public/item/976c472e-f8f0-4e91-9283-9109d30db3a5) — 28. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-113-2024.md)
+  > „Z pohľadu práva na spravodlivý proces (čl. 6 ods. 1 CSP) a princípu rovnosti zbraní je rozhodujúce, či postup súdu subjektívne diskriminoval žalovanú alebo odňal jej možnosti procesnej obrany.“
+  >
+  > „Nemožno preto konštatovať, že by došlo k automatickému porušeniu práva na spravodlivý proces, keďže súdom určená diskrecia je pri uplatnení § 153 CSP legitímnym nástrojom riadenia konania.“
+  >
+  > „Taktiež dovolací súd uvádza, že konajúce súdy si riadne splnili aj svoju povinnosť uviesť v odôvodnení rozhodnutia vo veci samej prečo z dôvodu aplikácie sudcovskej koncentrácie konania neprihliadli na žalovanou uplatnený prostriedok procesnej obrany.“
 
 ### § 154 — Zákonná koncentrácia konania
 

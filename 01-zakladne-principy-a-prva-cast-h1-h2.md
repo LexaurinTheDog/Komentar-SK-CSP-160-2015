@@ -313,6 +313,11 @@ Formulácia „ak je daná právomoc súdu" zároveň prepája toto ustanovenie 
 
 ---
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ECdo/9/2020](https://obcan.justice.sk/content/public/item/65fc766e-7d42-471b-8938-2dc7a7c98585) — 25. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2ECdo-9-2020.md)
+  > „Podľa CSP sa postupuje, ak je daná právomoc súdu, pokiaľ Civilný mimosporový poriadok, Správny súdny poriadok alebo iný zákon neustanovuje inak (viď § 2 CSP). Z hľadiska právnej úpravy prípustnosti dovolania „iným“ zákonom v zmysle § 2 CSP je tiež Exekučný poriadok.“
+
 ## Druhá hlava — Právomoc súdu
 
 ### § 3
@@ -347,6 +352,15 @@ Rozlíšenie medzi „spormi" a „inými súkromnoprávnymi vecami" naznačuje 
 **Výklad:**
 
 § 4 dopĺňa predchádzajúce ustanovenie opačným pravidlom pre spory a veci, ktoré nemajú súkromnoprávnu povahu — tu už neplatí všeobecná domnienka právomoci súdu, ale naopak, právomoc musí byť výslovne založená zákonom. Legislatívna technika tu teda kombinuje generálnu klauzulu (pre súkromnoprávne veci, § 3) s enumeratívnym princípom (pre ostatné veci, § 4), čím vymedzuje hranice právomoci všeobecných súdov v sporovej agende voči iným orgánom verejnej moci.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [18SKomp/5/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 18. 6. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-5-2025.md)
+  > „Zo vzájomných vzťahov § 9 a 10 CSP a § 18 ods. 4 SSP tak možno vyvodiť, že právomoc orgánov verejnej moci Slovenskej republiky je určovaná troma komplementárnymi segmentami: právomocou civilných súdov, právomocou správnych súdov a právomocou iných orgánov verejnej moci. Vo všeobecnosti však aj pre rozhraničenie týchto troch segmentov právomoci možno použiť vyššie uvedené pravidlo. Rozhodné teda je, či práva alebo povinnosti, ktoré sú predmetom sporu v danej veci, majú svoj pôvod 1. v súkromnoprávnom spore alebo súkromnej veci, prípadne inej veci, ktorá je výslovne zverená do právomoci súdu (§ 4 CSP), alebo 2. v spore o zákonnosť niektorej formy činnosti verejnej správy (§ 6 SSP), alebo 3. vo veci, v ktorej zákon zveruje právomoc rozhodovať inému orgánu verejnej moci než súdu.“
+- *NSS SR* [18SKomp/14/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 10. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-18SKomp-14-2025.md)
+  > „Zo všetkých uvedených úvah tak vyplýva, že osobitný vzťah sudcu k štátu podľa § 25 ods. 1 zákona č. 385/2000 Z. z. nie je súkromnoprávnym vzťahom v zmysle § 3 CSP, ani ho nemožno považovať za vzťah, o ktorom by podľa osobitného predpisu mali rozhodovať civilné súdy v zmysle § 4 CSP.“
+  >
+  > „Podľa už citovaného názoru totiž civilný súd nemôže ani určovacím rozsudkom vysloviť právne skutočnosti v právnych vzťahoch, ktoré nepatria do jeho právomoci (porov. cit. uznesenie 1 KO 7/2021).“
 
 ### Právomoc rozhodcovského súdu
 

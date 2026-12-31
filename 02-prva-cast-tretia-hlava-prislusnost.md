@@ -82,6 +82,15 @@ Odsek 1 stanovuje pre tuzemské právnické osoby obdobné pravidlo ako § 14 pr
 
 Odsek 2 rieši situáciu zahraničnej právnickej osoby, ktorá nemá sídlo na území Slovenskej republiky, ale pôsobí tu prostredníctvom organizačnej zložky (napr. odštepného závodu). V takom prípade je všeobecným súdom súd, v obvode ktorého sa táto organizačná zložka nachádza — ide o funkčný ekvivalent sídla, ktorý umožňuje žalovať zahraničný subjekt na slovenskom súde bez potreby doručovania do zahraničia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Ndob/40/2025](https://obcan.justice.sk/content/public/item/6866e319-a8ec-4450-ba7e-eb7677d64d48) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-40-2025.md)
+  > „V posudzovanom prípade ide teda o obchodnoprávny spor, na prejednanie ktorého je daná kauzálna príslušnosť súdu podľa ustanovenia § 22 CSP, a to vo väzbe na ustanovenia upravujúce miestnu príslušnosť (§ 13 v spojení s § 15 CSP), podľa ktorých ustanovení je na konanie v prvej inštancii miestne príslušný všeobecný súd žalovaného, ktorým v prípade, ak je žalovaným právnická osoba, sa rozumie súd, v ktorého obvode má právnická osoba svoje sídlo (§ 15 ods. 1 CSP).“
+- *NS SR* [1Ndc/8/2019](https://www.nsud.sk/data/att/1ab/643633.98d0b0.pdf) — 25. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Ndc-8-2019.md)
+  > „Pri určení kauzálnej príslušnosti konkrétneho súdu je smerodajná miestna príslušnosť (§ 13, § 15 ods. 1 CSP), ktorá sa vzťahuje na osobu žalovaného.“
+  >
+  > „Kauzálnu príslušnosť je preto nevyhnutné vyvodzovať vo vzťahu k adrese sídla tejto právnickej osoby.“
+
 ### § 16 — Subsidiárne určenie všeobecného súdu
 
 > **§ 16**
@@ -211,6 +220,13 @@ Odsek 1 zakotvuje príslušnosť súdu, ktorý vydal rozhodnutie alebo schválil
 Kauzálna príslušnosť predstavuje osobitný typ vecnej príslušnosti — na rozdiel od bežného pravidla podľa § 12 (okresný súd v mieste žalovaného) tu zákon koncentruje celú agendu určitého druhu sporov na jeden súd pre celý obvod krajského súdu (t. j. spravidla pre kraj). Účelom je zabezpečiť špecializáciu sudcov v obzvlášť odborne náročných agendách a jednotnosť rozhodovacej praxe.
 
 Pri obchodnoprávnych sporoch tak namiesto siete všetkých okresných súdov v kraji rozhoduje jeden určený súd (v Bratislavskom a Košickom kraji ide o mestský súd, v ostatných krajoch o okresný súd v sídle kraja). Kauzálna príslušnosť podľa tohto ustanovenia sa netýka celého územia Slovenskej republiky, ale je viazaná na obvod jednotlivých krajských súdov — teda ide o kombináciu vecnej (kauzálnej) a zároveň miestnej príslušnosti v jednom pravidle. Súd skúma túto príslušnosť z úradnej moci, avšak s časovým obmedzením (pozri § 40).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Ndob/40/2025](https://obcan.justice.sk/content/public/item/6866e319-a8ec-4450-ba7e-eb7677d64d48) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-40-2025.md)
+  > „Najvyšší súd SR ďalej poukazuje na to, že pri určení súdu príslušného na konanie v obchodnoprávnych sporoch (t. j. kauzálne príslušného) podľa § 22 písm. a) až písm. h) CSP (ustanovenie, ktoré upravuje až 8 kauzálne príslušných súdov) treba vychádzať z toho, do ktorého obvodu kauzálne príslušného súdu spadá - v konkrétnom prípade - inak všeobecne určený miestne príslušný súd. Kauzálna príslušnosť sa v týchto prípadoch spája s miestnou príslušnosťou, resp. ju nahrádza (viď obdobne uznesenie NS SR sp. zn. 2Ndc/6/2019 z 30. mája 2019).“
+- *NS SR* [2Ndob/129/2023](https://obcan.justice.sk/content/public/item/d680d459-10cd-42df-8c44-04808941cc05) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-129-2023.md)
+  > „Najvyšší súd k tejto argumentácii uvádza, že v súlade s vyššie ozrejmeným výkladom § 471c CSP, z ktorého znenia (na rozdiel od § 470 ods. 4 CSP) a contrario vyplýva, že sa nevzťahuje na funkčnú príslušnosť a ani na kauzálnu príslušnosť a vzhľadom na princíp okamžitej aplikovateľnosti novej procesnej úpravy, je za konanie podľa § 22 CSP (na ktoré odkazuje § 34 ods. 2 CSP) potrebné rozumieť konania v obchodnoprávnych sporoch vedené na ktoromkoľvek okresnom súde (prípadne mestskom súde), a to bez ohľadu na to, kedy bolo konanie začaté.“
 
 ### § 23 — Príslušnosť v zmenkových a šekových sporoch
 

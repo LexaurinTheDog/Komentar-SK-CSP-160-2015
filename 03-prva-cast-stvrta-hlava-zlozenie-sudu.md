@@ -201,6 +201,11 @@ Odsek 2 bráni opakovanému uplatňovaniu tej istej námietky z toho istého dô
 
 Odsek 3 nadväzuje na obmedzenie z § 49 ods. 3 a explicitne stanovuje, že ak sa námietka týka výlučne okolností spočívajúcich v procesnom postupe sudcu alebo jeho rozhodovacej činnosti, súd na ňu neprihliada. Vo všetkých troch prípadoch (odseky 1 až 3) je spoločným znakom, že vec sa nepredkladá nadriadenému súdu — posúdenie týchto formálnych (resp. zjavne nedôvodných) prekážok teda zostáva v právomoci súdu, ktorého sa námietka týka, čo výrazne zrýchľuje vybavenie zjavne neopodstatnených alebo oneskorených námietok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/57/2023](https://obcan.justice.sk/content/public/item/c5965c1c-a68e-46ef-ae80-09fbb99248c1) — 25. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-57-2023.md)
+  > „Totiž, ak sa námietka zaujatosti týka len okolností, ktoré spočívajú v procesnom postupe sudcu alebo jeho rozhodovacej činnosti, súd na námietku zaujatosti neprihliada ani v rámci odvolacieho dôvodu vymedzeného ust. § 365 ods. 1 písm. c) CSP (ust. § 53 ods. 3 CSP totiž pre odvolacie konanie nestanovuje žiadne výnimky a platí bezvýhradne).“
+
 ### § 54 — Konanie o námietke zaujatosti pred nadriadeným súdom
 
 > **§ 54**

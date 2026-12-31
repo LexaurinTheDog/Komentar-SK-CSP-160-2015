@@ -375,6 +375,11 @@ Odsek 2 rieši prekryv s antidiskriminačnými spormi (druhý diel) – ak spor 
 
 Ustanovenie zodpovedá koncepčne § 291 ods. 1 a § 308 – zavádza osobitnú formu zastúpenia zamestnanca odborovou organizáciou, ktorá dopĺňa všeobecné formy zastúpenia podľa prvej časti CSP. Na rozdiel od § 291 ods. 1 tu zákon výslovne neobmedzuje počet takýchto zástupcov na jedného, čo je odchýlka oproti spotrebiteľskej úprave (bez toho, aby ju text osobitne odôvodňoval).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/220/2019](https://www.nsud.sk/data/att/403/516342.3ea95a.pdf) — 29. 1. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-220-2019.md)
+  > „Zistil pritom, že Inštitút ochrany ústavných práv je občianskym združením, ktoré ale nie je odborovou organizáciou pôsobiacou u žalovaného ako (bývalého) zamestnávateľa žalobkyne ani odborovou organizáciou, ktorá by vôbec bola zapísaná v evidencii odborových organizácií a organizácií zamestnávateľov vedenej Ministerstvom vnútra Slovenskej republiky (porov. § 9a zákona č. 83/1990 Zb. o združovaní občanov). Dovolací súd preto dospel k záveru, že zástupca žalobkyne Inštitút ochrany ústavných práv nespĺňa ani podmienky v zmysle § 429 ods. 2 písm. c/ C.s.p. v spojení s § 317 C.s.p.“
+
 ### § 318 — Poučovacia povinnosť
 
 > **§ 318**
@@ -417,6 +422,13 @@ Tretia veta predstavuje doplnok bez priamej obdoby v prvom ani druhom diele – 
 **Výklad:**
 
 Ustanovenie zodpovedá § 296 a § 312 – zamestnanec môže skutočnosti a dôkazy predkladať kedykoľvek až do vyhlásenia rozhodnutia vo veci samej. Podobne ako v antidiskriminačných sporoch (§ 312) tu chýba výnimka pre prípad zastúpenia advokátom, ktorá je naopak súčasťou úpravy spotrebiteľských sporov (§ 291 ods. 3) – výhoda zamestnancovi zostáva zachovaná bez ohľadu na formu jeho zastúpenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/287/2019](https://www.nsud.sk/data/att/18b/638719.f6a88d.pdf) — 26. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-287-2019.md)
+  > „Pokiaľ dovolateľ odvodzoval vadu zmätočnosti s poukazom na § 320 CSP, pretože bol slabšou stranou v spore a súd mal povinnosť predvolať navrhovaných svedkov, dovolací súd vo väzbe na zákonnú dikciu § 320 CSP uvádza, že pri individuálnych pracovných sporoch platí osobitná právna úprava, ktorá vylučuje použitie prísneho princípu koncentrácie konania, typického pre všeobecnú úpravu sporového konania.“
+  >
+  > „Podľa všeobecnej úpravy sa prostriedky procesného útoku a prostriedky procesnej obrany môžu uplatniť najneskôr do vyhlásenia uznesenia, ktorým sa dokazovanie končí.“
 
 ### § 321 — Rozsudok pre zmeškanie
 

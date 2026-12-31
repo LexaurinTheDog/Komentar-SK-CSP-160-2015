@@ -146,6 +146,14 @@ Ustanovenie vymedzuje okruh rozhodnutí iných orgánov, ktorými je civilný s�
 
 Táto väzba slúži právnej istote a jednote právneho poriadku — civilný súd nemôže vo svojom rozhodnutí poprieť to, o čom už s konečnou platnosťou a v rámci svojej právomoci rozhodol iný, na to príslušný orgán (napríklad výrok o vine v trestnom konaní alebo výrok o zániku manželstva). Súd je z takýchto rozhodnutí povinný vychádzať ako z daného skutkového a právneho záveru bez toho, aby ich mohol vlastným dokazovaním spochybňovať.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4ObdoG/1/2024](https://obcan.justice.sk/content/public/item/81451aae-7901-4adf-a579-c6ffe07af359) — 22. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4ObdoG-1-2024.md)
+  > „dovolací súd uvádza, že otázku, o ktorej má právomoc rozhodovať iný orgán verejnej moci ako orgán podľa § 193 CSP, môže súd posúdiť sám, nemôže však o nej rozhodnúť (tzv. prejudicialita). Ak bolo o takejto otázke rozhodnuté, súd na také rozhodnutie prihliadne a vysporiada sa s ním v odôvodnení rozhodnutia. Dôvody uvádzané v § 162 CSP majú charakter prekážok v konaní. Povinnosť súdu prerušiť konanie podľa § 162 ods. 1 písm. a) CSP je nevyhnutné vykladať v intenciách § 193 CSP, posledná veta, ktorá upravuje rozhodnutia príslušných orgánov, ktorými je súd viazaný (napr. o tom, že bol spáchaný správny delikt). V takom prípade prerušenie konania trvá až do momentu, kým predbežná otázka nie je príslušným orgánom právoplatne, s konečnou platnosťou vyriešená.“
+- *NS SR* [4Obo/12/2020](https://obcan.justice.sk/content/public/item/079d4490-8586-4be6-98a7-5442a045c311) — 28. 7. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obo-12-2020.md)
+  > „Následkom konania žalovaného teda bol vznik škody, preto ak v trestnom konaní bolo právoplatne rozhodnuté, že žalovaný sa dopustil trestného činu porušovania povinnosti pri správe cudzieho majetku uvedeným konaním, ktorým spôsobil v trestnom rozsudku definovanú škodu, potom záväznosť tohto rozhodnutia pre súdy v civilnom konaní podľa § 193 CSP v zmysle uvádzaného rozhodnutia ústavného súdu a vyloženým ústavne konformným výkladom, znamená aj záväznosť v otázke naplnenia objektívnej stránky skutkovej podstaty predmetného trestného činu, teda existencie protiprávneho konania žalovaného, vzniku škodlivého následku a príčinnej súvislosti medzi nimi.“
+  *Poznámka:* Najvyšší súd rozhodoval ako súd odvolací.
+
 ### § 194 — Prejudicialita
 
 > **§ 194**

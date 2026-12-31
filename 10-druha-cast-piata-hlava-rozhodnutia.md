@@ -223,6 +223,15 @@ Odsek 3 stanovuje spravidla 30-dňovú lehotu na vyhotovenie a odoslanie rozsudk
 
 Oprava rozsudku slúži na odstránenie zjavných formálnych nedostatkov (preklepy, chyby vo výpočtoch, iné zrejmé nesprávnosti), ktoré nemenia obsah meritórneho rozhodnutia. Súd môže konať aj bez návrhu a kedykoľvek, teda aj po nadobudnutí právoplatnosti rozsudku. O oprave rozhoduje formou opravného uznesenia, ktoré sa doručuje subjektom konania — nejde teda o zásah do samotného rozsudku ako takého, ale o samostatné rozhodnutie, ktoré ho sprevádza.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/124/2022](https://obcan.justice.sk/content/public/item/dc1f264a-002f-4d1f-8b8d-3efe827a3fdc) — 20. 7. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-124-2022.md)
+  > „Naproti tomu tzv. vecné nedostatky a nesprávnosti žaloby nie sú dôvodom na opravu súdnych rozhodnutí. Inštitút opravného uznesenia má odstraňovať zjavné nedostatky, ktorých sa dopustil v rozhodnutí súd, nie strana sporu v podanej žalobe. V pozitívnom vymedzení je postup podľa § 224 CSP použiteľný len na prípady odstraňovania zjavných nedostatkov súdu.“
+  >
+  > „Záverom dovolací súd považuje za potrebné ešte zdôrazniť, že viazanosť súdu vyhláseným rozsudkom v zmysle § 219 ods. 4 CSP znamená, že súd už nemôže rozhodnúť inak, než ako rozhodol a nemôže teda sám vyhlásený rozsudok zmeniť, zrušiť, alebo inak pozmeňovať opravným uznesením.“
+- *NS SR* [1Cdo/169/2012](https://obcan.justice.sk/content/public/item/12069b79-0525-462f-a871-f572869388ea) — 30. 4. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-169-2012.md)
+  > „Výnimkou zo zásady viazanosti súdu uznesením (okrem uznesenia, ktorým sa upravuje vedenie konania, ktorým súd viazaný nie je) je ustanovenie § 224 C.s.p. (§ 234 ods. 2 C.s.p.), ktoré umožňuje vykonať (aj bez návrhu) za určitých podmienok opravu uznesenia. Je preto možné opraviť uznesenie podľa § 224 C.s.p. len v prípadoch, že ide o chyby v písaní a počítaní a ďalej o také chyby, ktoré sú ako zrejmé nesprávnosti podobného pôvodu ako chyby v písaní a počítaní, t. j. ku ktorým došlo len zjavným a okamžitým zlyhaním v duševnej či mechanickej činnosti osoby, za účasti ktorej došlo k vydaniu uznesenia a ktoré sú každému zrejmé.“
+
 ### § 225 — Doplnenie rozsudku
 
 > **§ 225**
@@ -303,6 +312,17 @@ Ide o osobitný hmotnoprávny účinok právoplatného rozsudku — ak rozsudok 
 **Výklad:**
 
 Ustanovenie zakotvuje zásadu res iudicata (prekážku rozsúdenej veci) — o veci, o ktorej už bolo právoplatne rozhodnuté, sa nemôže znovu konať a rozhodovať. Ide o dôsledok materiálnej právoplatnosti, ktorý chráni stabilitu právnych vzťahov a bráni opakovanému prejednávaniu tej istej veci medzi tými istými stranami.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/103/2025](https://obcan.justice.sk/content/public/item/7cf6e25f-d93d-45d0-aacd-9af8772c6714) — 25. 3. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-103-2025.md)
+  > „Riešenie prijaté v tomto spore vyčerpalo obsah predbežnej otázky, z ktorej už preto nemôžu vzísť ďalšie spory o plnenie povinností medzi stranami sporu. Preto konaniu o určenie, či tu je alebo nie je bezúročnosť alebo bezpoplatkovosť úveru (zmluvy o spotrebiteľskom úvere), kde výrokom súdneho rozhodnutia má byť znovu posúdená rovnaká predbežná otázka, bráni prekážka res iudicata. V obidvoch konaniach ide o vec tých istých strán sporu, ktorá vychádza z toho istého skutkového základu.“
+  >
+  > „Z hľadiska § 230 CSP, kde rozhodujúcim kritériom je právoplatnosť rozhodnutia vo veci, nie je podstatné, ktorá zo žalôb bola podaná skôr, t. j. či žalobe o plnenie povinností predchádzala určovacia žaloba alebo naopak.“
+- *NS SR* [9Cdo/136/2023](https://obcan.justice.sk/content/public/item/6b568a0d-837f-454f-b020-f9241183a010) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-136-2023.md)
+  > „Ak sa aj súdy v konaní pod sp. zn. 2C/31/2012 prípadne vyjadrili k vlastníckemu právu žalobcov (tam v postavení žalovaných), išlo o vyjadrenie nad rámec skutočností, ktoré bolo nevyhnutné posúdiť pre rozhodnutie o danej žalobe (tzv. obiter dictum) a takéto vyjadrenie nemôže byť právne záväzné pre neskoršie rozhodovanie v iných veciach.“
+  >
+  > „Ak teda odvolací súd odôvodnil zmenu výroku III. rozsudku súdu prvej inštancie výlučne z hľadiska právneho záveru o takej aplikácii § 228 ods. 1 CSP, § 230 CSP (a prípadne § 194 CSP, aj keď na toto ustanovenie výslovne neodkazoval), z ktorej vyvodil právnu záväznosť predchádzajúceho právoplatného rozhodnutia o vypratanie nehnuteľností aj vo vzťahu k žalobe o určenie vlastníckeho práva k týmto nehnuteľnostiam, jeho rozhodnutie spočívalo v nesprávnom právnom posúdení veci.“
 
 ### § 231 — Zmena rozsudku o opakujúcich sa dávkach
 
