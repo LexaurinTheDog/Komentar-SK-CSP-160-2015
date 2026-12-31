@@ -113,6 +113,10 @@ Odsek 1 zakladá bezpodmienečné právo strán a ich zástupcov nahliadať do s
 
 Odsek 2 rozširuje možnosť nahliadnutia aj na tretie osoby, tu je to však podmienené kumulatívne dvoma podmienkami: existenciou vážnych dôvodov na strane žiadateľa a súčasne tým, že práva strán konania nebudú nahliadnutím dotknuté. Rozhodnutie o povolení nahliadnutia tretej osobe je vecou uváženia súdu.
 
+**Žiadosť o nahliadnutie pri nesprávnej prílohe.** K dovolaniu spísanému advokátom bola priložená plná moc pre iné konanie. Keď kancelária požiadala o nahliadnutie, mal ju najvyšší súd upozorniť na zistený nedostatok alebo jej umožniť nahliadnutie po doložení správnej plnej moci. O dovolaní rozhodol bez takej reakcie. Ústavný súd jeho uznesenie zrušil (body 32 až 39).
+
+*Ústavný súd SR, nález zo dňa 24. 3. 2022, [III. ÚS 431/2020](https://www.ustavnysud.sk/docDownload/a2c3ff2c-af69-481f-b1ca-18a90574e04f).*
+
 #### § 98 — Záznam z procesných úkonov
 
 > **§ 98**
@@ -129,6 +133,10 @@ Zákon zavádza pravidlo zvukového zaznamenávania procesných úkonov, pri kto
 
 Odsek 2 zakladá právo strany na bezodkladné vydanie kópie záznamu na požiadanie, pričom technické podrobnosti (formát, spôsob vyhotovenia kópie) opäť ustanoví vykonávací predpis ministerstva spravodlivosti.
 
+**Prístup k zvukovému záznamu.** Pri skúmaní procesnej námietky odvolací súd zohľadnil, že žalovaný mal po vyhlásení rozsudku možnosť oboznámiť sa so záznamom. Jeho zástupca podľa úradného záznamu už netrval na zaslaní nosiča poštou (bod 92).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
+
 #### § 99 — Zápisnica o procesných úkonoch
 
 > **§ 99**
@@ -144,6 +152,10 @@ Odsek 2 zakladá právo strany na bezodkladné vydanie kópie záznamu na požia
 Na rozdiel od zvukového záznamu podľa § 98, ktorý sa vyhotovuje povinne, je písomná zápisnica o procesnom úkone fakultatívna — závisí od úvahy súdu o jej vhodnosti a účelnosti. Zákon zároveň predpisuje minimálny obsah zápisnice: označenie prejednávanej veci, zoznam prítomných, opis priebehu úkonu a podstatný obsah prednesov a výrokov rozhodnutia. Zápisnica tak plní funkciu prehľadného písomného záznamu, ktorý môže byť užitočný najmä pre ďalšie štádiá konania alebo opravné prostriedky.
 
 Rovnako ako pri zvukovom zázname má strana právo na bezodkladné vydanie kópie zápisnice, pričom podrobnosti upraví vykonávací predpis.
+
+**Zápisnica zo zvukového záznamu.** Odvolací súd nepovažoval za porušenie odseku 1, že zápisnica nevznikla priamo na pojednávaní. Zohľadnil úvahu súdu o vhodnosti a účelnosti zápisnice i možnosť dodatočne ju vyhotoviť zo záznamu podľa § 98 (bod 92).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
 
 #### § 100 — Predvolanie
 
@@ -201,6 +213,14 @@ Poriadkové opatrenia
 > *(2) Výšku poriadkovej pokuty určuje súd s prihliadnutím na povahu porušenej povinnosti; poriadkovú pokutu možno uložiť do 500 eur.*
 >
 > *(3) Súd môže pri opakovanom porušení povinnosti uložiť poriadkovú pokutu do 2 000 eur.*
+
+<a name="jud-sk-102"></a>
+
+**Sťaženie postupu konania pri dopĺňaní odvolania**
+
+V konaní o rozvode a úprave práv a povinností k maloletej krajský súd uložil advokátovi poriadkovú pokutu 50 eur. Advokát najprv podal odvolanie bez dôvodov a návrhu, po výzve ho doplnil a ďalšiu argumentáciu predložil po viac ako troch mesiacoch od doručenia rozsudku. Ústavný súd pri odmietnutí sťažnosti prihliadol aj na to, že advokát nepreukázal nové skutočnosti odôvodňujúce neskoršie doplnenie. Pri nových závažných skutočnostiach, ktoré nastali bezprostredne pred doplnením, by podľa súdu hospodárnosť ustúpila požiadavke zistiť skutočný stav veci.
+
+*ÚS SR, uznesenie z 27. 3. 2025, I. ÚS 193/2025-11, výrok a body 2 až 6, 13 až 16 a 18 až 21.*
 
 **Výklad:**
 
@@ -347,6 +367,10 @@ Odsek 2 zavádza osobitné, zjednodušené pravidlo pre vybrané právnické pro
 Odsek 1 zakotvuje zásadu, že ak má strana zástupcu splnomocneného na celé konanie, doručuje sa v zásade len jemu, nie priamo strane — zástupca preberá komunikačnú úlohu voči súdu v celom rozsahu konania. Výnimky nastávajú, ak má strana osobne niečo v konaní vykonať (napríklad sa dostaviť na výsluch) alebo ak súd s ohľadom na povahu veci rozhodne o doručení aj strane samotnej. Zvláštne pravidlo platí pre výzvu na zaplatenie súdneho poplatku a procesné poučenia vydané súdom — tie sa doručujú výlučne zástupcovi, čo zdôrazňuje jeho zodpovednosť za riadny priebeh konania po procesnej stránke.
 
 Odsek 2 rieši situáciu viacerých advokátov jednej strany: doručuje sa tomu, ktorého strana na doručovanie výslovne určí; ak strana žiadneho neurčí, súd doručí ktorémukoľvek z nich, čím sa predchádza patovej situácii pri absencii určenia.
+
+**Doručenie v spojenom konaní o ústavných sťažnostiach.** Ústavný súd pri primeranom použití CSP podľa vtedajšej úpravy vychádzal z doručenky preukazujúcej doručenie uznesenia o poplatku právnemu zástupcovi 9. mája 2017. Sťažovateľka v sedemdňovej lehote nezaplatila, preto konanie zastavil (body 2 až 7).
+
+*Ústavný súd SR, uznesenie zo dňa 30. 5. 2017, [III. ÚS 273/2017](https://www.ustavnysud.sk/docDownload/c6ae34a9-f1b7-4ee1-bc75-985c2e899c63).*
 
 #### § 111 — Doručovanie písomností do vlastných rúk
 
@@ -518,6 +542,18 @@ Odsek 5 upravuje zachovanie lehoty: postačuje, ak sa v posledný deň lehoty ur
   > „Z tohto hľadiska je pre právnyzáver o zachovaní lehoty rozhodujúce posúdenie toho, či osoba, ktorá odosiela podanie prostredníctvom e-mailovej služby, odovzdala podanie orgánu, ktorý má povinnosť ho doručiť. Pri využívaní bežnej e-mailovej služby ide o priame a bezprostredné využitie technického prostriedku, prostredníctvom ktorého sa uskutočňuje prenos dátovej (elektronickej) správy od odosielateľa k príjemcovi. V tejto forme elektronickej komunikácie nemožno uvažovať o konkrétnej emailovej aplikácii (službe) ako o orgáne, ktorý má povinnosť doručiť podanie v zmysle § 121 ods. 5 CSP“
   >
   > „Z tohto pohľadu je rozhodným moment, keď bola e-mailová správa doručená príslušnému súdu, a nie moment odoslania tejto e-mailovej správy“
+
+**Koniec lehoty v deň pracovného pokoja (§ 121 ods. 2 a 4).** Zástupca žalovaného prevzal rozsudok 15. októbra 2018. Pätnásťdňová odvolacia lehota podľa § 362 ods. 1 začala plynúť 16. októbra. Pätnásty deň pripadol na utorok 30. októbra. Práve v roku 2018 bol tento deň podľa § 4a v spojení s § 2 ods. 1 zákona č. 241/1993 Z. z. dňom pracovného pokoja. Lehota preto uplynula v stredu 31. októbra.
+
+V ten deň podal zástupca odvolanie e-mailom bez autorizácie. Autorizované odvolanie doručil súdu elektronicky 5. novembra. Keďže dodržal desaťdňovú lehotu podľa § 125 ods. 2, účinky odvolania nastali už 31. októbra. Odmietnutím včasného odvolania odvolací súd znemožnil žalovanému uplatniť jeho procesné práva v rozsahu podľa § 420 písm. f). Najvyšší súd preto zrušil uznesenie o odmietnutí odvolania a vec vrátil na ďalšie konanie.
+
+*NS SR, uznesenie z 25. júna 2019, [5Cdo/77/2019](https://obcan.justice.sk/content/public/item/63143212-3e92-4f1f-a4a1-5c0dcef6cd1c), ECLI:SK:NSSR:2019:6118221867.1, výrok a body 10 až 19.*
+
+**Hranica pravidla o odovzdaní zásielky.** Pri dodatočnom doručení neautorizovaného elektronického podania vo veci samej rozhoduje deň doručenia súdu. Dôvody veľkého senátu v uznesení 1VCdo/7/2025 a vývoj judikatúry pozri pri [§ 125 ods. 2](06-prva-cast-osma-hlava-ukony-stran.md#judex-125).
+
+**Poštová pečiatka ako dôkaz podľa odseku 5.** Ústavný súd použil toto pravidlo prostredníctvom § 62 zákona o ústavnom súde. Hoci sťažnosť dostal 29. novembra 2023, z pečiatky na obálke zistil, že na poštovú prepravu bola podaná už 6. novembra 2023. Pri posúdení včasnosti preto vychádzal z preukázaného odovzdania zásielky v rámci procesnej lehoty.
+
+*ÚS SR, nález z 16. mája 2024, [III. ÚS 81/2024-75](https://www.ustavnysud.sk/docDownload/abfde5dd-b186-4688-95d3-7e4e9f22cd44), ECLI:SK:USSR:2024:3.US.81.2024.2, bod 25.*
 
 #### § 122 — Odpustenie zmeškania lehoty
 

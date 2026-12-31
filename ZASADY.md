@@ -83,6 +83,8 @@ Vyťažených bolo 157 judikatúrnych téz z 142 miestnych rozhodnutí.
 
 - *NS SR* [2Cdo/177/2022](judikatura/NS-SR-2Cdo-177-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/af11eca2-f1a1-436e-9778-722ac311e159)) — 15. 2. 2024, uznesenie, citovaná pasáž
   > „dovolací súd uvádza, že v zmysle ustálenej rozhodovacej praxe najvyššieho súdu trojčlenný senát najvyššieho súdu má povinnosť postúpiť vec na prejednanie a rozhodnutie veľkému senátu príslušného kolégia najvyššieho súdu postupom podľa ustanovenia § 48 ods. 1 CSP jednak v situácii, ak sa chce odkloniť od právneho názoru vyjadreného v rozhodnutí iného senátu najvyššieho súdu, ako aj v situácii, kedy pri rozhodovaní o určitej otázke existuje rozdielna rozhodovacia prax najvyššieho súdu (pozri rozhodnutia najvyššieho súdu sp. zn. 1VCdo/3/2019, 1VCdo/4/2019, 1VObdo/1/2020).“
+
+  **Zrušené rozhodnutia citované v úryvku.** Ústavný súd SR zrušil prvé dve citované uznesenia veľkého senátu z 28. apríla 2020. O prvom rozhodol nálezom I. ÚS 189/2021 z 20. októbra 2021 (výrok 3, body 61 a 62), o druhom nálezom II. ÚS 139/2021 z 20. januára 2022 (výrok 2, body 36 až 38). V oboch veciach veľký senát pochybil, keď vec vrátil postupujúcemu senátu bez meritórneho rozhodnutia. Tieto nálezy sa týkajú postupu veľkého senátu po postúpení veci.
   >
   > „odlišná rozhodovacia prax súdov nižšej inštancie nie je dôvodom na postup podľa § 48 ods. 1 CSP.“
 
@@ -380,7 +382,7 @@ Vyťažených bolo 157 judikatúrnych téz z 142 miestnych rozhodnutí.
 
 ### [§ 427 — Lehota na podanie dovolania](17a-stvrta-cast-tretia-hlava-dovolanie-a.md)
 
-- *NS SR* [9Cdo/218/2020](judikatura/NS-SR-9Cdo-218-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7b7ba84b-885f-4638-a427-2f708c85b138)) — 28. 7. 2021, rozsudok, citovaná pasáž
+- *NS SR* [9Cdo/218/2020](judikatura/NS-SR-9Cdo-218-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7b7ba84b-885f-4638-a427-2f708c85b138)) — 28. 7. 2021, uznesenie, citovaná pasáž
   > „Je celkom zjavné, že oprava vykonaná opravným uznesením nič nezmenila na právach a povinnostiach sporových strán vo výroku opravovaného rozsudku odvolacieho súdu (resp. všetkých jeho ďalších častí, okrem záhlavia), ani na dôvodoch, pre ktoré bola žaloba ako celok zamietnutá a rozhodnuté o nároku na náhradu trov konania.“
   >
   > „Dovolací súd dospel k záveru, že vydaním opravného uznesenia, ktorým bolo dotknuté len záhlavie rozsudku odvolacieho súdu, nedošlo k aktivácii účinkov vyplývajúcich z ustanovenia § 427 CSP - teda k plynutiu novej dovolacej lehoty žalobcovi počítanej od doručenia opravného uznesenia.“
@@ -437,7 +439,8 @@ Vyťažených bolo 157 judikatúrnych téz z 142 miestnych rozhodnutí.
 
 ### [§ 438 — Konanie na dovolacom súde](17a-stvrta-cast-tretia-hlava-dovolanie-a.md)
 
-- *NS SR* [8Cdo/152/2018](judikatura/NS-SR-8Cdo-152-2018.md) ([plný text](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf)) — 29. 1. 2019, rozsudok, citovaná pasáž
+- *NS SR* [8Cdo/152/2018](judikatura/NS-SR-8Cdo-152-2018.md) ([plný text](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf)) — 29. 1. 2019, uznesenie, citovaná pasáž
+  **Zmena strany v dovolacom konaní.** Najvyšší súd SR v uznesení 8Cdo/152/2018 z 29. januára 2019 (body 12 až 17) odlíšil pristúpenie ďalšieho subjektu od zmeny strany. Na návrh žalovaných, ktorí podali dovolanie, pripustil vstup právneho nástupcu na miesto žalobcov. Pri odkaze na uznesenie 3Cdo/90/2017 z 11. októbra 2017 treba rozlíšiť jednotlivé výroky. Nález Ústavného súdu SR IV. ÚS 323/2018 z 15. augusta 2018 (ECLI:SK:USSR:2018:4.US.323.2018.2, výrok 2, body 27 až 33) ponechal prvý výrok o zmene žalobkyne nedotknutý. Druhý a tretí výrok o odmietnutí dovolania a o trovách zrušil, pretože dovolací súd pri súbežnom uplatnení § 420 písm. f) a § 421 ods. 1 CSP preskúmal prípustnosť len podľa prvého z týchto ustanovení. Po vrátení veci najvyšší súd uznesením 3Cdo/219/2018 zo 6. decembra 2018 (ECLI:SK:NSSR:2018:2112214464.1) dovolanie opäť odmietol. Ďalšiu ústavnú sťažnosť ústavný súd odmietol pre oneskorenosť bez vecného preskúmania (II. ÚS 126/2019 zo 6. júna 2019, ECLI:SK:USSR:2019:2.US.126.2019.1).
   > „Ustanovenia § 79 a § 80 CSP sú spoločne označené ako „Pristúpenie a zmena subjektov“; § 79 CSP je označený ako „Pristúpenie“, § 80 CSP je označený ako „Zmena“. Ustanovenie § 80 CSP, ktoré sa týka zmeny subjektov, nie je v § 438 ods. 2 CSP uvedené medzi ustanoveniami, ktoré v dovolacom konaní nemožno „primerane“ použiť. Podobne nebola ani podľa právnej úpravy účinnej do 30. júna 2016 (§ 243c O. s. p. v spojení s § 92 ods. 2 O. s. p.) vylúčená možnosť, aby v dovolacom konaní došlo k zmene účastníka (porovnaj uznesenie najvyššieho súdu z 11. októbra 2017 sp. zn. 3Cdo/90/2017).“
 - *NS SR* [6Cdo/73/2024](judikatura/NS-SR-6Cdo-73-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/99c986c7-f334-4878-994f-e8ee84ab0b1d)) — 20. 11. 2025, uznesenie, citovaná pasáž
   > „Najvyšší súd však nie je funkčne príslušný na rozhodnutie o dovolaní strany sporu smerujúcemu proti rozhodnutiu súdu prvej inštancie a nie je tu ani iný príslušný súd, príp. iný orgán, ktorý by bol na prejednanie tohto mimoriadneho opravného prostriedku príslušný (a ktorému by tak bolo možné vec postúpiť).“
@@ -472,7 +475,7 @@ Vyťažených bolo 157 judikatúrnych téz z 142 miestnych rozhodnutí.
 
 - *NS SR* [2Cdo/283/2021](judikatura/NS-SR-2Cdo-283-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9bb9bd35-a4d5-49af-bd4c-6802120a7b0e)) — 29. 11. 2023, uznesenie, citovaná pasáž
   > „Zo znenia § 455 CSP vyplýva, že dovolací súd je nielen oprávnený, ale aj povinný vysloviť záväzný právny názor, ktorý prijal po tom, ako zrušil napadnuté rozhodnutie odvolacieho súdu. Inak by jeho rozhodnutie nemalo žiaden zmysel, najmä so zreteľom na to, že zrušujúce rozhodnutie dovolacieho súdu znamená nesúhlas so skutkovými a právnymi závermi nižších súdov. Ak by dovolací súd nevyslovil žiaden záväzný právny názor, potom by sa otvorila otázka, z akých dôvodov došlo k zrušeniu.“
-- *NS SR* [8Cdo/152/2018](judikatura/NS-SR-8Cdo-152-2018.md) ([plný text](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf)) — 29. 1. 2019, rozsudok, citovaná pasáž
+- *NS SR* [8Cdo/152/2018](judikatura/NS-SR-8Cdo-152-2018.md) ([plný text](https://www.nsud.sk/data/att/036/531340.dcefe7.pdf)) — 29. 1. 2019, uznesenie, citovaná pasáž
   > „Z jeho rozhodnutia nevyplýva, že by dôvodom pre nerešpektovanie záväzného právneho názoru dovolacieho súdu bola niektorá okolnosť, ktorá v zmysle právnej teórie a zaužívanej súdnej praxe dovoľuje odvolaciemu súdu výnimočne neriadiť sa kasačnou záväznosťou zrušujúceho rozhodnutia dovolacieho súdu a v ňom zaujatým právnym názorom dovolacieho súdu (k účinkom kasačnej záväznosti pozri bližšie uznesenie najvyššieho súdu z 31. marca 2016 sp. zn. 3 Cdo 12/2016). Viazanosť súdu nižšieho stupňa právnym názorom súdu vyššieho stupňa je vykonaním ústavného princípu práva na súdnu ochranu a spravodlivý proces, ktorého je integrálnou súčasťou. Nerešpektovanie právneho názoru dovolacieho súdu vyjadreného v zrušujúcom rozhodnutí je preto porušením tak ustanovenia § 455 CSP, ako aj základného práva strany na súdnu a inú právnu ochranu.“
 
 ### [§ 444 — Odklad vykonateľnosti a právoplatnosti](17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md)
@@ -685,6 +688,7 @@ Vyťažených bolo 157 judikatúrnych téz z 142 miestnych rozhodnutí.
 ### [§ 298 — Neprijateľné zmluvné podmienky vo výroku rozsudku](13-tretia-cast-druha-hlava-slabsia-strana.md)
 
 - *NS SR* [9Cdo/135/2022](judikatura/NS-SR-9Cdo-135-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8)) — 26. 7. 2023, uznesenie, citovaná pasáž
+  **Zrušené uznesenie.** Ústavný súd SR nálezom I. ÚS 61/2024 z 11. apríla 2024 (výrok 2, body 28 a 31 až 33) uznesenie zrušil a vec vrátil najvyššiemu súdu. Dovolací súd nevysvetlil rozdiel oproti skorším rozhodnutiam v obdobných sporoch. Ústavný súd neurčil, ktorý prístup k dovolaniu je správny. Citovaný úryvok zachytáva skoršie štádium konania.
   > „K námietke dovolateľa, že súdy nižších inštancií uvedené ustanovenie zákona neaplikovali, dovolací súd v prvom rade zdôrazňuje, že súdy v posudzovanom prípade dospeli k záveru, že zmluvná podmienka obsiahnutá v bode 5.5. zmluvy o termínovanom úvere je individuálne dojednaná, a teda o neprijateľnú zmluvnú podmienku nejde, preto ani nemohli postupovať v zmysle § 298 CSP a neprijateľnosť predmetnej zmluvnej podmienky nevyslovili“
   >
   > „Dovolací súd na okraj dodáva, že § 298 CSP dáva súdom možnosť, nie však povinnosť (por. „súd môže“).“

@@ -171,6 +171,10 @@ Na rozdiel od § 19 ide o kogentnú (výlučnú) miestnu príslušnosť, ktorá 
 
 Písmeno a) zakotvuje príslušnosť podľa polohy nehnuteľnosti (forum rei sitae) pre spory týkajúce sa vecných práv k nej (napríklad určenie vlastníckeho práva, vecné bremená) — dôvodom je úzka väzba dokazovania na miesto, kde sa nehnuteľnosť nachádza, ako aj záujem na jednotnosti rozhodovania o právach k danej nehnuteľnosti. Písmená b) a c) sústreďujú spory vyvolané osobitnou povahou dedičského, resp. exekučného konania na súd, na ktorom tieto konania prebiehajú, čo zabezpečuje procesnú nadväznosť a znalosť spisu. Písmeno d) rieši príslušnosť pri sporoch týkajúcich sa rozhodcovského konania (s výnimkou spotrebiteľského rozhodcovského konania, ktoré patrí pod osobitnú príslušnosť podľa § 19 písm. d)) — základným kritériom je miesto rozhodcovského konania, pričom zákon stanovuje kaskádu subsidiárnych kritérií (adresa žalovaného, následne adresa žalobcu) pre prípad, že miesto rozhodcovského konania nie je na území Slovenskej republiky.
 
+**Spor súvisiaci s konkurzom po postúpení veci.** V bodoch 42 až 44 najvyšší súd posúdil námietku nepríslušnosti v spore o náhradu škody proti bývalému správcovi. O veci po postúpení rozhodol krajský súd, na ktorom prebiehal konkurz. Námietku nesplnenia procesných podmienok odvolací súd odmietol ako nedôvodnú.
+
+*NS SR, rozsudok zo dňa 27. 3. 2019, [4Obo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=85074), ECLI:SK:NSSR:2019:6013201783.1.*
+
 ### § 21 — Príslušnosť vo veciach osvedčení a ochranných opatrení
 
 > **§ 21**
@@ -459,6 +463,10 @@ Ustanovenie stručne a jednoznačne zveruje rozhodovanie o dovolaní ako mimoria
 
 ---
 
+**Dovolanie podané pred zmenou procesného kódexu.** Najvyšší súd v bodoch 15 a 16 odlíšil zachovanie svojej funkčnej príslušnosti po 1. júli 2016 od posúdenia prípustnosti a dôvodnosti dovolania. Tie posudzoval podľa úpravy platnej pri jeho podaní.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
 ## Piaty diel — Spoločné ustanovenia o príslušnosti súdu
 
 ### § 36 — Zásada väzby konania na príslušný súd a moment posudzovania príslušnosti
@@ -483,6 +491,10 @@ Odsek 2 zakotvuje tzv. zásadu perpetuatio fori — rozhodujúce je posúdenie o
 - *NS SR* [7Nds/1/2021](https://www.nsud.sk/data/att/ae3/502137.1e442a.pdf) — 26. 5. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Nds-1-2021.md)
   > „Citované ustanovenie § 9 ods. 1 SSP, (§ 36 ods. 1,2 CSP v spojení s § 25 SSP) zakotvuje zásadu perpetuatio fori, podľa ktorej je pre určenie miestnej príslušnosti rozhodujúci stav v čase začatia konania a trvá až do skončenia sporu. Na uvedenom nič nemení ani skutočnosť, ak by sa podmienky miestnej príslušnosti počas konania zmenili.“
   *Poznámka:* Rozhodnutie sa týka konania pred správnym súdom (§ 9 SSP), na ktoré sa § 36 CSP vzťahuje primerane cez § 25 SSP.
+
+**Príslušnosť po zmene procesného predpisu.** Najvyšší súd v bode 25 odvodil svoju odvolaciu príslušnosť od skoršej úpravy OSP. Jej zachovanie po nadobudnutí účinnosti CSP vysvetlil odsekom 2. V tomto konaní vystupoval ako odvolací súd.
+
+*Najvyšší súd SR, rozsudok zo dňa 28. 9. 2017, [5Obo/17/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144328), ECLI:SK:NSSR:2017:1095899842.1.*
 
 ### § 37 — Voľba medzi viacerými miestne príslušnými súdmi
 
@@ -607,3 +619,7 @@ Odsek 3 chráni procesné postavenie strán pred negatívnymi dôsledkami postú
 - *NS SR* [2Ndob/41/2025](https://obcan.justice.sk/content/public/item/031b85a7-28cc-428e-83ad-8c78182671a8) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Ndob-41-2025.md)
   > „Postup Okresného súdu Banská Bystrica podľa § 14 ods. 3 zákona č. 307/2016 Z. z. o upomínacom konaní a o doplnení niektorých zákonov v znení neskorších predpisov … nie je postupom podľa § 43 CSP, preto Okresný súd Prešov nie je súd, ktorému bola vec postúpená nepríslušným súdom podľa § 43 ods. 1 CSP.“
   *Poznámka:* Pasáž reprodukuje právny názor ÚS SR (III. ÚS 599/2025), na ktorý najvyšší súd poukazuje a z ktorého vychádza.
+
+**Súhlas súdu s postúpením sporu.** Okresný súd postúpil spor na námietku žalovaného ešte v júni 2016. Krajský súd následne vyslovil vlastnú vecnú a miestnu príslušnosť. Najvyšší súd v bodoch 43 a 44 vyhodnotil tento postup ako súhlas s postúpením, ktorým sa pôvodnej námietke žalovaného vyhovelo.
+
+*NS SR, rozsudok zo dňa 27. 3. 2019, [4Obo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=85074), ECLI:SK:NSSR:2019:6013201783.1.*

@@ -274,6 +274,10 @@ Zrkadlovo k § 277 ods. 2 a 3 má aj žalobca možnosť domáhať sa zrušenia r
 
 Rozsudok pre uznanie nároku je dispozičným úkonom žalovaného, ktorým uznáva nárok uplatnený žalobou, či už v celom rozsahu, alebo len sčasti. Na vydanie tohto rozsudku je potrebný návrh žalobcu — samotné uznanie nároku žalovaným teda automaticky nezakladá povinnosť súdu rozsudok vydať bez ďalšieho procesného kroku zo strany žalobcu. Ide o procesný prejav zásady dispozitívnosti, kde súd v zásade neskúma vecnú dôvodnosť nároku nad rámec samotného uznania.
 
+**Uznanie v spore o neplatnosť uznesení družstva.** Okresný súd vychádzal z dvoch samostatných úkonov. Družstvo uznalo uplatnený nárok v celom rozsahu a žalobcovia navrhli vydanie rozsudku pre uznanie. Súd na tomto procesnom základe žalobe vyhovel (body 2 až 4).
+
+*Okresný súd Bratislava II, rozsudok pre uznanie zo dňa 24. 4. 2017, [22Cb/70/2013](https://obcan.justice.sk/content/public/item/9c134010-5e82-4b2f-9f22-6dab6777a802), ECLI:SK:OSBA2:2017:1213205892.7.*
+
 ### § 283 — Viacero žalovaných pri uznaní nároku
 
 > **§ 283**
@@ -303,6 +307,10 @@ Ak žalovaný uznal nárok písomne (mimo pojednávania), súd nemusí nariaďov
 **Výklad:**
 
 Rovnako ako pri rozsudkoch pre zmeškanie sa aj tu vyžaduje len stručné odôvodnenie obsahujúce identifikáciu nároku a právny dôvod vydania rozsudku (t. j. skutočnosť, že nárok bol uznaný), bez potreby podrobného vecného odôvodnenia dôvodnosti nároku.
+
+**Obsah odôvodnenia pri uznaní.** Okresný súd identifikoval napadnuté uznesenia členskej schôdze a opísal uznanie nároku aj návrh žalobcov. Rozhodnutie o nároku odôvodnil splnením podmienok § 282 a samostatne vysvetlil rozhodnutie o trovách (body 1 až 5).
+
+*Okresný súd Bratislava II, rozsudok pre uznanie zo dňa 24. 4. 2017, [22Cb/70/2013](https://obcan.justice.sk/content/public/item/9c134010-5e82-4b2f-9f22-6dab6777a802), ECLI:SK:OSBA2:2017:1213205892.7.*
 
 ## Piaty diel — Rozsudok pre vzdanie sa nároku
 
