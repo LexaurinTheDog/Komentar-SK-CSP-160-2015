@@ -91,6 +91,94 @@ Odsek 4 napokon upravuje osud príslušnosti súdu — konania začaté do 30. j
 - *NS SR* [1XEObd/9/2024](https://obcan.justice.sk/content/public/item/8dc1e899-27d1-4f12-a060-3eddb059efb8) — 18. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1XEObd-9-2024.md)
   > „Vzhľadom na prechodné ustanovenie § 470 ods. 2 CSP, podľa ktorého právne účinky úkonov, ktoré v konaní nastali predo dňom nadobudnutia účinnosti tohto zákona, zostávajú zachované, dovolací súd prípustnosť dovolania oprávnenej posudzoval v zmysle ustanovení § 236 a nasl. Občianskeho súdneho poriadku v znení účinnom do 31. decembra 2014, teda procesnej úpravy platnej a účinnej v čase, keď oprávnená toto dovolanie podala.“
 
+**Dovolanie podané pred účinnosťou Civilného sporového poriadku.** Žalobca podal dovolanie 11. januára 2016. Najvyšší súd vychádzal zo zachovania právnych účinkov už vykonaného úkonu a prípustnosť posudzoval podľa Občianskeho súdneho poriadku účinného v deň podania. Proti zmeňujúcemu rozsudku bolo dovolanie prípustné. O jeho dôvodnosti rozhodol už podľa Civilného sporového poriadku.
+
+*NS SR, rozsudok zo dňa 23. 7. 2018, [1Cdo/167/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136099), ECLI:SK:NSSR:2018:1312208747.1.*
+
+**Zachovanie účinkov dovolania podaného v roku 2014.** Žalobca podal dovolanie 6. júna 2014. V bodoch 4 a 13 najvyšší súd vychádzal zo zachovania jeho účinkov aj po 1. júli 2016. Prípustnosť proti zmeňujúcej časti rozsudku tak mohol posúdiť podľa skoršieho procesného predpisu.
+
+*NS SR, rozsudok zo dňa 25. 4. 2017, [5Cdo/215/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=147142), ECLI:SK:NSSR:2017:7705200390.1.*
+
+**Odvolanie proti rozsudku vydanému pred účinnosťou CSP.** Okresný súd rozhodol 15. júna 2015. Krajský súd v bodoch 8 a 9 vychádzal z odseku 1 a v apríli 2017 už rozsudok preskúmal v medziach odvolania podľa § 379 a § 380 CSP.
+
+*Krajský súd Nitra, rozsudok zo dňa 11. 4. 2017, [15CoKR/13/2015](https://obcan.justice.sk/content/public/item/7e72c9cb-b470-481b-86cc-c9111630a072), ECLI:SK:KSNR:2017:4114215636.2.*
+
+**Odvolanie podané pred účinnosťou kódexu.** Žalobca v auguste 2015 označil odvolacie dôvody podľa Občianskeho súdneho poriadku. Krajský súd v októbri 2016 vychádzal zo zachovania účinkov skorších úkonov, odvolanie prejednal podľa Civilného sporového poriadku a v bode 6.1 posúdil výhrady podľa § 365 ods. 1 písm. f) a h).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 19. 10. 2016, [17Co/827/2015](https://obcan.justice.sk/content/public/item/f005262e-0ab7-4f91-9c7d-844fca5c062e), ECLI:SK:KSBB:2016:6614213657.1.*
+
+**Odvolanie na rozhraní dvoch úprav.** Pri preskúmaní rozsudku z mája 2016 krajský súd v bode 4 spojil posúdenie oprávnenia a včasnosti podľa § 359 a § 362 ods. 1 CSP s § 470 ods. 1 a 2 CSP a s § 201 a § 204 OSP v znení účinnom do 30. júna 2016. O potvrdení veci samej a zrušení výroku o trovách už rozhodol podľa CSP.
+
+*Krajský súd v Žiline, rozsudok zo dňa 12. 10. 2016, [7Co/307/2016](https://obcan.justice.sk/content/public/item/af582224-0bec-425f-8e95-8c5e12c25dc9), ECLI:SK:KSZA:2016:5715215364.1.*
+
+**Zachovanie nároku štátu po zmene procesného kódexu.** Podľa bodu 14.1 vznikol štátu nárok na náhradu skutočne vynaložených trov za podmienok vtedajšieho § 148 OSP priamo zo zákona. Hoci CSP rovnaké ustanovenie neprevzal, súd vysvetlil možnosť priznania už vzniknutého nároku s použitím odseku 2 v spojení s čl. 4 ods. 2, § 253 ods. 1 a § 255 ods. 1 CSP.
+
+*NS SR, uznesenie zo dňa 20. 2. 2025, [2Cdo/50/2024](https://obcan.justice.sk/content/public/item/af7f5390-74ee-463b-9594-a0b3215830c7), ECLI:SK:NSSR:2025:2106217085.3.*
+
+**Zachovanie účinkov oznámenia o vstupe.** Najvyšší súd v bode 25 zaradil oznámenie vedľajšieho účastníka medzi procesné úkony, ktorých účinky chráni odsek 2 prvá veta. Samotná zmena kódexu k 1. júlu 2016 preto účasť neukončila. Opačný výklad by viazal zachovanie postavenia na náhodnú okolnosť, či sa spor do tohto dňa právoplatne skončil.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
+**Účinky dovolania podaného pred 1. júlom 2016.** NS rozhodoval v roku 2018, ale pri skúmaní prípustnosti zachoval účinky dovolania podaného za účinnosti OSP. Preto skúmal povahu napadnutého rozsudku podľa § 238 OSP aj procesné vady podľa § 237 ods. 1 OSP. Na samotné odmietnutie už použil § 447 písm. c) CSP.
+
+*NS SR, uznesenie zo dňa 26. 9. 2018, [5Cdo/144/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=81376), ECLI:SK:NSSR:2018:2112201921.1.*
+
+**Určovacia žaloba podaná ešte za účinnosti OSP.** V bode 25 súd použil § 137 CSP aj na návrh podaný pred zmenou procesného predpisu. Pri posúdení prípustnosti určenia neplatnosti zmluvy vychádzal z úpravy platnej pri rozhodovaní. Ide o postup okresného súdu v tomto spore.
+
+*Okresný súd Žilina, rozsudok zo dňa 27. 6. 2017, [11Cbi/5/2014](https://obcan.justice.sk/content/public/item/533452a5-854d-4628-8048-29351c5b9b4c), ECLI:SK:OSZA:2017:5114208482.4.*
+
+**Odvolanie podané pred účinnosťou CSP.** Krajský súd zachoval účinky odvolania prokuratúry podaného pred 1. júlom 2016. Preskúmal ho v medziach podľa OSP a potvrdil zaväzujúci výrok aj výrok o trovách podľa § 219 ods. 1 OSP. O náhrade trov samotného odvolacieho konania už rozhodol podľa CSP (body 9, 10, 21 a 22).
+
+*Krajský súd v Prešove, rozsudok zo dňa 8. 12. 2016, [13Co/23/2016](https://obcan.justice.sk/content/public/item/130ea001-1a45-4029-b89b-74d84f0c80dc), ECLI:SK:KSPO:2016:8714213755.1.*
+
+**Odvolací rozsudok pred účinnosťou CSP.** Krajský súd rozhodol 26. apríla 2016. Pri posúdení dovolania intervenientov však najvyšší súd vychádzal z podania dovolania po 1. júli 2016 a oprávnenie skúmal už podľa § 425 v spojení s § 77 a § 84 CSP (body 15 a 23 až 29).
+
+*Najvyšší súd SR, uznesenie zo dňa 14. 2. 2017, [5Obdo/67/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=149546), ECLI:SK:NSSR:2017:4410209644.1.*
+
+**Obnova začatá pred účinnosťou CSP.** Žalobu podanú v roku 2014 posudzoval odvolací súd podľa CSP. Pripomenul zachovanie právnych účinkov skorších úkonov a pri hodnotení včasnosti vychádzal z právoplatnosti pôvodného rozhodnutia v roku 2009. Osobitný rozbor výpočtu podľa skoršej úpravy nepodal (body 1, 3 a 17 až 19).
+
+*Krajský súd v Nitre, uznesenie zo dňa 23. 8. 2019, [6Co/88/2019](https://obcan.justice.sk/content/public/item/9e6a0b3e-b60d-4a7a-96f9-86613e4c1150), ECLI:SK:KSNR:2019:4314220618.1.*
+
+**Procesný režim staršej incidenčnej žaloby.** Najvyšší súd potvrdil príslušnosť krajského súdu pri žalobe z mája 2014. Rozlíšil postup podľa tretej časti Občianskeho súdneho poriadku do konca júna 2016 a následný postup krajského súdu ako súdu prvej inštancie podľa druhej časti CSP. Podľa CSP preskúmal aj odvolanie (body 33 a 34).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
+
+**Časová pôsobnosť pri kontrole staršieho rozsudku.** V bode 8.1 najvyšší súd nad rámec dôvodov odmietnutia upozornil, že odvolací súd nesprávne hodnotil postup z roku 2013 podľa CSP. Pre obsahovú blízkosť § 191 a § 220 CSP s § 132 a § 157 OSP však rozumel jeho záveru. Dovolateľ navyše neoznačil procesné právo, ktoré nemohol vykonať (bod 8).
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 9. 2018, [3Obdo/54/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134949), ECLI:SK:NSSR:2018:3108207905.1.*
+
+**Dovolanie v staršom konkurznom spore.** Pri prieskume rozsudku z júna 2017 súd použil CSP, hoci žaloba bola podaná ešte za OSP. Odkázal aj na zachovanie príslušnosti (body 34 až 39). Rok 2004 v bode 36 sa rozchádza s bodom 3 a prvostupňovým rozsudkom, ktoré uvádzajú podanie žaloby 29. decembra 2014.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 5. 2018, [1ObdoV/2/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137230), ECLI:SK:NSSR:2018:1014202189.1.*
+
+**Odvolanie podané pred účinnosťou CSP.** Odvolacie konanie sa začalo 30. mája 2016. Krajský súd v bodoch 29 až 34 vychádzal zo zachovania účinkov už vykonaných úkonov a podmienky obnovy posudzoval podľa OSP. Pri potvrdení uznesenia v bode 41 použil § 387 ods. 1 CSP.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 4. 2017, [3Cob/108/2016](https://obcan.justice.sk/content/public/item/a159f5af-b46e-4b38-b8d9-34334cdf4141), ECLI:SK:KSKE:2017:7216206669.2.*
+
+**Odvolanie podané pred zmenou procesného predpisu.** Krajský súd vychádzal zo zachovania účinkov odvolania podaného ešte za Občianskeho súdneho poriadku. Pri rozhodovaní v decembri 2016 už použil § 387 CSP na potvrdenie rozsudku aj prevzatie jeho dôvodov (body 20 až 23 a 29).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/144/2016](https://obcan.justice.sk/content/public/item/21480802-5ab7-41cc-8cea-909434b2c40c), ECLI:SK:KSKE:2016:7115208891.2.*
+
+**Príslušnosť na rozhodnutie o staršom odvolaní.** Odvolacie konanie o poplatku sa začalo 3. marca 2016. Krajský súd v roku 2020 použil CSP, ale pri posúdení vlastnej funkčnej príslušnosti vychádzal podľa odseku 4 zo stavu pri začatí odvolacieho konania (body 4 až 8).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 9. 2020, [14Co/48/2020](https://obcan.justice.sk/content/public/item/12e2f162-376f-43af-8d94-a0a8c1c0c320), ECLI:SK:KSBB:2020:6715203894.1.*
+
+**Odstraňovanie vád pri zmene predpisu.** Prvá inštancia odmietla podanie podľa § 43 OSP. Krajský súd rozhodoval o už podanom odvolaní podľa CSP, pričom zohľadnil zachovanie účinkov skorších úkonov aj obsahovú nadväznosť § 129 ods. 1 až 3 na predchádzajúcu úpravu (body 6 až 10).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 26. 8. 2016, [4Cob/91/2016](https://obcan.justice.sk/content/public/item/ccd7ec15-9bb4-4a35-95b9-c65153ffe4a9), ECLI:SK:KSKE:2016:7116200245.1.*
+
+**Účinky odvolania a jeho prejednanie.** Odvolania podané pred 1. júlom 2016 súd v bode 25 posudzoval z hľadiska ich účinkov podľa OSP. Pri samotnom prejednaní už v bode 26 postupoval podľa CSP vrátane úvahy o potrebe odvolacieho pojednávania.
+
+*Najvyšší súd SR, rozsudok zo dňa 28. 9. 2017, [5Obo/17/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144328), ECLI:SK:NSSR:2017:1095899842.1.*
+
+**Odvolanie podané pred účinnosťou CSP.** Krajský súd v októbri 2016 prejednal odvolanie z decembra 2015 podľa CSP. Pri posúdení účinkov námietok proti zmenkovému platobnému rozkazu však vychádzal z predchádzajúcej úpravy. Rozlíšil pravidlá odvolacieho konania a účinky už vykonaných úkonov (body 18 až 20).
+
+*Krajský súd v Žiline, rozsudok zo dňa 19. 10. 2016, [13CoZm/11/2016](https://obcan.justice.sk/content/public/item/6ef3a439-2653-4bc8-a781-5323b1ce08cf), ECLI:SK:KSZA:2016:5112236130.3.*
+
+**Dva procesné režimy pri preskúmaní rozsudku.** Prípustnosť dovolania proti zmeňujúcemu rozsudku posúdil senát podľa OSP účinného pri podaní dovolania. Rozsudok potom zrušil a vec vrátil už podľa § 449 a § 450 CSP (body 7, 8 a 19).
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 3. 2017, [1Cdo/127/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=148287), ECLI:SK:NSSR:2017:5113223153.1.*
+
 ### § 471 — Prechodné ustanovenia k osobitným typom konaní a opatrení
 
 > **§ 471**
@@ -108,6 +196,10 @@ Odsek 1 rieši terminologický a obsahový prechod od jednotného inštitútu �
 Odseky 2 a 3 naopak zakotvujú výnimku zo zásady okamžitej aplikability z § 470 ods. 1 v prospech kontinuity konaní o platobných rozkazoch (zmenkovom, šekovom a rozkaze na plnenie) začatých pred účinnosťou zákona — tieto konania sa dokončia podľa doterajších (predchádzajúcich) predpisov, teda podľa Občianskeho súdneho poriadku. Dôvodom je špecifická a uzavretá procesná konštrukcia skráteného konania o platobnom rozkaze, ktorej zmena uprostred prebiehajúceho konania (napríklad zmena náležitostí odporu alebo lehôt) by mohla byť procesne komplikovaná a pre strany neprehľadná.
 
 Toto pravidlo je následne modifikované a spresňované ďalšími prechodnými ustanoveniami vloženými neskoršími novelami (§ 471a, § 471b), ktoré reagujú na skúsenosti z aplikačnej praxe pri konaniach o zmenkovom platobnom rozkaze.
+
+**Koncentrácia zmenkových námietok (ods. 2).** Druhý žalovaný včas namietal nátlak. Až dodatočne poprel, že zmenku ako ručiteľ podpísal. Krajský súd posudzoval včasnosť námietok podľa vtedajšieho Občianskeho súdneho poriadku. Na novú námietku po trojdňovej lehote neprihliadol ani v odvolacom konaní (body 19 až 23).
+
+*Krajský súd v Žiline, rozsudok zo dňa 19. 10. 2016, [13CoZm/11/2016](https://obcan.justice.sk/content/public/item/6ef3a439-2653-4bc8-a781-5323b1ce08cf), ECLI:SK:KSZA:2016:5112236130.3.*
 
 ### § 471a — Prechodné ustanovenie k dovolaniu v konaní o zmenkovom platobnom rozkaze
 
@@ -156,6 +248,16 @@ Výnimku predstavuje situácia, keď osobitný predpis (v tomto prípade zákon 
 > *Prechodné ustanovenie k úprave účinnej od 1. júla 2023*
 >
 > *Ak rozhodnutie, ktorým sa konanie končí, nadobudlo právoplatnosť pred 1. júlom 2023, lehota na vydanie samostatného uznesenia podľa § 262 ods. 2 tohto zákona v znení účinnom od 1. júla 2023 začína plynúť od 1. júla 2023.*
+
+<a name="judex-471d"></a>
+
+**Judikatúra k § 471d**
+
+**Začiatok lehoty a právne nástupníctvo**
+
+Pri rozhodnutí, ktorým sa konanie právoplatne skončilo pred 1. júlom 2023, ústavný súd vychádzal zo začiatku plynutia 60-dňovej lehoty na rozhodnutie o výške náhrady trov od 1. júla 2023. Okresný súd musel pri určovaní výšky náhrady vyriešiť aj pokračovanie s právnym nástupcom zaniknutej strany. Týmto postupom nezasiahol do skutkových záverov o veci samej.
+
+*ÚS SR, III. ÚS 334/2024-11 z 27. 6. 2024, body 13 až 16.*
 
 **Výklad:**
 

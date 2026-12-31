@@ -31,6 +31,14 @@ Súd musí povahu sporu posudzovať priebežne; ak sa charakter sporu ako spotre
   > „Z definície spotrebiteľského sporu podľa § 290 CSP vyplývajú dva rozhodujúce predpoklady na to, aby v konaní mohli byť uplatnené ustanovenia § 290 až 300 CSP. Prvým predpokladom je, že ide o spor medzi dodávateľom a spotrebiteľom a druhým predpokladom je, že ide o spor vyplývajúci zo spotrebiteľskej zmluvy alebo spor so spotrebiteľskou zmluvou súvisiaci. Citované zákonné ustanovenia sú použiteľné na spory o individuálnom nároku dodávateľa voči spotrebiteľovi alebo spotrebiteľa voči dodávateľovi.“
   *Poznámka:* Rozhodnutie používa pojem „dodávateľ“ podľa skoršieho znenia; aktuálne znenie ustanovenia hovorí o „obchodníkovi“.
 
+**Užívanie spoluvlastníckeho podielu bez právneho dôvodu.** Pri žalobe na vydanie bezdôvodného obohatenia spoluvlastníčka poukazovala na nájomné zmluvy žalovaného s inými vlastníkmi. Jej vlastný nárok však vyplýval z vlastníctva. Medzi stranami nebola zmluva a nárok nesúvisel ani so spotrebiteľskou zmluvou. Ústavný súd preto akceptoval záver, že pri posudzovaní prípustnosti dovolania nebolo možné z tohto dôvodu použiť [nižšiu hranicu podľa § 422 ods. 1 písm. b)](17a-stvrta-cast-tretia-hlava-dovolanie-a.md#judex-cenzus-422).
+
+*ÚS SR, uznesenie z 10. septembra 2024, [IV. ÚS 436/2024-23](https://www.ustavnysud.sk/docDownload/0b716809-55c3-497e-b2af-ced8ac835963), ECLI:SK:USSR:2024:4.US.436.2024.1, body 14 až 17.*
+
+**Vrátenie trov po zrušení exekučného titulu.** Spotrebiteľská zmluva bola príčinou pôvodného sporu. V novom konaní však žalobkyňa žiadala ako bezdôvodné obohatenie vrátiť trovy uhradené na základe neskôr zrušeného exekučného titulu. Ústavný súd rozlíšil súvislosť so spotrebiteľskou zmluvou a súvislosť so skorším spotrebiteľským sporom. Povinnosť zaplatiť trovy založilo rozhodnutie súdu a bezprostredným dôvodom nového sporu bolo jeho zrušenie. Ústavný súd preto akceptoval, že nový spor súdy neposúdili ako spotrebiteľský.
+
+*ÚS SR, uznesenie z 27. septembra 2022, [IV. ÚS 476/2022-35](https://www.ustavnysud.sk/docDownload/67de62d9-9de7-4c2e-aa51-df290ffc8135), ECLI:SK:USSR:2022:4.US.476.2022.1, výrok a body 25 až 29.*
+
 ### § 291 — Zastúpenie spotrebiteľa
 
 > **§ 291**
@@ -194,6 +202,7 @@ Odsek 2 ide ďalej – ak súd už rozhodol na základe neprijateľnosti podmien
 **Judikatúra (z miestnych zdrojov):**
 
 - *NS SR* [9Cdo/135/2022](https://obcan.justice.sk/content/public/item/bde97796-b569-4a77-9db1-6b75cefb54c8) — 26. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-135-2022.md)
+  **Zrušené uznesenie.** Ústavný súd SR nálezom I. ÚS 61/2024 z 11. apríla 2024 (výrok 2, body 28 a 31 až 33) uznesenie zrušil a vec vrátil najvyššiemu súdu. Dovolací súd nevysvetlil rozdiel oproti skorším rozhodnutiam v obdobných sporoch. Ústavný súd neurčil, ktorý prístup k dovolaniu je správny. Citovaný úryvok zachytáva skoršie štádium konania.
   > „K námietke dovolateľa, že súdy nižších inštancií uvedené ustanovenie zákona neaplikovali, dovolací súd v prvom rade zdôrazňuje, že súdy v posudzovanom prípade dospeli k záveru, že zmluvná podmienka obsiahnutá v bode 5.5. zmluvy o termínovanom úvere je individuálne dojednaná, a teda o neprijateľnú zmluvnú podmienku nejde, preto ani nemohli postupovať v zmysle § 298 CSP a neprijateľnosť predmetnej zmluvnej podmienky nevyslovili“
   >
   > „Dovolací súd na okraj dodáva, že § 298 CSP dáva súdom možnosť, nie však povinnosť (por. „súd môže“).“
@@ -245,6 +254,10 @@ Kvalifikácia sporu ako antidiskriminačného aktivuje osobitnú procesnú ochra
 
 - *NSS SR* [7Ssk/174/2022](https://obcan.justice.sk/content/public/item/dbfc8ae5-61ac-4bf2-9093-bcb5cc1bce38) — 29. 11. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-174-2022.md)
   > „Podľa § 11 ods. 3 cit. zákona v spojení s § 307 Civilného sporového poriadku sa na konanie vo veciach súvisiacich s porušením zásady rovnakého zaobchádzania vzťahuje Civilný sporový poriadok, nie SSP. Rozhodovanie v rámci správneho súdnictva nie je možné považovať za antidiskriminačný spor podľa antidiskriminačného zákona (porov. III. ÚS 384/2020).“
+
+**Predmet konania a hodnotová hranica dovolania.** Sťažovateľka žiadala použiť zníženú hranicu podľa § 422 ods. 1 písm. b) s odôvodnením, že išlo o antidiskriminačný spor. Ústavný súd skúmal, čo namietala už v návrhu na prvej inštancii a čo súdy prejednávali. Z jej vyjadrenia ani z rozhodnutí nevyplývalo, že by v návrhu namietala porušenie zásady rovnakého zaobchádzania alebo že by sa súdy touto otázkou zaoberali. Námietku preto nepovažoval za dôvodnú.
+
+*ÚS SR, uznesenie z 10. septembra 2024, [II. ÚS 420/2024-22](https://www.ustavnysud.sk/docDownload/18ee2685-01dc-4124-8d10-886ff1ebb8a2), ECLI:SK:USSR:2024:2.US.420.2024.1, výrok a bod 22.*
 
 ### § 308 — Zastúpenie v antidiskriminačnom spore
 

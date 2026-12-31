@@ -64,6 +64,10 @@ Kritériom totožnosti sporu je zhoda predmetu konania a strán, pričom zákon 
 
 Toto pravidlo úzko nadväzuje na § 156, keďže presné určenie okamihu začatia konania je nevyhnutným predpokladom pre posúdenie, ktoré z dvoch (alebo viacerých) súbežne prebiehajúcich konaní o tom istom spore má byť zastavené.
 
+**Súbežné uplatnenie škody.** Podľa najvyššieho súdu môže skoršie uplatnenie totožného nároku v adhéznom konaní založiť prekážku civilného konania. Pri porovnaní účastníkov, petitu a skutkového základu však záležalo aj na tom, či prekážka ešte trvala v čase civilného rozhodnutia. V posudzovanej veci už netrvala (bod 39).
+
+*Najvyšší súd SR, rozsudok zo dňa 24. 9. 2024, [5Obdo/23/2023](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf), ECLI:SK:NSSR:2024:8308206850.1.*
+
 ### § 160 — Všeobecná poučovacia povinnosť
 
 > **§ 160**
@@ -95,6 +99,14 @@ Odsek 2 stanovuje osobitné, kvalifikovane formulované poučenie, ktoré musí 
 
 Odsek 3 vymedzuje okruh subjektov, voči ktorým súd poučovaciu povinnosť nemá, pretože sa u nich predpokladá dostatočná právna erudícia alebo kvalifikované právne zastúpenie. Ide jednak o štát, štátne orgány a právnické osoby, za ktoré koná osoba s vysokoškolským právnickým vzdelaním druhého stupňa (alebo o fyzickú osobu, ktorá sama takéto vzdelanie má), jednak o strany zastúpené advokátom, právnickou osobou na ochranu spotrebiteľa, odborovou organizáciou alebo osobou s právnickým vzdelaním druhého stupňa. Spoločným menovateľom výnimiek je predpoklad, že strana alebo jej zástupca disponuje odbornými právnickými znalosťami, vďaka ktorým poučovacia funkcia súdu stráca svoje opodstatnenie.
 
+**Kontrola splnenia poučovacej povinnosti.** Odvolací súd preveril v spise doručenie písomného poučenia spolu s predvolaním. Námietku nedostatku poučenia vrátane informácie o voľbe advokáta a o Centre právnej pomoci preto odmietol ako nedôvodnú, hoci výhrade k možnosti osobnej účasti vyhovel (body 10 a 11).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 11. 2017, [15Co/222/2017](https://obcan.justice.sk/content/public/item/d540cded-43a9-4a71-9f55-98637598449d), ECLI:SK:KSBB:2017:6816205994.3.*
+
+**Hranica poučenia pri formulácii zákazu.** Krajský súd objasnil, že rada, ako zmeniť návrh, aby mal podľa hmotného práva nádej na úspech, by prekročila rámec procesného poučenia. Takto vyložil aj spochybnenú pasáž prvostupňového rozsudku (body 18 a 19).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 30. 3. 2022, [15Co/222/2019](https://obcan.justice.sk/content/public/item/77148e03-86e6-4d41-9c37-56029bb59917), ECLI:SK:KSBA:2022:1116220762.3.*
+
 ### § 161 — Skúmanie procesných podmienok
 
 > **§ 161**
@@ -124,6 +136,24 @@ Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu um
 - *NS SR* [4Cdo/11/2023](https://obcan.justice.sk/content/public/item/d442bd36-4c39-418c-96c4-55c9c78b59a1) — 25. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-11-2023.md)
   > „Medzi základné procesné podmienky, ktoré má súd povinnosť skúmať aj bez návrhu v priebehu celého konania, patrí aj civilno-procesná subjektivita, t. j. spôsobilosť byť stranou sporu. Táto spôsobilosť je zásadne konštruovaná tak, že sa prekrýva s hmotnoprávnou subjektivitou vo význame spôsobilosti mať práva a povinnosti podľa hmotného práva, teda so samotnou existenciou subjektu, ktorému má patriť.“
 
+<a name="jud-sk-161-us-15185"></a>
+
+**Odstrániteľnosť nedostatku a povinnosť vyzvať.** Ústavný súd v bode 61 najprv pripomenul vhodné opatrenia podľa odseku 3. Osobitne potom posúdil, či mal súd vyzvať veriteľky na doplnenie elektronických prihlášok v reštrukturalizácii v roku 2019. Keďže advokát nepreukázal oprávnenie konať za veriteľky a súd podania posúdil ako neautorizované, ústavný súd v týchto okolnostiach vychádzal z § 125 ods. 2 a povinnosť vyzvať veriteľky na doplnenie nevyvodil.
+
+*ÚS SR, nález [III. ÚS 321/2020](https://www.ustavnysud.sk/docDownload/b84f997a-3d17-42de-a6ee-f7c0e0a4fc78) zo dňa 9. marca 2021, ECLI:SK:USSR:2021:3.US.321.2020.1, body 58 a 61 až 64.* · [Karta rozhodnutia](judikatura/US-SR-III-US-321-2020.md)
+
+**Procesné podmienky pri posudzovaní návrhu na vykonanie exekúcie.** Ústavný súd v bode 13 uviedol kontrolu procesných podmienok podľa § 161 CSP popri overení náležitostí návrhu, vykonateľnosti titulu a totožnosti účastníkov. V bode 14 osobitne rozobral námietku, že právo z titulu na oprávneného neprešlo. Pri tejto námietke má exekučný súd posúdiť skutočnosti, od ktorých sa odvodzuje hmotnoprávne nástupníctvo.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 5. 2024, [I. ÚS 259/2024](https://www.ustavnysud.sk/docDownload/ec56b9da-e8d1-47a9-b0ac-bfcc01f1b71c).*
+
+**Chýbajúci predmet konania o vylúčení.** Keďže námietka smerovala proti sudcom, ktorí už o odvolaní rozhodli, súd zistil neodstrániteľný nedostatok procesnej podmienky. Podľa ods. 2 zastavil konanie o vylúčení sudcov. Ich nestrannosť vecne neposudzoval.
+
+*Najvyšší súd SR, uznesenie zo dňa 16. 5. 2018, [2Nc/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137530), ECLI:SK:NSSR:2018:1107205981.1.*
+
+**Nedostatok legitimácie zistený až po dokazovaní.** V bode 32 súd odmietol námietku zmätočnosti založenú na tom, že nedostatok aktívnej legitimácie prvého žalobcu sa zistil po dlhom konaní. Otázku, komu patrí uplatnené právo, zaradil do hmotnoprávneho posúdenia.
+
+*Najvyšší súd SR, rozsudok zo dňa 28. 9. 2017, [5Obo/17/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144328), ECLI:SK:NSSR:2017:1095899842.1.*
+
 ### Prerušenie konania
 
 ### § 162 — Dôvody prerušenia konania
@@ -147,6 +177,16 @@ Systematika ustanovenia tak vytvára dvojstupňový mechanizmus, ktorý súdu um
 - <a name="jud-us-f89180d5-c252-4db9-82b1-9f39f0f57197"></a>*ÚS SR* [III. ÚS 355/2022](https://www.ustavnysud.sk/docDownload/f89180d5-c252-4db9-82b1-9f39f0f57197#page=3) — 2022-06-23, bod 8, s. 3 · [karta rozhodnutia](judikatura/US-SR-2022-3.US.355.2022.1.md)
   > „Účelom § 162 ods. 1 písm. a) CSP nie je prieskum predchádzajúcich procesných rozhodnutí všeobecných súdov v konaní na ústavnom súde.“
 
+<a name="judex-162"></a>
+
+**Judikatúra k § 162**
+
+**Zamietnutie návrhu na prerušenie**
+
+Pri rozhodovaní o výške trov okresný súd nevydal osobitné uznesenie o zamietnutí návrhu na prerušenie konania. Ústavný súd s odkazom na odsek 3 nepovažoval tento postup za porušenie práva na súdnu ochranu ani práva na spravodlivý proces. Uznesenie o trovách napriek tomu zrušil. Výhrady sa týkali toho, ako súd odôvodnil určenie základnej sadzby tarifnej odmeny.
+
+*ÚS SR, IV. ÚS 537/2022-35 z 26. 1. 2023, body 38 a 43 až 44.*
+
 **Výklad:**
 
 Ustanovenie upravuje obligatórne dôvody prerušenia konania, teda situácie, v ktorých súd musí konanie prerušiť. Odsek 1 vymenúva tri dôvody. Prvým je existencia predbežnej otázky, o ktorej súd v danom konaní nie je oprávnený rozhodnúť (písmeno a). Druhým je záver súdu, že sú splnené podmienky na konanie o súlade právnych predpisov pred Ústavným súdom Slovenskej republiky — v tomto prípade súd zároveň podáva ústavnému súdu návrh na začatie konania o súlade právnych predpisov (písmeno b). Tretím dôvodom je podanie návrhu na začatie prejudiciálneho konania pred Súdnym dvorom Európskej únie, pričom uznesenie o takomto návrhu súd bezodkladne doručuje ministerstvu spravodlivosti (písmeno c).
@@ -164,6 +204,24 @@ Odsek 3 rieši procesný postup pre prípad, že súd návrh strany na prerušen
 - *NS SR* [5CdoPr/10/2023](https://obcan.justice.sk/content/public/item/b4d90c1e-3e6d-4e61-8ee5-95f3dfb2f274) — 11. 12. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5CdoPr-10-2023.md)
   > „Ustanovenie § 162 ods. 1 písm. c) CSP (ktoré v spojení s § 438 CSP primerane platí aj pre dovolacie konanie) ukladá súdu povinnosť prerušiť konanie vtedy, ak rozhodol, že požiada Súdny dvor Európskej únie o rozhodnutie o predbežnej otázke podľa medzinárodnej zmluvy, t. j. ak dospel k záveru, že je potrebné podať výklad komunitárneho práva, ktorý je rozhodujúci pre riešenie v danej veci. Zmyslom riešenia predbežnej otázky je zabezpečiť jednotný výklad komunitárneho práva, ak prichádza do úvahy jeho aplikácia v prejednávanej veci.“
 
+**Zamietnutie návrhu na prerušenie v medzitýmnom rozsudku (§ 162 ods. 3).** Okresný súd rozhodol o existencii práva, od ktorého závisel výsledok sporu. Súčasne zamietol návrh na prerušenie konania. Krajský súd vychádzal z toho, že medzitýmny rozsudok nie je rozhodnutím vo veci samej, a preto v ňom o návrhu nebolo možné rozhodnúť.
+
+Ústavný súd vysvetlil, že okresný súd pri zamietnutí návrhu musel rozhodnúť aj o tomto návrhu už v medzitýmnom rozsudku. Odklad rozhodnutia o prerušení by ponechal otázku ďalšieho postupu otvorenú, hoci súd už rozhodol o práve rozhodujúcom pre výsledok sporu. Ústavný súd zrušil uznesenie krajského súdu a vec mu vrátil.
+
+*ÚS SR, nález zo 17. marca 2022, [I. ÚS 259/2021-91](https://www.ustavnysud.sk/docDownload/afd723c5-06ef-4925-9b53-ebd9b5132755), ECLI:SK:USSR:2022:1.US.259.2021.1, výroky 1 a 2 a body 20, 28 až 36.*
+
+**Rozhodnutie o prerušení spolu s vecou samou.** Návrh z apríla 2016 súd zamietol v prvom výroku rozsudku. V bodoch 51 až 59 porovnal dôvody prerušenia podľa OSP pri podaní návrhu a podľa CSP pri rozhodovaní. Výhrady k postupu sudkyne a námietka zaujatosti mali vlastný procesný režim. Súd v nich nezistil prekážku, ktorá by vyžadovala prerušenie.
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
+**Medzitým skončené prejudiciálne konanie.** Žalobkyňa žiadala počkať na výsledok veci C-331/18. Podľa bodu 7 o nej Súdny dvor rozhodol už 5. septembra 2019. Najvyšší súd preto ešte pred posúdením prípustnosti dovolania zamietol návrh na prerušenie podľa odseku 1 písm. a). Samotné dovolanie odmietol samostatným výrokom.
+
+*Najvyšší súd SR, uznesenie zo dňa 26. 2. 2020, [4Cdo/166/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127193), ECLI:SK:NSSR:2020:1217217109.1.*
+
+**Samostatný osud výroku o prerušení.** Okresný súd pri návrhu podľa odseku 1 písm. b) nezistil namietaný nesúlad s ústavou. Žalobca napadol aj zamietnutie návrhu, ale neuviedol proti nemu konkrétne výhrady. Odvolací súd sa s týmto posúdením stotožnil a prvý výrok potvrdil, hoci ďalšie dva výroky zrušil (rekapitulácia dôvodov a body 13 a 14).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 11. 2017, [15Co/222/2017](https://obcan.justice.sk/content/public/item/d540cded-43a9-4a71-9f55-98637598449d), ECLI:SK:KSBB:2017:6816205994.3.*
+
 ### § 163 — Prerušenie konania na návrh strán a pokračovanie v konaní
 
 > **§ 163**
@@ -178,17 +236,63 @@ Odsek 1 upravuje fakultatívne, dispozitívne prerušenie konania na zhodný ná
 
 Odsek 2 upravuje mechanizmus pokračovania v prerušenom konaní — k nemu dochádza na návrh ktorejkoľvek strany, teda postačuje iniciatíva jednej z nich (na rozdiel od zhodného návrhu potrebného na prerušenie podľa odseku 1). Zákon zároveň stanovuje lehotu, do ktorej musí byť takýto návrh podaný — šesť mesiacov od právoplatnosti uznesenia o prerušení konania. Márnym uplynutím tejto lehoty nastupuje sankčný následok v podobe zastavenia konania súdom. Toto pravidlo motivuje strany k aktívnemu udržiavaniu konania a zabraňuje jeho neurčitému „zamrznutiu".
 
+**Nečinnosť oboch strán po prerušení.** Podľa okresného súdu od právoplatnosti uznesenia o prerušení na spoločný návrh uplynulo viac ako šesť mesiacov a žiadna strana nenavrhla pokračovanie. Konanie preto zastavil (body 2 až 5). Bod 2 uvádza pri prerušení značku 23Cb/322/2015, odlišnú od záhlavia tohto uznesenia.
+
+*Okresný súd Bratislava V, uznesenie zo dňa 25. 10. 2019, [23Cb/323/2015](https://obcan.justice.sk/content/public/item/e871885a-5578-446c-9946-31fc8fc8d9fb), ECLI:SK:OSBA5:2019:1515216365.13.*
+
 ### § 164 — Fakultatívne prerušenie konania
 
 > **§ 164**
 >
 > Ak súd neurobí iné vhodné opatrenia, môže konanie prerušiť, ak prebieha súdne alebo správne konanie, v ktorom sa rieši otázka, ktorá môže mať význam pre rozhodnutie súdu, alebo ak súd dal na také konanie podnet.
 
+<a name="judex-164"></a>
+
+**Judikatúra k § 164**
+
+**Čo musí súd zvážiť pred prerušením**
+
+Pokyn odvolacieho súdu zvážiť prerušenie pracovnoprávneho sporu ponechával priestor na ďalšie dokazovanie. Súd mohol najskôr umožniť sporovej strane preukázať dobrú vieru pri uzatváraní pracovnej zmluvy. Význam konania o platnosti uznesenia valného zhromaždenia závisel aj od výsledku tohto dokazovania. Ústavný súd vytkol všeobecným súdom, že nevysvetlili, prečo záujem na správnom rozhodnutí prevažuje nad požiadavkou konať bez prieťahov. Pri tomto posúdení zaváži aj doterajšia dĺžka a stav konania a citlivosť predmetu sporu na plynutie času.
+
+*ÚS SR, I. ÚS 531/2024-47 z 19. 12. 2024, body 29 až 31.*
+
+**Spor o zaplatenie a odporovacia žaloba**
+
+Ak sa v súbežnom spore o zaplatenie rieši existencia pohľadávky, má jeho výsledok význam aj pre žalobu o určenie neúčinnosti právneho úkonu. V konkrétnej veci už súd v spore o zaplatenie vykonal dokazovanie. Samostatné posúdenie pohľadávky v druhom konaní by mohlo viesť k zamietnutiu odporovacej žaloby aj v prípade, ak by veriteľ neskôr v spore o zaplatenie uspel. Ústavný súd preto akceptoval vyčkanie na rozhodnutie. Ani výklad pojmu vymáhateľnej pohľadávky veľkým senátom podľa ústavného súdu nevylúčil možnosť konanie prerušiť.
+
+*ÚS SR, III. ÚS 610/2026-17 z 30. 9. 2026, body 8 až 13. ÚS SR, II. ÚS 10/2026-14 z 14. 1. 2026, body 12 až 15.*
+
+**Ak už súd o zaplatení právoplatne rozhodol**
+
+Ústavný súd pri posúdení návrhu na ďalšie prerušenie konania poukázal na riziko protichodných rozhodnutí, ak by dovolací súd zmenil výsledok sporu o zaplatenie. Úspech dovolania však nemožno predpokladať. V posudzovanej veci ústavný súd prihliadol aj na ďalší postup okresného súdu, ktorý už rozhodol o návrhu na prerušenie spolu s vecou samou. Sťažnosť odmietol.
+
+*ÚS SR, IV. ÚS 378/2022-24 z 24. 8. 2022, body 17 až 22.*
+
+**Výška trov počas dovolacieho konania**
+
+Dovolacie konanie o veci samej a rozhodovanie o výške trov v tej istej veci nepovažoval ústavný súd za dve rôzne konania. Rozhodovanie o trovách je súčasťou pôvodného konania. Podanie dovolania preto samo osebe neodôvodňovalo prerušenie iba tej časti, v ktorej mal súd určiť výšku náhrady.
+
+*ÚS SR, IV. ÚS 537/2022-35 z 26. 1. 2023, body 40 až 44.*
+
+**Prerušenie exekúcie a napadnutie exekučného titulu**
+
+V posudzovanej veci bola podaná žaloba proti rozhodcovskému rozsudku, ale o odklade jeho vykonateľnosti nebolo rozhodnuté. Samotné podanie žaloby nepostačovalo na odôvodnenie prerušenia exekúcie. Krajský súd mal vysvetliť, ktoré konkrétne okolnosti vyvolávajú dôvodné pochybnosti o právoplatnosti a vykonateľnosti titulu a ako zabránil účelovému oddialeniu výkonu. Ústavný súd uznesenie zrušil a vec vrátil na nové posúdenie podmienok a účinkov prerušenia.
+
+*ÚS SR, III. ÚS 531/2024-106 z 24. 9. 2025, body 40 až 47.*
+
 **Výklad:**
 
 Ustanovenie upravuje ďalší, tentokrát fakultatívny dôvod prerušenia konania, ktorý dopĺňa obligatórne dôvody podľa § 162. Súd môže (nie musí) konanie prerušiť, ak súbežne prebieha iné súdne alebo správne konanie, v ktorom sa rieši otázka relevantná pre rozhodnutie v prejednávanej veci, alebo dokonca ak sám súd dal podnet na začatie takéhoto iného konania.
 
 Zákon zdôrazňuje subsidiárnu povahu tohto dôvodu formuláciou „ak súd neurobí iné vhodné opatrenia" — prerušenie konania tak predstavuje až krajnú možnosť pre prípad, že súd nezvolí iný, menej invazívny procesný postup na vyriešenie predbežnej otázky. Na rozdiel od § 162 ods. 1 písm. a), kde ide o obligatórne prerušenie pri otázke, ktorú súd nie je oprávnený riešiť, tu ide o fakultatívne prerušenie pri otázke, ktorá môže mať význam pre rozhodnutie, hoci ju súd riešiť oprávnený môže byť (napríklad ako otázku predbežnú v rámci vlastného posúdenia).
+
+**Súbežné trestné konanie.** Správca žiadal prerušiť spor o náhradu škody s poukazom na význam otázok riešených v trestnom konaní. Ústavný súd spojil vtedy uplatnený § 109 ods. 2 písm. c) OSP s úpravou od 1. júla 2016 v § 164 CSP. Prerušenie označil za možnosť súdu. Výhradu proti neprerušeniu čítal v dovolaní ako procesnú námietku (bod 25).
+
+*Ústavný súd SR, nález zo dňa 12. 4. 2022, [III. ÚS 580/2021](https://www.ustavnysud.sk/docDownload/85e49824-28ce-48e9-a89b-f521aa298e53).*
+
+**Prečo dopadli návrhy na prerušenie odlišne.** V sporoch o iné obdobia nájmu súdy konanie prerušili v čase, keď sa ešte neskončilo dovolacie konanie o vlastníctve. Pri prejednávanej platbe za služby už tento výsledok poznali. Odvolací súd nepovažoval za potrebné čakať na rozhodnutie o vylúčení nehnuteľnosti zo súpisu (body 23 a 24).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 18. 8. 2016, [43Cob/40/2016](https://obcan.justice.sk/content/public/item/ee4f7de5-0d7d-4097-8478-eea0b5585a6e), ECLI:SK:KSBB:2016:6115200245.1.*
 
 ### § 165 — Pokračovanie v prerušenom konaní a plynutie lehôt
 
@@ -229,6 +333,10 @@ Odsek 2 upravuje opačný postup — vylúčenie veci na samostatné konanie. K 
 - *NS SR* [8CdoPr/3/2025](https://obcan.justice.sk/content/public/item/5ad426c2-36ec-433b-b735-4e4d9791e336) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8CdoPr-3-2025.md)
   > „Rozhodnutie súdu o vylúčení veci na samostatné konanie je rozhodnutím, ktorým sa upravuje vedenie konania, proti ktorému nie je prípustné odvolanie. … Odvolací súd správne postupoval ak odvolanie proti uvedenému výroku odmietol ako neprípustné v súlade s ustanoveniami § 355 ods. 2, § 357 a § 386 písm. c) CSP.“
 
+**Odškodnenie za rôzne zásahy v tej istej trestnej veci.** V samostatných sporoch išlo o náhradu za nezákonne vykonaný trest a o náhradu súvisiacu s trestným stíhaním a väzbou. Ústavný súd upozornil, že ak súdy vychádzajú zo spoločného limitu pre poškodeného a trestné konanie, môžu pri splnení podmienok § 166 ods. 1 prejednať súvisiace veci spoločne. Samotná existencia ďalšieho rozsudku podľa súdu automaticky nespôsobila protiústavnosť rozhodnutí v súvisiacej veci. Otázku spojenia konaní treba odlíšiť od časovej pôsobnosti limitu, ktorou sa súd zaoberal osobitne v bode 20.
+
+*ÚS SR, I. ÚS 230/2026, uznesenie zo 14. apríla 2026, [ECLI:SK:USSR:2026:1.US.230.2026.1](https://www.ustavnysud.sk/docDownload/d36c4483-0e44-4332-821c-4fb3a571edec), body 18 až 20.*
+
 ### § 167 — Doručenie žaloby a vyjadrení
 
 > **§ 167**
@@ -254,6 +362,10 @@ Odsek 3 upravuje ďalší krok — doručenie vyjadrenia žalovaného žalobcovi
 Odsek 4 zrkadlovo upravuje ďalšie kolo výmeny vyjadrení — doručenie vyjadrenia žalobcu žalovanému s obdobnou možnosťou reakcie, rovnakým sankčným následkom oneskorenia a rovnakou poučovacou povinnosťou súdu, tentokrát voči žalovanému. Postupné kolá vzájomných vyjadrení tak vytvárajú štruktúrovaný rámec kontradiktórnej výmeny skutkových tvrdení a dôkazných návrhov ešte pred (prípadným) predbežným prejednaním sporu alebo pojednávaním, pričom formulácia „ak súd neurobí iné vhodné opatrenia" v odsekoch 3 a 4 ponecháva súdu procesnú diskréciu prispôsobiť tento postup okolnostiam konkrétneho prípadu.
 
 ---
+
+**Obsah vyjadrenia po výzve súdu.** Odvolací súd porovnal výzvu na vyjadrenie a predloženie listín s odpoveďou žalovaného. Žalovaný právne stanovisko vo vyjadrení nespomenul, nepripojil ani neoznačil ako dôkaz. Predložil ho až po uplynutí určenej lehoty (body 34 a 35).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 29. 5. 2019, [16Cob/134/2018](https://obcan.justice.sk/content/public/item/5e9f9cec-ec14-4603-941e-a86baf54e035), ECLI:SK:KSTN:2019:3717208816.1.*
 
 ## Druhá hlava — Predbežné prejednanie sporu
 

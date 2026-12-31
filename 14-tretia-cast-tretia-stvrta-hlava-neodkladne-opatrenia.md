@@ -60,6 +60,18 @@ Odsek 3 dopĺňa možnosť technickej kontroly dodržiavania uloženej povinnost
 - *NS SR* [4CdoPr/2/2025](https://obcan.justice.sk/content/public/item/529a2715-935d-4c36-bc6b-27e930d999dc) — 27. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4CdoPr-2-2025.md)
   > „Úlohou všeobecného súdu pri rozhodovaní o neodkladnom opatrení je zistiť na základe dostupných dôkazných prostriedkov najvýznamnejšie relevantné skutočnosti, a to bez potreby dodržania formalizovaného postupu štandardného procesného dokazovania, a na podklade osvedčených skutočností následne vo veci rozhodnúť. Najvyšší súd konštatuje, že argumentácia odvolacieho súdu zodpovedá príslušným ustanoveniam CSP týkajúcim sa predpokladov vydania neodkladného opatrenia pre potrebu bezodkladnej úpravy pomerov medzi stranami (§ 325 ods. 1 CSP).“
 
+**Primeranosť súdnej úschovy.** Krajský súd potvrdil povinnosť zložiť do úschovy 82 567,96 eura. Pri posúdení primeranosti vychádzal z pokračujúceho užívania priestorov bez platenia. Pre účely opatrenia nepovažoval za rozhodujúce, či sa platba napokon posúdi ako nájomné alebo vydanie bezdôvodného obohatenia (body 1, 8 a 9).
+
+*Krajský súd v Prešove, uznesenie zo dňa 6. 4. 2017, [5Cob/17/2017](https://obcan.justice.sk/content/public/item/c82d7b11-a8a7-4903-b672-3af62f3d9941), ECLI:SK:KSPO:2017:8716210015.1.*
+
+**Hrozba svojpomocného vysťahovania.** Žalobca opísal pokus viacerých osôb vrátane konateľa prvého žalovaného dostať sa do bytu a zásah polície. Podľa odvolacieho súdu tieto okolnosti osvedčovali reálnu obavu z ďalšieho pokusu o vypratanie mimo súdneho konania. Odvolací súd zmenil rozhodnutie a nariadil neodkladné opatrenie (body 9 až 11).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 11. 2017, [15Co/221/2017](https://obcan.justice.sk/content/public/item/f43a01a3-df22-4d87-af7c-07c809d04dbc), ECLI:SK:KSBB:2017:6816205994.2.*
+
+**Potreba okamžitého zákazu výcviku.** Krajský súd vytkol okresnému súdu, že pri posúdení naliehavosti nezohľadnil prijaté opatrenia na zmiernenie následkov výcviku. Znalec miesto nenavštívil a vychádzal zo sprostredkovaných informácií a fotografií. Taký podklad súdu na zákaz streleckého výcviku v požadovanom rozsahu nestačil (body 10 až 12).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 21. 12. 2016, [14Co/458/2016](https://obcan.justice.sk/content/public/item/97cbc1f6-8bb0-4e6e-868b-5bb88a444ad7), ECLI:SK:KSBA:2016:1116220762.2.*
+
 ### § 326 — Náležitosti návrhu neodkladného opatrenia
 
 > **§ 326**
@@ -75,6 +87,10 @@ Odsek 3 dopĺňa možnosť technickej kontroly dodržiavania uloženej povinnost
 Návrh na nariadenie neodkladného opatrenia musí spĺňať jednak všeobecné náležitosti žaloby podľa § 132, jednak osobitné, sprísnené náležitosti vlastné tomuto inštitútu. Navrhovateľ musí opísať skutočnosti odôvodňujúce naliehavosť (potrebu bezodkladnej úpravy pomerov alebo obavu z ohrozenia exekúcie) a zároveň skutočnosti hodnoverne osvedčujúce dôvodnosť a trvanie nároku, ktorý sa má chrániť. Štandard dokazovania je tu nižší než v konaní vo veci samej — postačuje osvedčenie (hodnoverné preukázanie pravdepodobnosti), nie plný dôkaz.
 
 Návrh musí súčasne jednoznačne určovať, akého konkrétneho neodkladného opatrenia sa navrhovateľ domáha, keďže súd je pri rozhodovaní viazaný obsahom návrhu. K návrhu je navrhovateľ povinný pripojiť listiny, na ktoré sa odvoláva, čím sa uľahčuje rýchle posúdenie dôvodnosti návrhu bez potreby ďalšieho dokazovania.
+
+**Osvedčenie nároku pri spornom skončení nájmu.** Podľa krajského súdu mal vlastník za užívanie priestorov dostať plnenie v oboch zvažovaných prípadoch. Pri pokračovaní nájmu išlo o nájomné, po jeho skončení o bezdôvodné obohatenie. Neistota o výsledku súbežného sporu preto v tejto veci nevylúčila osvedčenie nároku (bod 9).
+
+*Krajský súd v Prešove, uznesenie zo dňa 6. 4. 2017, [5Cob/17/2017](https://obcan.justice.sk/content/public/item/c82d7b11-a8a7-4903-b672-3af62f3d9941), ECLI:SK:KSPO:2017:8716210015.1.*
 
 ### § 327 — Odmietnutie návrhu na nariadenie neodkladného opatrenia
 
@@ -118,6 +134,40 @@ Odsek 3 ukladá súdu povinnosť rozhodnutie o návrhu písomne vyhotoviť a odo
 >
 > *(3) Ak po vydaní uznesenia, ktorým bol zamietnutý návrh na nariadenie neodkladného opatrenia, dôjde k zmene skutkových okolností významných pre rozhodnutie, nezakladá právoplatné rozhodnutie, ktorým bol zamietnutý návrh na nariadenie neodkladného opatrenia, prekážku rozhodnutej veci.*
 
+<a name="judex-329"></a>
+
+**Judikatúra k § 329**
+
+**Lehota na vyjadrenie k odvolaniu**
+
+Krajský súd vyzval protistranu, aby sa vyjadrila v lehote siedmich dní. Výzvu prevzala 4. decembra a odpoveď elektronicky odoslala 11. decembra. Súd však už 7. decembra rozhodol. Ani priaznivý výsledok pre oslovenú stranu neodstránil porušenie jej procesných práv. Ústavný súd uznesenie zrušil.
+
+*ÚS SR, IV. ÚS 175/2020-54 z 22. 10. 2020, body 19 a 19.1.*
+
+**Skutočná možnosť reagovať**
+
+V inom prípade krajský súd pred rozhodnutím formálne nedoručil návrh a odvolanie protistrane. Návrh bol pôvodne podaný spolu s ďalšími návrhmi a neskôr vylúčený na samostatné konanie. Protistrana sa k nemu už vyjadrila a krajský súd mal jej podanie k dispozícii a prihliadol naň. Pri dočasnom opatrení za týchto okolností ústavný súd nezistil zásah ústavnej intenzity.
+
+*ÚS SR, III. ÚS 555/2026-11 z 10. 9. 2026, body 18 až 22.*
+
+**Ďalšia replika odvolateľa**
+
+Pri vyjadrení protistrany k odvolaniu ústavný súd skúmal aj obsah podania. Výslovné zákonné požiadavky na doručovanie označil za minimum. V tomto prípade vyjadrenie neprinieslo novú informáciu významnú pre rozhodnutie a sťažovateľ neuviedol, čím by mohol výsledok ovplyvniť. Ústavný súd sťažnosti nevyhovel.
+
+*ÚS SR, I. ÚS 155/2020-86 z 16. 12. 2020, body 29 až 30 a 47 až 52.*
+
+**Rozhodujúci čas a neskorší dôkaz**
+
+Pri zabezpečovacom opatrení dostala dotknutá strana prvú možnosť predložiť obranu až v odvolaní. Odvolací súd sa mal zaoberať jej tvrdením a listinami o skoršom zániku záložných práv. V inom prípade neskôr vypracované znalecké posudky iba podporili závery opreté aj o ďalšie podklady. Ústavný súd taký postup akceptoval a pri tvrdenom odpadnutí dôvodov opatrenia poukázal na možnosť navrhnúť jeho zrušenie.
+
+*ÚS SR, II. ÚS 202/2018-40 z 6. 9. 2018, odôvodnenie k § 329 ods. 2 v spojení s § 344. ÚS SR, III. ÚS 609/2023-15 z 23. 11. 2023, body 46 až 49.*
+
+**Nový návrh po zmene procesného stavu**
+
+V spore o vlastníctvo rodinného domu viedol nález ústavného súdu k zrušeniu právoplatného rozhodnutia zamietajúceho žalobu. Pri opätovnom návrhu na neodkladné opatrenie preto bolo potrebné znovu zvážiť tvrdené okolnosti. V ďalšej veci však podanie po troch týždňoch len konkretizovalo tvrdenia existujúce už pri rozhodovaní súdu prvej inštancie. Ústavný súd tu nezistil významnú zmenu skutkových okolností, hoci mal výhrady k stručnému vysvetleniu, prečo súd podanie posúdil ako odvolanie.
+
+*ÚS SR, III. ÚS 601/2024-21 z 7. 11. 2024, body 8 až 11. ÚS SR, I. ÚS 534/2026-15 z 22. 9. 2026, body 13 až 17.*
+
 **Výklad:**
 
 V záujme rýchlosti konania môže súd rozhodnúť o návrhu bez výsluchu strán, bez ich vyjadrenia a bez nariadenia pojednávania — jednostranné (ex parte) rozhodovanie je pri neodkladných opatreniach typické a odôvodnené potrebou zabrániť zmareniu účelu opatrenia predčasným oboznámením protistrany. Výnimku predstavuje odvolacie konanie o zamietavom uznesení: tu už zákon vyžaduje umožniť protistrane vyjadriť sa, keďže nariadenie opatrenia by mohlo priamo zasiahnuť do jej práv.
@@ -135,6 +185,10 @@ Odsek 2 určuje rozhodný okamih pre posúdenie podmienok nariadenia — stav v 
 **Výklad:**
 
 Odsek 1 dáva súdu možnosť časovo obmedziť trvanie neodkladného opatrenia, čo zodpovedá jeho dočasnej, predbežnej povahe. Odsek 2 pripúšťa výnimku zo zásady, že neodkladné opatrenie nemá vopred anticipovať konečné rozhodnutie vo veci — ak to povaha veci pripúšťa (typicky pri opatreniach na ochranu osobnostných práv či zdravia, kde odklad plnenia by účel ochrany zmaril), môže byť obsah neodkladného opatrenia totožný s výrokom, ktorý by inak mal byť vydaný až v konečnom rozhodnutí vo veci samej.
+
+**Časová hranica zákazu vysťahovania.** Odvolací súd viazal zákaz vysťahovať žalobcu na právoplatné skončenie označeného konania pred okresným súdom. Výrok tak chránil bývanie počas sporu bez toho, aby riešil platnosť dražby (výrok a body 9 až 11).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 8. 11. 2017, [15Co/221/2017](https://obcan.justice.sk/content/public/item/f43a01a3-df22-4d87-af7c-07c809d04dbc), ECLI:SK:KSBB:2017:6816205994.2.*
 
 ### § 331 — Doručenie uznesenia o neodkladnom opatrení
 
@@ -197,6 +251,12 @@ Ak súd podľa § 330 ods. 1 časovo obmedzil trvanie neodkladného opatrenia, j
 
 Na rozdiel od zániku podľa § 333 tu ide o zrušenie rozhodnutím súdu, ktoré nastáva len na návrh (nie z úradnej moci) a len vtedy, ak odpadli dôvody, pre ktoré bolo opatrenie pôvodne nariadené — typicky ak pominula obava z ohrozenia exekúcie alebo potreba naďalej upravovať pomery strán. Návrh môže podať ktorákoľvek dotknutá strana.
 
+**Trvanie potreby ochrany po prestavbe priestorov.** V spore o užívanie nebytových priestorov prenajímateľ namietal, že po rekonštrukcii niektoré miestnosti vymedzené v opatrení zanikli. Mestský súd sa uspokojil s tým, že priestory sčasti existujú. Podľa ústavného súdu mal posúdiť, či možno uloženú povinnosť po stavebných zmenách reálne vykonať a či nájomca ešte potrebuje pôvodnú ochranu. Význam malo aj to, že súčasne existovali dve opatrenia s protichodnými výrokmi. Ústavný súd zrušil uznesenie o zamietnutí návrhu a vec vrátil mestskému súdu. O ďalšom trvaní samotného opatrenia mal znova rozhodovať mestský súd.
+
+*ÚS SR, nález z 15. januára 2026, [III. ÚS 674/2025-37](https://www.ustavnysud.sk/docDownload/2c82f612-fcd6-486d-9cea-bd557882dbde), ECLI:SK:USSR:2026:3.US.674.2025.1, výrok 2 a body 2 až 4 a 12 až 14.*
+
+K rozdielnym záverom o možnosti podať odvolanie pozri [§ 357 písm. e)](15a-stvrta-cast-prva-hlava-odvolanie-a.md#judex-357-e).
+
 ### § 335 — Zrušenie neodkladného opatrenia súdom bez návrhu
 
 > **§ 335**
@@ -212,6 +272,10 @@ Na rozdiel od zániku podľa § 333 tu ide o zrušenie rozhodnutím súdu, ktor�
 Ustanovenie upravuje zrušenie neodkladného opatrenia ex offo, teda bez návrhu strany, v situáciách, keď konanie vo veci samej, na ktoré opatrenie nadväzovalo, skončilo spôsobom, ktorý ďalšie trvanie opatrenia nedôvodňuje — odmietnutím alebo zamietnutím žaloby, prípadne zastavením konania. Táto väzba platí len pre opatrenia nariadené po začatí konania vo veci samej (nie pred jeho začatím, kde sa uplatní osobitný režim podľa § 336 a § 337).
 
 Rovnaký postup zaväzuje aj odvolací súd, ak mení prvoinštančné rozhodnutie tak, že žalobu zamieta alebo konanie zastavuje, pričom sa primerane vzťahuje aj na dovolacie konanie. Odsek 3 rieši čiastočné rozhodnutia: ak súd žalobu zamietol alebo konanie zastavil len sčasti, výslovne v rozhodnutí uvedie, či opatrenie zrušuje, alebo naďalej ponecháva v platnosti, s prihliadnutím na stav zvyšného konania vo veci samej.
+
+**Osud opatrenia pri zastavení konania.** Opatrenie súd nariadil po začatí sporu o neplatnosť zmlúv. Keď konanie po späťvzatí žaloby zastavil, v tom istom uznesení aj bez samostatného návrhu zrušil pôvodné opatrenie v plnom rozsahu (body 10 až 12).
+
+*Okresný súd Zvolen, uznesenie zo dňa 17. 6. 2020, [9C/149/2013](https://obcan.justice.sk/content/public/item/9a9b82bf-6965-4261-b8f8-318c86fce09f), ECLI:SK:OSZV:2020:6713219311.21.*
 
 ### § 336 — Povinnosť podať žalobu vo veci samej (opatrenie pred začatím konania)
 
@@ -240,6 +304,16 @@ Vo výroku uznesenia súd musí presne identifikovať strany a predmet budúceho
 - *NS SR* [1CdoPr/4/2023](https://obcan.justice.sk/content/public/item/8033db6b-f80e-433b-aa56-1a77b3159f21) — 25. 10. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1CdoPr-4-2023.md)
   > „Rozhodnutie o neodkladnom opatrení má povahu rozhodnutia vo veci samej vtedy, ak samotné neodkladné opatrenie konzumuje vec samu. Takáto situácia môže nastať v prípade návrhu na nariadenie neodkladného opatrenia, podaného po skončení konania (pri splnení podmienok § 325 ods. 1 CSP), ako aj v prípade návrhu na nariadenie neodkladného opatrenia, podaného pred začatím konania, na ktoré nenadväzuje žaloba podľa § 336 ods. 1 CSP a konanie tak končí rozhodnutím o návrhu na nariadenie neodkladného opatrenia a konzumuje vec samu (porovnaj uznesenie NS SR sp. zn. 5Cdo/154/2018 z 28. marca 2019).“
 
+<a name="judex-337"></a>
+
+**Odlišné začiatky lehôt v jednom opatrení.** Potvrdené uznesenie ukladalo žalobcovi podať žalobu o vydanie bezdôvodného obohatenia do 30 dní od právoplatnosti. Trojdňová lehota na zloženie sumy do úschovy uložená žalovanému sa počítala od vykonateľnosti uznesenia (výrok a bod 1).
+
+*Krajský súd v Prešove, uznesenie zo dňa 6. 4. 2017, [5Cob/17/2017](https://obcan.justice.sk/content/public/item/c82d7b11-a8a7-4903-b672-3af62f3d9941), ECLI:SK:KSPO:2017:8716210015.1.*
+
+**Význam nadväzujúcej žaloby.** Pri posudzovaní prípustnosti dovolania senát odlíšil opatrenie pred začatím konania, ktoré samo vyčerpá predmet veci a po ktorom nenasleduje žaloba. V posudzovanom prípade návrh na opatrenie tvoril súčasť tej istej listiny ako žaloba a súd o vlastníctve ďalej konal (body 9 až 11).
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 10. 2017, [3Cdo/157/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=143168), ECLI:SK:NSSR:2017:6716206581.1.*
+
 ### § 337 — Poučenie strán a následky nepodania žaloby
 
 > **§ 337**
@@ -255,6 +329,10 @@ Vo výroku uznesenia súd musí presne identifikovať strany a predmet budúceho
 Ak súd navrhovateľovi neuložil povinnosť podať žalobu podľa § 336 ods. 1 (typicky preto, že opatrenie samo osebe trvale upravuje pomery strán), poučí dotknuté strany, ktorým sa opatrením ukladá povinnosť, o ich možnosti podať žalobu vo veci samej a o súvisiacich právnych následkoch — bez toho, aby im na to určil lehotu. Iniciatíva podať žalobu tak zostáva na dotknutej strane, ktorá sa môže domáhať aj navrátenia do pôvodného stavu alebo náhrady škody či inej ujmy spôsobenej výkonom opatrenia.
 
 Ak takáto strana žalobe vo veci samej dosiahne úspech, súd aj bez návrhu zruší uznesenie o neodkladnom opatrení, pričom sa primerane uplatní § 335. Táto konštrukcia zabezpečuje, aby predbežné opatrenie neprežívalo právny stav, ktorý bol napokon meritórne vyriešený v prospech pôvodne zaviazanej strany.
+
+**Osud dopĺňacieho uznesenia po zrušení opatrenia.** Odvolací súd neodpovedal na konkrétnu námietku žalovanej, že žalobkyňa neosvedčila dôvodnosť a trvanie chráneného nároku. Najvyšší súd zrušil rozhodnutia oboch súdov aj dopĺňacie uznesenie, ktoré obsahovalo iba poučenia podľa odseku 1. Tie boli závislé od nariadenia opatrenia. V bode 32 zároveň vylúčil použitie [§ 225](10-druha-cast-piata-hlava-rozhodnutia.md#judex-225) na nápravu chýbajúceho poučenia.
+
+*NS SR, uznesenie z 25. apríla 2024, [3Obdo/5/2024](https://obcan.justice.sk/content/public/item/a4a52e60-ff22-414f-b83b-f616de95122c), ECLI:SK:NSSR:2024:7123202575.1, body 24 až 26, 31 a 32.*
 
 ### § 338 — Zrušenie neodkladného opatrenia po skončení konania vo veci samej
 
@@ -358,11 +436,29 @@ Zabezpečovacie opatrenie je popri neodkladnom opatrení druhým základným in�
 
 Záložné právo vzniká zápisom do príslušného registra až na základe vydaného uznesenia o zabezpečovacom opatrení — samotné uznesenie teda záložné právo nezakladá, iba je titulom pre jeho vznik zápisom. Výkon záložného práva (jeho speňaženie) je viazaný na predchádzajúce právoplatné priznanie zabezpečenej pohľadávky súdnym rozhodnutím, čím sa zdôrazňuje akcesorická a zabezpečovacia (nie uspokojovacia) funkcia tohto opatrenia pred rozhodnutím vo veci samej.
 
+**Záložné právo pri žalobe o vrátenie daru.** Pri peňažnom nároku žalobca už v žalobe navrhol zriadiť záložné právo k nehnuteľnostiam. Senát odkázal na podmienku výkonu podľa ods. 3. Opatrenie zabezpečovalo budúce uspokojenie pohľadávky, o ktorej mal súd ešte len rozhodnúť (body 1 až 3 a 12 až 13).
+
+*Najvyšší súd SR, uznesenie zo dňa 29. 11. 2017, [8Cdo/176/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141858), ECLI:SK:NSSR:2017:1516201741.1.*
+
+**Zabezpečenie pôžičky počas sporu.** V konaní o zaplatenie 23 444,56 eura s príslušenstvom veriteľ dodatočne navrhol zriadiť záložné právo na nehnuteľnostiach. Podľa senátu väzba výkonu záložného práva na priznanie pohľadávky vysvetľovala, prečo samotné opatrenie nevyriešilo spor o zaplatenie (body 1 až 3 a 10 až 12).
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2018, [8Cdo/11/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=140286), ECLI:SK:NSSR:2018:7215205849.1.*
+
 ### § 344 — Primerané použitie ustanovení o neodkladnom opatrení
 
 > **§ 344**
 >
 > *Ustanovenia o neodkladnom opatrení sa použijú primerane aj na zabezpečovacie opatrenie.*
+
+<a name="judex-344"></a>
+
+**Judikatúra k § 344**
+
+**Prvá možnosť obrany pri zabezpečovacom opatrení**
+
+Sťažovateľka dostala návrh spolu s uznesením o nariadení zabezpečovacieho opatrenia. V odvolaní predložila listiny, podľa ktorých niektoré záložné práva už zanikli, hoci boli na listoch vlastníctva ešte evidované. Ústavný súd zrušil uznesenie krajského súdu, ktorý odmietol preskúmať obranu iba s odkazom na čas rozhodujúci podľa § 329 ods. 2. Rozhodujúci je stav v čase vydania uznesenia súdu prvej inštancie, ktorý môžu objasniť aj listiny predložené až v odvolaní.
+
+*ÚS SR, II. ÚS 202/2018-40 z 6. 9. 2018, odôvodnenie k § 344 a § 329 ods. 2.*
 
 **Výklad:**
 

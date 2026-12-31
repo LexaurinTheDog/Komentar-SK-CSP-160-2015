@@ -62,6 +62,10 @@ Odsek 3 priznáva strane a jej zástupcovi právo vyhotoviť si vlastný zvukov�
 
 ---
 
+**Žiadosť o videokonferenciu podľa skoršej úpravy.** Krajský súd pri žiadosti posudzovanej podľa § 116 ods. 6 OSP poukázal aj na § 175 ods. 2 CSP. Zamietnutie žiadosti nepovažoval za procesnú vadu. Zohľadnil priame dopravné spojenia, prispôsobenie času pojednávania a skutočnú účasť žalobkyne na viacerých pojednávaniach vrátane jej výsluchu (bod 23).
+
+*Krajský súd v Žiline, rozsudok zo dňa 27. 9. 2017, [7Co/185/2017](https://obcan.justice.sk/content/public/item/7b38060c-1c63-4071-b765-7a8c62dfed9a), ECLI:SK:KSZA:2017:5113230533.3.*
+
 ### § 176 — Verejnosť pojednávania
 
 > **§ 176**
@@ -155,6 +159,10 @@ Ustanovenie upravuje úvodný procesný úkon pojednávania — po vyvolaní vec
 
 ---
 
+**Pojednávanie po neúspešnej žiadosti o odročenie.** Žalovaná prevzala predvolanie aj s poučením. Napriek tomu v žiadosti neuviedla telefón ani elektronickú adresu a súdu sa kontakt nepodarilo zistiť. Po samostatnom posúdení významu a včasnosti dôvodov žiadosti súd 8. februára 2017 pojednával v jej neprítomnosti (body 95 až 98).
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
 ### § 181 — Prednesy strán na pojednávaní
 
 > **§ 181**
@@ -192,6 +200,18 @@ Odsek 5 upravuje dôsledky odročenia pojednávania v dôsledku postupu podľa o
 - *NS SR* [5Obdo/28/2024](https://obcan.justice.sk/content/public/item/b846db54-eb68-4011-9e00-00a8c0e7c8a9) — 27. 1. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-28-2024.md)
   > „Princíp právnej istoty znamená, že strany môžu predvídať obsah súdneho rozhodnutia v konkrétnej právnej veci. O nečakané (prekvapivé) rozhodnutie odvolacieho súdu ide vtedy, ak sa odvolací súd v rozhodujúcich okolnostiach odklonil od rozhodnutia súdu prvej inštancie alebo ak odvolací súd založí svoje rozhodnutie vo veci na iných právnych záveroch ako súd prvej inštancie, za súčasného naplnenia tej okolnosti, že proti týmto iným právnym záverom odvolacieho súdu nemá strana sporu možnosť vyjadrovať sa, právo argumentovať, prípadne predkladať nové dôkazy, ktoré sa z hľadiska právnych záverov súdu prvej inštancie nejavili ako významné. V danej súvislosti je teda zrejmé, že prípadné porušenie ustanovenia § 181 ods. 2 CSP nemôže mať za následok prekvapivé rozhodnutie v zmysle vyššie uvedeného.“
 
+**Odlišný konečný záver.** Podľa Ústavného súdu sa dovolací súd zaoberal aj zmenou predbežného hodnotenia sporu. Prvé vyjadrenie vychádzalo z dovtedajších zistení. Konečný záver okresný súd vysvetlil výsledkami dokazovania a argumentáciou strán, čím odpadol základ výhrady o nevysvetlenej zmene názoru (bod 24).
+
+*Ústavný súd SR, uznesenie zo dňa 17. 8. 2022, [I. ÚS 444/2022](https://www.ustavnysud.sk/docDownload/718637bc-3681-44d1-b012-7e23706c3dbf).*
+
+**Kedy bola vytknutá absencia predbežného posúdenia.** Najvyšší súd v bode 34 nenašiel túto námietku v odvolaní, hoci žalovaný ju mohol predniesť skôr. Odvolaciemu súdu preto nevytkol, že sa ňou nezaoberal. Na nové skutkové tvrdenia v dovolaní neprihliadol.
+
+*Najvyšší súd SR, uznesenie zo dňa 29. 10. 2020, [4Obdo/92/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125158), ECLI:SK:NSSR:2020:8117211578.1.*
+
+**Predvídateľnosť konania a aktivita strán.** Žalobca tvrdil, že po predbežnom právnom posúdení mohol návrh spresniť. Podľa krajského súdu má postup podľa ods. 2 usmerniť aktivitu strán k sporným skutočnostiam. Samotné opomenutie tohto postupu podľa súdu ešte nevylúčilo možnosť prednášať tvrdenia a navrhovať dôkazy (body 13.1 a 13.2).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 30. 3. 2022, [15Co/222/2019](https://obcan.justice.sk/content/public/item/77148e03-86e6-4d41-9c37-56029bb59917), ECLI:SK:KSBA:2022:1116220762.3.*
+
 ### § 182 — Záverečné reči a skončenie dokazovania
 
 > **§ 182**
@@ -205,6 +225,10 @@ Ustanovenie upravuje záverečnú fázu pojednávania, ak k jeho odročeniu ned�
 Ak súd po vyjadrení strán nepovažuje za potrebné vykonať ďalšie dôkazy, vyhlási uznesením dokazovanie za skončené. Toto uznesenie predstavuje formálny medzník oddeľujúci fázu dokazovania od fázy rozhodovania vo veci.
 
 ---
+
+**Poradie procesných úkonov.** Pred odročením na vyhlásenie rozsudku súd nevyzval strany na záverečné reči. Na ďalšom pojednávaní ukončil dokazovanie a vyhlásil rozsudok bez tejto možnosti. Odvolací súd uznal námietku podľa § 365 ods. 1 písm. b) za dôvodnú (body 10 a 11).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 8. 8. 2018, [5Co/80/2018](https://obcan.justice.sk/content/public/item/876009c6-ca2c-4e76-9ed9-086aa64b0b91), ECLI:SK:KSTN:2018:3716201455.4.*
 
 ### § 183 — Dôvody odročenia pojednávania
 
@@ -236,6 +260,10 @@ Odsek 3 ukladá strane navrhujúcej odročenie povinnosť oznámiť dôvod bezod
 Odsek 4 upravuje procesný postup, ak súd dospeje k záveru, že uvedený dôvod nie je dôležitý — bezodkladne o tom upovedomí navrhujúcu stranu. Súčasne ukladá strane navrhujúcej odročenie povinnosť uviesť telefónne číslo alebo elektronickú adresu na účely rýchleho upovedomenia o rozhodnutí súdu o návrhu — ide o technické pravidlo reflektujúce potrebu rýchlej komunikácie tesne pred termínom pojednávania.
 
 ---
+
+**Včasnosť a preukázanie prekážky.** Konanie o právnej pomoci sa právoplatne skončilo 7. decembra 2016. Žiadosť o odročenie pre opätovné podanie žiadosti o pomoc prišla až 6. februára 2017 pred termínom 8. februára. Pri tvrdenom zhoršení zdravotného stavu strana neuviedla, kedy nastalo, ani nedoložila, že účasť by vážne ohrozila jej zdravie. Súd dôvody nepovažoval za dostatočné (body 96 a 98).
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
 
 ### § 184 — Rozhodnutie o odročení pojednávania
 

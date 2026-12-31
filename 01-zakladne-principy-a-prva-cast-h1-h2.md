@@ -65,6 +65,10 @@ Odsek 2 stanovuje hranicu medzi jazykovým a teleologickým výkladom: kde je te
   > „Navyše je potrebné poznamenať, že samotná dôvodová správa má na účely výkladu prijatých právnych noriem len podporný charakter (II. ÚS 81/2018), pričom práve právna norma je odrazom zámeru, resp. prostriedkom na jeho dosiahnutie.“
   *Poznámka:* Rozhodnutie sa týka výkladu prechodného ustanovenia § 471c CSP (reforma súdnej mapy); výkladové pravidlá čl. 3 sú tu aplikované.
 
+**Účelový výklad pri správnom súdnom prieskume.** Najvyšší súd použil čl. 3 v spojení s § 5 ods. 1 SSP ako rámec na posúdenie stretu záujmu na správnom zistení skutkového stavu s ochranou práv dotknutých pri získaní dôkazu. Od tejto úvahy odlíšil nezákonné vykonanie dôkazu súdom. V konkrétnom prípade vyhodnotil zaistenie tovaru ako zákonné.
+
+*NS SR, rozsudok zo dňa 11. 6. 2019, [6Asan/17/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=130703), ECLI:SK:NSSR:2019:8016200834.1.*
+
 ### Čl. 4
 
 > **Čl. 4**
@@ -86,6 +90,14 @@ Ide o výslovné priznanie tvorivej (dotváracej) úlohy súdu pri výklade proc
 - *NSS SR* [7Ssk/64/2025](https://www.nssud.sk/rozhodovacia-cinnost/) — 25. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-64-2025.md)
   > „Na záver kasačný súd konštatuje, že nie je dôvodná ani sťažnostná námietka, že správny súd mal (resp. že kasačný súd má) pristúpiť k aplikovaniu analógie legis či analógie iuris podľa čl. 4 ods. 2 CSP. Ako správne žalobca uviedol, aplikácia tohto článku je možná, len ak na riešenie konkrétnej životnej situácie zákonodarca nedáva žiaden návod a vtedy musí sudca právo „dotvoriť“.“
 
+**Trovy štátu a medzera v úprave.** V bode 1.2 Najvyšší súd reprodukuje úvahu okresného súdu o analógii podľa odseku 1 v spojení s § 259 a § 255 ods. 2. Vlastné východisko v bode 14.1 postavil na odseku 2 spolu s § 253 ods. 1, § 255 ods. 1 a § 470 ods. 2. Išlo o zachovanie nároku štátu na náhradu výdavkov, ktorý vznikol už za účinnosti OSP.
+
+*NS SR, uznesenie zo dňa 20. 2. 2025, [2Cdo/50/2024](https://obcan.justice.sk/content/public/item/af7f5390-74ee-463b-9594-a0b3215830c7), ECLI:SK:NSSR:2025:2106217085.3.*
+
+**Trovy už vynaložené štátom.** Krajský súd v bode 12 poukázal na chýbajúcu úpravu náhrady výdavkov vzniknutých za účinnosti OSP. Pri použití odseku 2 odôvodnil, prečo priznal štátu nárok na náhradu reálne vynaložených trov. Ich výšku ponechal na ďalšie rozhodnutie.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 11. 4. 2019, [24Cb/183/1995](https://obcan.justice.sk/content/public/item/238a69c4-bcec-4545-b062-6a15c8e27592), ECLI:SK:KSBA:2019:1095899842.39.*
+
 ### Čl. 5
 
 > **Čl. 5**
@@ -97,6 +109,14 @@ Ide o výslovné priznanie tvorivej (dotváracej) úlohy súdu pri výklade proc
 Čl. 5 zavádza zákaz zneužitia procesného práva ako všeobecný princíp CSP. Kritériom nie je akékoľvek zneužitie, ale zneužitie „zjavné" — teda také, ktoré je z okolností prípadu bez ďalšieho rozpoznateľné, čo má zabrániť tomu, aby sa ustanovenie stalo nástrojom pre ľubovoľné obmedzovanie procesných práv strán. Sankcia (odmietnutie úkonu, prípadne iné sankčné opatrenie) je viazaná na rozsah výslovne ustanovený zákonom — čl. 5 sám osebe nezakladá samostatnú sankčnú právomoc súdu, ale je interpretačným a legitimizačným základom pre konkrétne sankčné ustanovenia v ďalších častiach zákona.
 
 Ustanovenie výslovne postihuje tri typové situácie: zneužitie práva ako také, svojvoľné a bezúspešné uplatňovanie alebo bránenie práva, a spôsobovanie nedôvodných prieťahov v konaní — čo úzko súvisí s princípom hospodárnosti a rýchlosti konania vyjadreným ďalej v čl. 17.
+
+**Opakovaná žiadosť o odročenie.** Súd už štyrikrát odročil pojednávanie v súvislosti so žiadosťou o právnu pomoc. Konanie pred centrom sa skončilo pre nedoplnenie podkladov ani po predĺžení lehoty. Za zjavné zneužitie práva súd považoval opätovnú žiadosť o odročenie z toho istého dôvodu tesne pred ďalším termínom. Zdravotnú prekážku posudzoval osobitne (body 97 a 98).
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
+**Návrh opatrovníka na výsluch zastúpenej osoby.** Súd zistil, že zdravotný stav žalobcu výsluch neumožňoval. Opatrovník tento stav poznal zo spoločnej domácnosti a sprevádzania na vyšetrenia. Práve s týmito zisteniami súd spojil záver o zneužití práva a prieťahoch pri požadovanom výsluchu (bod 23).
+
+*Okresný súd Revúca, rozsudok zo dňa 12. 10. 2018, [4C/183/2016](https://obcan.justice.sk/content/public/item/47384008-59f1-4711-9ed7-c5aaefb74cba), ECLI:SK:OSRA:2018:6816205994.17.*
 
 ### Čl. 6
 
@@ -342,6 +362,14 @@ Rozlíšenie medzi „spormi" a „inými súkromnoprávnymi vecami" naznačuje 
   > „Vyriešenie otázky, či vec patrí do právomoci súdu v zmysle § 3 a § 4 Civilného sporového poriadku spočíva v ustálení právneho vzťahu, z ktorého žalobca vyvodzuje žalobou uplatnený nárok (predmet súdneho konania). Žalobca je preto povinný svoj nárok v zmysle § 132 ods. 1 CSP skutkovo vymedziť.“
   >
   > „Pokiaľ žalobca aj po výzve zotrvá na žalobe o náhradu škody voči žalovanej Slovenskej republike, za ktorú koná Ministerstvo vnútra Slovenskej republiky, s poukazom na zákon č. 514/2003 Z. z., ide o súkromnoprávny spor t. j. spor medzi dvoma navzájom rovnocennými nepodriadenými subjektmi, ktorý podľa § 3 CSP spadá do právomoci súdov. Bude tak splnená procesná podmienka právomoci súdu pre konanie a rozhodnutie o veci.“
+
+**Povaha nároku štátu v adhéznom konaní.** Súd odlíšil administratívne nároky, o ktorých rozhoduje správny orgán priamo vykonateľným rozhodnutím, od nárokov zo zmluvy o príspevku po schválení žiadosti. K súkromnoprávnym zaradil aj nároky súvisiace s odstúpením a vrátením plnenia. Právomoc civilného súdu umožňovala nárok uplatniť v trestnom konaní, hoci dôkazy na jeho priznanie nestačili.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
+**Civilná ochrana v odôvodnení trestného uznesenia.** Pri hodnotení nevyhnutnosti trestného zásahu do predvolebného prejavu krajský súd poukázal na právomoc súdov prejednať súkromnoprávny spor o ochranu dotknutých osôb. Rozhodoval o sťažnosti proti zastaveniu trestného stíhania. O dôvodnosti civilného nároku nerozhodoval.
+
+*Krajský súd Bratislava, uznesenie zo dňa 6. 6. 2018, [1To/47/2018](https://obcan.justice.sk/content/public/item/58310413-da71-4b96-869f-00d83236a6f3), ECLI:SK:KSBA:2018:1117010667.1.*
 
 ### § 4
 

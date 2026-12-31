@@ -1,8 +1,8 @@
 # Judikatúra citovaná v komentári (CSP-160-2015)
 
-Tento priečinok obsahuje rozhodnutia citované v komentári — 142 rozhodnutí, 157 citácií pri 90 z 496 komentovaných ustanovení.
+Pôvodný výber obsahuje rozhodnutia citované v komentári — 142 rozhodnutí, 157 citácií pri 90 z 496 komentovaných ustanovení.
 
-**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+**Metóda pôvodného výberu:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
 
 | Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
 |---|---|---|---|---|---|
@@ -124,7 +124,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 142 rozhodnutí
 | NS SR | [7Cdo/86/2023](NS-SR-7Cdo-86-2023.md) | 26. 9. 2023 | uznesenie | § 290 | [NS-SR-7Cdo-86-2023.md](NS-SR-7Cdo-86-2023.md) |
 | NS SR | [7CdoPr/12/2023](NS-SR-7CdoPr-12-2023.md) | 31. 10. 2023 | uznesenie | § 145 | [NS-SR-7CdoPr-12-2023.md](NS-SR-7CdoPr-12-2023.md) |
 | NS SR | [7Nds/1/2021](NS-SR-7Nds-1-2021.md) | 26. 5. 2021 | uznesenie | § 36 | [NS-SR-7Nds-1-2021.md](NS-SR-7Nds-1-2021.md) |
-| NS SR | [8Cdo/152/2018](NS-SR-8Cdo-152-2018.md) | 29. 1. 2019 | rozsudok | § 438; § 455 | [NS-SR-8Cdo-152-2018.md](NS-SR-8Cdo-152-2018.md) |
+| NS SR | [8Cdo/152/2018](NS-SR-8Cdo-152-2018.md) | 29. 1. 2019 | uznesenie | § 438; § 455 | [NS-SR-8Cdo-152-2018.md](NS-SR-8Cdo-152-2018.md) |
 | NS SR | [8Cdo/165/2025](NS-SR-8Cdo-165-2025.md) | 31. 3. 2026 | uznesenie | § 447; § 357 | [NS-SR-8Cdo-165-2025.md](NS-SR-8Cdo-165-2025.md) |
 | NS SR | [8Cdo/182/2024](NS-SR-8Cdo-182-2024.md) | 31. 3. 2025 | uznesenie | § 191; § 185 | [NS-SR-8Cdo-182-2024.md](NS-SR-8Cdo-182-2024.md) |
 | NS SR | [8Cdo/22/2024](NS-SR-8Cdo-22-2024.md) | 31. 3. 2025 | uznesenie | § 191 | [NS-SR-8Cdo-22-2024.md](NS-SR-8Cdo-22-2024.md) |
@@ -133,10 +133,10 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 142 rozhodnutí
 | NS SR | [8Cdo/77/2025](NS-SR-8Cdo-77-2025.md) | 30. 6. 2026 | uznesenie | § 447 | [NS-SR-8Cdo-77-2025.md](NS-SR-8Cdo-77-2025.md) |
 | NS SR | [8CdoPr/3/2025](NS-SR-8CdoPr-3-2025.md) | 30. 9. 2025 | uznesenie | § 166 | [NS-SR-8CdoPr-3-2025.md](NS-SR-8CdoPr-3-2025.md) |
 | NS SR | [9Cdo/11/2024](NS-SR-9Cdo-11-2024.md) | 29. 4. 2025 | uznesenie | Čl. 4 | [NS-SR-9Cdo-11-2024.md](NS-SR-9Cdo-11-2024.md) |
-| NS SR | [9Cdo/135/2022](NS-SR-9Cdo-135-2022.md) | 26. 7. 2023 | uznesenie | § 298 | [NS-SR-9Cdo-135-2022.md](NS-SR-9Cdo-135-2022.md) |
+| NS SR | [9Cdo/135/2022](NS-SR-9Cdo-135-2022.md) | 26. 7. 2023 | uznesenie **zrušené nálezom I. ÚS 61/2024** | § 298 | [NS-SR-9Cdo-135-2022.md](NS-SR-9Cdo-135-2022.md) |
 | NS SR | [9Cdo/136/2023](NS-SR-9Cdo-136-2023.md) | 30. 9. 2025 | uznesenie | § 228; § 230 | [NS-SR-9Cdo-136-2023.md](NS-SR-9Cdo-136-2023.md) |
 | NS SR | [9Cdo/166/2020](NS-SR-9Cdo-166-2020.md) | 30. 6. 2022 | uznesenie | § 316 | [NS-SR-9Cdo-166-2020.md](NS-SR-9Cdo-166-2020.md) |
-| NS SR | [9Cdo/218/2020](NS-SR-9Cdo-218-2020.md) | 28. 7. 2021 | rozsudok | § 427 | [NS-SR-9Cdo-218-2020.md](NS-SR-9Cdo-218-2020.md) |
+| NS SR | [9Cdo/218/2020](NS-SR-9Cdo-218-2020.md) | 28. 7. 2021 | uznesenie | § 427 | [NS-SR-9Cdo-218-2020.md](NS-SR-9Cdo-218-2020.md) |
 | NS SR | [9Cdo/77/2023](NS-SR-9Cdo-77-2023.md) | 25. 9. 2024 | uznesenie | § 256 | [NS-SR-9Cdo-77-2023.md](NS-SR-9Cdo-77-2023.md) |
 | NS SR | [9Cdo/89/2024](NS-SR-9Cdo-89-2024.md) | 28. 5. 2025 | uznesenie | § 151 | [NS-SR-9Cdo-89-2024.md](NS-SR-9Cdo-89-2024.md) |
 | NS SR | [9CdoPr/3/2025](NS-SR-9CdoPr-3-2025.md) | 30. 9. 2025 | uznesenie | § 212 | [NS-SR-9CdoPr-3-2025.md](NS-SR-9CdoPr-3-2025.md) |
@@ -204,6 +204,36 @@ Výber citácií z odôvodnení. Pri použití rozhodnutia treba overiť rozhodn
 | [§ 390](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-us-cf34e052-e610-4fac-be2e-d15ef18833bc) | [I. ÚS 211/2023](US-SR-2024-1.US.211.2023.1.md) | 2024-11-20 | [bod 40, s. 9](https://www.ustavnysud.sk/docDownload/cf34e052-e610-4fac-be2e-d15ef18833bc#page=9) |
 | [§ 420](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-us-f215c932-064e-459a-8610-764021b60576) | [III. ÚS 643/2025](US-SR-2025-3.US.643.2025.1.md) | 2025-11-05 | [bod 18, s. 5](https://www.ustavnysud.sk/docDownload/f215c932-064e-459a-8610-764021b60576#page=5) |
 
-**Ustanovenia bez judikatúry z miestnych zdrojov (42):** § 35, § 50, § 54, § 74, § 94, § 96, § 103, § 120, § 276a, § 293, § 294, § 297, § 299, § 300, § 308, § 309, § 311, § 312, § 314, § 315, § 318, § 321, § 323a, § 323b, § 323c, § 323d, § 323e, § 323f, § 323g, § 323h, § 323i, § 323j, § 423, § 430, § 443, § 448, § 450, § 451, § 467, § 469, § 471b, § 471d
+**Ustanovenia bez judikatúry v pôvodnom výbere (42):** § 35, § 50, § 54, § 74, § 94, § 96, § 103, § 120, § 276a, § 293, § 294, § 297, § 299, § 300, § 308, § 309, § 311, § 312, § 314, § 315, § 318, § 321, § 323a, § 323b, § 323c, § 323d, § 323e, § 323f, § 323g, § 323h, § 323i, § 323j, § 423, § 430, § 443, § 448, § 450, § 451, § 467, § 469, § 471b, § 471d
 
 Ďalších 336 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
+
+## Zvolené zastúpenie a preukázanie oprávnenia
+
+- NS SR, [9Cdo/45/2024](NS-SR-9Cdo-45-2024.md), 29. 4. 2025 · [§ 89](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-89-zastupenie-ns) · [§ 92](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-92-zastupenie-ns)
+- ÚS SR, [II. ÚS 196/2025](US-SR-II-US-196-2025.md), 14. 1. 2026 · [§ 92](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-92-zastupenie-us)
+
+## Zastúpenie právnickej osoby pri dovolaní
+
+- NS SR, [3Cdo/194/2018](NS-SR-3Cdo-194-2018.md), 25. 4. 2019 · [§ 89](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-89-dovolatel-3cdo) · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-dovolatel-3cdo)
+- NS SR, [4Oboer/3/2020](NS-SR-4Oboer-3-2020.md), 28. 2. 2020 · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-dovolatel-4oboer) · [§ 447](../17b-stvrta-cast-tretia-stvrta-hlava-dovolanie-b.md#jud-sk-447-dovolatel-4oboer)
+
+## Plnomocenstvo a elektronické podanie
+
+- ÚS SR, [III. ÚS 321/2020](US-SR-III-US-321-2020.md), 9. marca 2021 · [§ 92](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-92-us-15185) · [§ 125](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-125-us-15185) · [§ 161](../07-druha-cast-prva-druha-hlava.md#jud-sk-161-us-15185)
+- ÚS SR, [II. ÚS 418/2025](US-SR-II-US-418-2025.md), 26. augusta 2025 · [§ 92](../04-prva-cast-piata-hlava-strany-zastupenie.md#jud-sk-92-us-4919)
+
+## Elektronické podanie a zastúpenie
+
+- ÚS SR, [III. ÚS 269/2022](US-SR-III-US-269-2022.md), 12.01.2023 · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-podpis-c9010)
+- ÚS SR, [PLz. ÚS 3/2025](US-SR-PLz-US-3-2025.md), 23.06.2025 · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-podpis-c4353)
+- ÚS SR, [III. ÚS 445/2024](US-SR-III-US-445-2024.md), 19.08.2025 · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-podpis-c4820)
+
+## Autorizácia odvolania a odporu
+
+- NS SR, [1Cdo/70/2023](NS-SR-1Cdo-70-2023.md), 30. 4. 2025 · [§ 125](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-125-zastupenie-4490358)
+- NS SR, [1Cdo/70/2023](NS-SR-1Cdo-70-2023.md), 30. 4. 2025 · [§ 386](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-386-zastupenie-4490358)
+- NS SR, [2Cdo/108/2024](NS-SR-2Cdo-108-2024.md), 30. 9. 2025 · [§ 125](../06-prva-cast-osma-hlava-ukony-stran.md#jud-sk-125-zastupenie-4556205)
+- NS SR, [2Cdo/108/2024](NS-SR-2Cdo-108-2024.md), 30. 9. 2025 · [§ 386](../15b-stvrta-cast-prva-hlava-odvolanie-b.md#jud-sk-386-zastupenie-4556205)
+- NS SR, [1Cdo/102/2024](NS-SR-1Cdo-102-2024.md), 28. 10. 2025 · [§ 420](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-420-zastupenie-4569055)
+- NS SR, [1Cdo/102/2024](NS-SR-1Cdo-102-2024.md), 28. 10. 2025 · [§ 429](../17a-stvrta-cast-tretia-hlava-dovolanie-a.md#jud-sk-429-zastupenie-4569055)

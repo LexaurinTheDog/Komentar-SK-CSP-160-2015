@@ -33,6 +33,46 @@ Odsek 3 dopĺňa okruh dôkazov, ktoré súd môže vykonať z úradnej povinnos
 - *NS SR* [5Cdo/118/2023](https://obcan.justice.sk/content/public/item/b8778838-44b2-4213-89b7-5ccfc3048071) — 27. 6. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-118-2023.md)
   > „Dokazovanie je časť civilného súdneho konania, v rámci ktorej si súd vytvára poznatky potrebné na rozhodnutie vo veci. Právomoc konať o veci, ktorej sa návrh týka, v sebe obsahuje právomoc posúdiť, či a aké dôkazy na zistenie skutkového stavu sú potrebné a akým spôsobom sa zabezpečí dôkaz na jeho vykonanie (I. ÚS 52/03). … Posúdenie návrhov na vykonanie dokazovania a rozhodnutie, ktoré z nich budú v rámci dokazovania vykonané, je vždy vecou súdu (viď § 185 ods. 1 CSP), a nie strán sporu.“
 
+**Dôkazná iniciatíva pri peňažnom nároku.** Krajský súd v bodoch 32 a 33 posudzoval, aké dôkazy žalobkyňa navrhla na preukázanie následkov zverejnenia. Za významné považoval, že mohla navrhnúť výsluch osoby, ktorej reakciu na zverejnenie opisoval iný svedok.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
+
+**Dva rozdielne dôvody na odmietnutie doplnenia posudkov.** Znalec na pojednávaní zodpovedal písomné pripomienky k oceneniu. Požiadavka na ďalší variant deľby podľa doterajšieho užívania stratila význam po zistení, že dom sa deliť nebude. V bodoch 90 a 93 až 94 súd vysvetlil nadbytočnosť každého z návrhov osobitne.
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
+
+**Nevykonanie všetkých navrhnutých dôkazov.** V bodoch 24 až 26 najvyšší súd reagoval najmä na námietku, že súd nevypočul žalovaného. Výber dôkazov z návrhov strán priradil súdu, pričom výslovne prepojil skoršiu úpravu s ods. 1. Samotné nevykonanie všetkých návrhov v posudzovanej veci nepovažoval za odňatie možnosti konať pred súdom.
+
+*NS SR, rozsudok zo dňa 25. 10. 2018, [7Cdo/65/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134802), ECLI:SK:NSSR:2018:8409200430.1.*
+
+**Výber dôkazov a možnosť strany navrhovať ich vykonanie.** Najvyšší súd v bodoch 46 a 47 rozlíšil odňatie možnosti navrhnúť dôkaz od odôvodneného výberu dôkazov súdom. V posudzovanom prípade súd prvej inštancie vysvetlil, prečo nevyhovel návrhom na znalecké dokazovanie a výsluch svedka. Nevykonanie všetkých návrhov preto nepreukazovalo namietané porušenie práva na spravodlivý proces.
+
+*NS SR, rozsudok zo dňa 27. 3. 2019, [4Obo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=85074), ECLI:SK:NSSR:2019:6013201783.1.*
+
+**Rozsudok z inej veci bez dôkazného návrhu.** Ústavný súd zdôraznil potrebu oboznámiť strany s použitím rozsudku známeho z úradnej činnosti a umožniť im vyjadrenie. V tejto veci mali obe strany trestný rozsudok a na pojednávaní sa naň odvolávali. Zamietnutie nároku navyše spočívalo aj v nedostatkoch navrhovanej opravy, preto námietka neviedla k zásahu ústavného súdu (body 53 až 59).
+
+*Ústavný súd SR, uznesenie zo dňa 7. 5. 2026, [I. ÚS 282/2026](https://www.ustavnysud.sk/docDownload/4e7b252e-27d0-4a0c-b2c3-804bf800de79).*
+
+**Výsluch k právnej otázke.** Okresný súd v bode 41 vysvetlil, že výpoveď svedkov nemohla ovplyvniť právne posúdenie platnosti uznesenia valného zhromaždenia. Zohľadnil tiež, že žalovaný mohol výsluch navrhnúť už v písomnom vyjadrení.
+
+*Okresný súd Považská Bystrica, rozsudok zo dňa 20. 6. 2018, [8Cb/47/2017](https://obcan.justice.sk/content/public/item/6e905607-132d-43b7-92a8-96918d84383a), ECLI:SK:OSPB:2018:3717208816.5.*
+
+**Nevyžiadanie rozhodnutí inšpekcie.** V bode 45 súd vysvetlil, prečo nevyžiadal navrhnuté rozhodnutia Slovenskej obchodnej inšpekcie. Podľa jeho posúdenia by neurčovali výsledok konkrétneho sporu o úver a ostatné dôkazy už postačovali na zistenie skutkového stavu.
+
+*Okresný súd Bratislava II, rozsudok zo dňa 26. 7. 2018, [58Csp/112/2017](https://obcan.justice.sk/content/public/item/2cbe5be7-f35b-48e4-8824-72520a04bfcc), ECLI:SK:OSBA2:2018:1217217109.4.*
+
+**Samostatné dokazovanie o vzájomnom nároku.** Žalovaný žiadal vrátiť už zaplatenú sumu. Podľa krajského súdu mal preukázať, že pôvodné plnenie vôbec alebo v požadovanej výške nemalo hmotnoprávny základ. Zrušenie pôvodného rozsudku túto otázku samo nevyriešilo (body 20.2 a 20.3).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 31. 3. 2025, [3Cob/166/2023](https://obcan.justice.sk/content/public/item/21958895-c1b8-426f-bce4-963bf0bcd87f), ECLI:SK:KSKE:2025:8812214013.5.*
+
+**Nevykonanie navrhnutých výsluchov.** Okresný súd vysvetlil, prečo by výsluchy nezmenili výsledok ani pri jednotlivých alternatívach právneho posúdenia. Podľa súdu nemohli zvrátiť záver o neplatnosti zmluvy o pôžičke, doplniť chýbajúce náležitosti uznania dlhu ani ovplyvniť plynutie premlčacej doby (bod 17).
+
+*Okresný súd Komárno, rozsudok zo dňa 9. 11. 2017, [16C/10/2017](https://obcan.justice.sk/content/public/item/d278a824-c8a9-4668-b9cc-6c35c0787f26), ECLI:SK:OSKN:2017:4217201992.5.*
+
+**Čo by dokazovanie mohlo zmeniť.** Ak ani tvrdenia v spojení so zrozumiteľným návrhom neumožňujú priznať požadovanú ochranu, krajský súd nepovažoval dokazovanie za potrebné. V tomto spore navyše pri chýbajúcich tvrdeniach nebolo zrejmé, ktorú spornú skutočnosť by mal súd dokazovať (body 11.2 a 27).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 30. 3. 2022, [15Co/222/2019](https://obcan.justice.sk/content/public/item/77148e03-86e6-4d41-9c37-56029bb59917), ECLI:SK:KSBA:2022:1116220762.3.*
+
 ### § 186 — Skutočnosti, ktoré sa nedokazujú
 
 > **§ 186**
@@ -46,6 +86,10 @@ Odsek 3 dopĺňa okruh dôkazov, ktoré súd môže vykonať z úradnej povinnos
 Ustanovenie vymedzuje okruh skutočností, ktoré nie sú predmetom dokazovania, hoci by ich inak bolo možné dokazovať. Prvú skupinu tvoria notoriety — skutočnosti všeobecne známe (napríklad historické udalosti, prírodné javy) alebo známe súdu z jeho vlastnej úradnej činnosti (napríklad obsah spisu z iného konania vedeného tým istým súdom). Druhú skupinu tvorí právo samo — právne predpisy riadne publikované v Zbierke zákonov a záväzné akty práva Európskej únie publikované v príslušnom úradnom vestníku sa nedokazujú, pretože platí zásada iura novit curia (súd pozná právo) a súd si ich existenciu a obsah zisťuje sám.
 
 Odsek 2 upravuje osobitný režim zhodných skutkových tvrdení strán. Ak sa strany zhodnú na skutkovom stave (výslovne alebo nesporením), súd z takýchto zhodných tvrdení vychádza bez toho, aby ich musel dokazovať, pokiaľ o ich pravdivosti neexistuje dôvodná pochybnosť. Ide o prejav prejednacej zásady a zásady hospodárnosti konania — netreba dokazovať to, na čom sa strany zhodli. Zákon však súčasne bráni účelovým zmenám takto dohodnutých skutkových tvrdení v priebehu konania: na dodatočnú zmenu zhodného tvrdenia súd neprihliada, čím sa chráni stabilita procesnej pozície a predchádza sa zneužívaniu procesnej taktiky.
+
+**Rozsah zhody o stavbách.** O zrubovom domčeku strany zhodne tvrdili, že im spoločne nepatrí. Pri dvoch garážach sa zhodovali v ich existencii, no spor o vlastníctvo si vyžiadal ďalšie dokazovanie. Zhodné tvrdenia o neochote hradiť stavebné úpravy zas ovplyvnili posúdenie deliteľnosti domu (body 60, 76 až 80 a 83).
+
+*Okresný súd Trnava, rozsudok zo dňa 8. 2. 2017, [10C/75/2006](https://obcan.justice.sk/content/public/item/0cbc6de8-c1f1-447f-b509-d06a0a88b542), ECLI:SK:OSTT:2017:2106217085.34.*
 
 ### § 187 — Dôkazné prostriedky
 
@@ -122,6 +166,46 @@ Odsek 2 vyjadruje zásadu, že v civilnom procese v zásade neexistujú dôkazy 
 - *NS SR* [8Cdo/182/2024](https://obcan.justice.sk/content/public/item/87bce8dd-c09e-40d4-a325-3ab9d27925c3) — 31. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-182-2024.md)
   > „Pri hodnotení dôkazov je súd viazaný tiež skutkovým stavom veci, a teda nie je prípustný eklektický a neopodstatnený výber dôkazov smerujúci k jednostranným záverom. Zásada voľného hodnotenia dôkazov je totiž limitovaná požiadavkou nadväznosti medzi skutkovými zisteniami súdu získanými v procese dokazovania, úvahami súdu v procese hodnotenia dôkazov a jeho právnymi závermi (I. ÚS 114/2008).“
 
+**Súvislosť medzi výpoveďami.** Pri preskúmaní hodnotenia dôkazov krajský súd v bodoch 10 a 17 spojil výpovede lekárky a vyšetrovateľa s výpoveďou žalobkyne. Od overovania jej zdravotného stavu v sprievode policajta odlíšil obavu z väzby. Obe okolnosti pomohli vysvetliť zásah stíhania do jej súkromia a psychiky.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 24. 2. 2021, [6Co/81/2020](https://obcan.justice.sk/content/public/item/5c26451b-4243-48eb-914a-c9e37b7284ce), ECLI:SK:KSTN:2021:3812217351.1.*
+
+**Časová následnosť a príčinná súvislosť.** Podľa bodu 34 dôkazy nepreukazovali príčinnú súvislosť medzi zverejnením osobných údajov a tvrdenými zdravotnými následkami. Krajský súd zohľadnil, že zdravotné ťažkosti existovali už pred zásahom.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
+
+**Ako súd hodnotil znalecký posudok.** Krajský súd v bodoch 47 a 48 odlíšil posúdenie presvedčivosti dôkazu od vlastného odborného posúdenia vecnej správnosti záverov znalca. Skúmal úplnosť odpovedí, logiku a súlad s ostatnými dôkazmi. Znalec reagoval na výhrady k oceneniu a námietky voči objektívnosti znalcov zostali bez opory.
+
+*Krajský súd v Trnave, rozsudok zo dňa 16. 4. 2018, [23Co/430/2017](https://obcan.justice.sk/content/public/item/6c9eaef2-c4ba-40a9-ad27-d001a3de7ec1), ECLI:SK:KSTT:2018:2106217085.7.*
+
+**Porovnanie vlastných výpočtov s listinami.** Krajský súd akceptoval hodnotenie, pri ktorom súd porovnal tabuľky provízií navzájom aj s predloženými poistnými zmluvami. Konkrétne rozpory v sumách žalobkyňa neodstránila ani v odvolaní (body 121 a 123).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
+
+**Rozporné odpočty elektromera.** V bode 8 okresný súd porovnal ručné zápisy odberateľky so stavmi zaznamenanými pri kontrolách a s údajmi ďalšieho dodávateľa. Ručným zápisom chýbali identifikačné prvky, ktoré by ich spojili s konkrétnymi odpočtami. V spojení s rozdielmi v údajoch to viedlo súd k pochybnostiam o ich hodnovernosti.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
+
+**Hranice hodnotenia skutočností v incidenčnom spore.** Požiadavku prihliadať na všetko, čo vyšlo najavo, súd vztiahol na skutočnosti významné pre predmet konania. Neskoré dôvody popretia po uplynutí prekluzívnej lehoty tento predmet nerozšírili (body 41 a 42).
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 1. 2017, [3Obdo/70/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150087), ECLI:SK:NSSR:2017:3113211371.1.*
+
+**Spor o podklady znaleckého posudku.** Odvolací súd v bodoch 11 a 12 porovnal výhrady žalobcu k podkladom s tým, ako znalkyňa vysvetlila hodinovú cenu. Žalovaná dohodnutú sadzbu nepreukázala a všeobecné námietky žalobcu nevyvrátili výsledok dokazovania. Ide o hodnotenie pri odvolacom prieskume v roku 2016, prvostupňový rozsudok bol vydaný ešte podľa OSP.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 14. 9. 2016, [8Cob/75/2013](https://obcan.justice.sk/content/public/item/07927d14-46c3-431b-89bf-cf6249d4d207), ECLI:SK:KSTN:2016:3108207905.1.*
+
+**Overenie pôvodu listiny.** Strana sa dovolávala listiny označenej ako výkladové stanovisko ministerstva. Okresný súd v bode 44 porovnal listinu s odpoveďami ministerstva predloženými druhou stranou. Pre pochybnosti o pravosti na ňu neprihliadol. Nevyslovil tým, kto listinu vyhotovil.
+
+*Okresný súd Bratislava II, rozsudok zo dňa 26. 7. 2018, [58Csp/112/2017](https://obcan.justice.sk/content/public/item/2cbe5be7-f35b-48e4-8824-72520a04bfcc), ECLI:SK:OSBA2:2018:1217217109.4.*
+
+**Overenie tvrdenia o priebehu pojednávania.** Žalobkyňa tvrdila, že otázku naliehavého právneho záujmu už súd považoval za vyriešenú. Krajský súd porovnal tvrdenie so zvukovým záznamom. Zistil, že sudkyňa upozornila na nepreukázanie záujmu a na dôkazné bremeno žalobkyne (body 12 a 14).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 31. 10. 2018, [15Co/287/2017](https://obcan.justice.sk/content/public/item/86f5a2d3-2ebe-4d20-8257-e350ec547aae), ECLI:SK:KSBA:2018:1614213408.1.*
+
+**Chýbajúci účtovný záznam.** Krajský súd nepovažoval absenciu pohľadávok v účtovníctve za dostatočný dôvod popretia ani pri námietke, že audit vykonával sám veriteľ. Pri hodnotení dôkazov prevzal závery okresného súdu o preukázaní pôžičiek (body 18 až 21).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 3. 2019, [3CoKR/1/2019](https://obcan.justice.sk/content/public/item/f107b120-7b06-4c80-8153-73e71f67bfdd), ECLI:SK:KSPO:2019:8117211578.1.*
+
 ### § 192 — Domnienka
 
 > **§ 192**
@@ -133,6 +217,10 @@ Odsek 2 vyjadruje zásadu, že v civilnom procese v zásade neexistujú dôkazy 
 Ustanovenie upravuje účinky vyvrátiteľnej (zákonnej) domnienky v civilnom procese. Ak zákon pre určitú skutočnosť stanovuje domnienku pripúšťajúcu dôkaz opaku, súd túto skutočnosť považuje za preukázanú bez toho, aby ju bolo potrebné dokazovať, pokiaľ v priebehu konania nevyšiel najavo opak. Ide o typický príklad procesného uľahčenia dôkaznej situácie strany, v ktorej prospech domnienka svedčí — dôkazné bremeno sa touto konštrukciou fakticky prenáša na protistranu, ktorá musí preukázať opak, aby domnienku vyvrátila.
 
 Domnienka teda nenahrádza dokazovanie úplne, ale mení jeho východiskový bod: pokiaľ nie je preukázaný opak, súd vychádza z toho, čo zákon predpokladá, a ak protistrana neunesie dôkazné bremeno smerujúce k vyvráteniu domnienky, súd rozhodne v súlade s domnienkou.
+
+**Čo bolo treba vyvrátiť pri uznaní dlhu.** Podľa bodu 40 mohla obrana smerovať k preukázaniu, že záväzok vôbec nevznikol alebo už pred uznaním zanikol. Chýbajúci záznam v účtovníctve úpadcu v spojení s výhradami k audítorskej činnosti veriteľa súd v tejto veci nepovažoval za dostatočný dôkaz opaku.
+
+*Okresný súd Prešov, rozsudok zo dňa 16. 10. 2018, [2Cbi/10/2017](https://obcan.justice.sk/content/public/item/39a0763b-1df3-4b4b-b238-e8b55669de1a), ECLI:SK:OSPO:2018:8117211578.5.*
 
 ### § 193 — Viazanosť súdu inými rozhodnutiami
 
@@ -154,6 +242,22 @@ Táto väzba slúži právnej istote a jednote právneho poriadku — civilný s
   > „Následkom konania žalovaného teda bol vznik škody, preto ak v trestnom konaní bolo právoplatne rozhodnuté, že žalovaný sa dopustil trestného činu porušovania povinnosti pri správe cudzieho majetku uvedeným konaním, ktorým spôsobil v trestnom rozsudku definovanú škodu, potom záväznosť tohto rozhodnutia pre súdy v civilnom konaní podľa § 193 CSP v zmysle uvádzaného rozhodnutia ústavného súdu a vyloženým ústavne konformným výkladom, znamená aj záväznosť v otázke naplnenia objektívnej stránky skutkovej podstaty predmetného trestného činu, teda existencie protiprávneho konania žalovaného, vzniku škodlivého následku a príčinnej súvislosti medzi nimi.“
   *Poznámka:* Najvyšší súd rozhodoval ako súd odvolací.
 
+**Trestné oznámenie a rozhodnutie o trestnom čine.** V spore o neplatnosť dražby sa na § 193 odvolal odvolací súd v bode 3.5 pri vysvetlení, prečo nepovažoval spáchanie trestného činu za preukázané. Najvyšší súd v bode 26.1 zaradil námietku proti požiadavke právoplatného rozhodnutia súdu medzi otázky právneho posúdenia. V konaní o prípustnosti dovolania podľa § 420 písm. f) túto požiadavku vecne neposúdil.
+
+*NS SR, uznesenie zo dňa 17. 1. 2019, [3Cdo/156/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133031), ECLI:SK:NSSR:2019:1113220699.1.*
+
+**Rozsah väzby na odsudzujúci výrok.** Krajský súd skúmal, ktoré skutočnosti boli podmienkou odsúdenia. Pri vzniku a rozsahu škody poukázal na skutkové vety a znalecké dokazovanie v trestnej veci. Žalovaný sa jej zúčastnil, bol zastúpený a mohol uplatňovať svoje práva. V odvolaní neoznačil opomenutý dôkaz spôsobilý zmeniť zistený stav (body 37 až 42).
+
+*Krajský súd v Prešove, rozsudok zo dňa 23. 2. 2023, [18Co/13/2022](https://obcan.justice.sk/content/public/item/6230eddb-0518-48fe-a234-bf0f9d773e58), ECLI:SK:KSPO:2023:8308206850.2.*
+
+**Oslobodenie spod obžaloby a náhrada škody.** Ústavný súd pri porovnaní skoršieho § 135 ods. 1 OSP s § 193 CSP odlíšil viazanosť výrokom o spáchaní trestného činu a jeho páchateľovi od samostatného zisťovania výšky škody. Oslobodenie správcu spod obžaloby ponechalo otázku jeho občianskoprávnej zodpovednosti otvorenú (bod 33).
+
+*Ústavný súd SR, uznesenie zo dňa 24. 4. 2024, [IV. ÚS 215/2024](https://www.ustavnysud.sk/docDownload/0081fb04-7645-4e48-bb79-e8b438620bf2).*
+
+**Čo už rozhodol Ústavný súd.** Skorší nález sa týkal odlišného vzhľadu elektronickej prihlášky. Podľa krajského súdu sa tým nevyriešila včasnosť doručenia správcovi. Súd preto samostatne vyhodnotil údaje o pohybe správ (body 37 až 39).
+
+*Krajský súd v Prešove, rozsudok zo dňa 28. 7. 2022, [6CoKR/6/2022](https://obcan.justice.sk/content/public/item/3e6c1ce3-c8ee-4357-a62a-40461b9d8e97), ECLI:SK:KSPO:2022:8119204757.2.*
+
 ### § 194 — Prejudicialita
 
 > **§ 194**
@@ -169,6 +273,10 @@ Ustanovenie rieši situáciu, keď posúdenie predbežnej (prejudiciálnej) otá
 Ak už o predmetnej otázke bolo iným príslušným orgánom právoplatne rozhodnuté v čase, keď súd rozhoduje, súd na takéto rozhodnutie prihliadne, teda ho zohľadní ako podklad svojho vlastného posúdenia, a v odôvodnení svojho rozhodnutia sa s ním musí vysporiadať — či už tak, že z neho vychádza, alebo tak, že vysvetlí, prečo od neho odchýlne posúdil vec inak, keďže na rozdiel od § 193 tu nejde o formálnu záväznosť, ale o povinnosť zohľadnenia a odôvodneného vysporiadania sa.
 
 ---
+
+**Hranice skúmania správneho rozhodnutia.** Krajský súd v bode 14 pri konštitutívnom rozhodnutí pozemkového úradu odlíšil právomoc orgánu, právoplatnosť a vykonateľnosť od vecnej správnosti. Preskúmanie správnosti do určovacieho sporu nezahrnul.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 30. 3. 2017, [12Co/206/2014](https://obcan.justice.sk/content/public/item/6c7d6054-48b8-4168-b7b8-a8affdb4697f), ECLI:SK:KSBB:2017:6311206194.1.*
 
 ## Druhý diel — Dôkazné prostriedky
 
@@ -212,6 +320,10 @@ Výsluch svedka je na rozdiel od výsluchu strany štandardným dôkazným prost
 
 Odsek 3 z dôvodov hospodárnosti umožňuje výnimočne nahradiť ústny výsluch písomnou odpoveďou svedka na otázky, pričom aj vtedy zostáva zachovaná povinnosť dostaviť sa (ak by to súd napriek tomu vyžadoval) a musí byť dodržané rovnaké poučenie ako pri ústnom výsluchu. Trovy spojené s písomnou výpoveďou svedka znáša strana, ktorá výsluch navrhla — týmto pravidlom sa zaťaženie nákladov spája s procesnou iniciatívou strany, ktorá dôkaz navrhla.
 
+**Výsluch osoby, ktorá sa mala o strane vyjadriť nepriaznivo.** V bode 32 krajský súd odmietol námietku, že od žalobkyne nebolo možné žiadať označenie tejto osoby za svedka. Poukázal na povinnosti predvolaného svedka aj na poučenie o práve odoprieť výpoveď.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
+
 ### § 197 — Návrh na výsluch svedka
 
 > **§ 197**
@@ -225,6 +337,10 @@ Odsek 3 z dôvodov hospodárnosti umožňuje výnimočne nahradiť ústny výslu
 Ustanovenie uprednostňuje procesne rýchlejší postup, keď strana, ktorá výsluch svedka navrhuje, sama zabezpečí jeho prítomnosť na pojednávaní, pričom o tom vopred upovedomí súd a protistranu — tento postup šetrí čas aj náklady spojené s formálnym predvolávaním. Ak takýto postup nie je možný (napríklad svedok dobrovoľne nepríde), strana požiada súd o predvolanie, pričom návrh musí obsahovať identifikačné údaje svedka a adresu, z ktorej ho možno predvolať, ako aj označenie skutočností, ktoré majú byť jeho výsluchom preukázané — ide o konkretizáciu dôkazného návrhu nevyhnutnú na to, aby súd mohol posúdiť jeho účelnosť podľa § 185.
 
 Ak strane nie je adresa svedka známa, zákon rieši aj túto situáciu — súd svedka predvolá z adresy evidovanej v registri obyvateľov Slovenskej republiky, čím sa zabraňuje tomu, aby návrh na výsluch stroskotal len na neznalosti adresy.
+
+**Návrh na výsluch bez možnosti zabezpečiť účasť.** Krajský súd v bode 32 vysvetlil, že žalobkyňa mohla požiadať súd o predvolanie svedka, ak jeho prítomnosť nedokázala zabezpečiť sama. Ťažkosti so zabezpečením účasti jej preto nebránili výsluch navrhnúť.
+
+*Krajský súd Prešov, rozsudok zo dňa 25. 8. 2020, [13Co/15/2020](https://obcan.justice.sk/content/public/item/7d877791-9914-4530-85e3-4f39f41ef663), ECLI:SK:KSPO:2020:8715212838.3.*
 
 ### § 198 — Predvolanie svedka
 
@@ -326,6 +442,10 @@ Základným spôsobom vykonania dôkazu listinou je jej prečítanie alebo ozná
 
 Zákon však pripúšťa výnimku z tejto zásady pre procesnú hospodárnosť: ak bol odpis listiny strane už v priebehu konania doručený (teda strana mala možnosť sa s jej obsahom vopred oboznámiť) a zároveň listina alebo jej obsah neboli protistranou spochybnené, netreba ju na pojednávaní čítať alebo oznamovať jej obsah — v takomto prípade formálne prečítanie listiny stráca svoj účel, keďže obsah je stranám známy a nesporný.
 
+**Právne stanovisko predložené ako listina.** Krajský súd v bode 35 skúmal účel predloženej listiny. Stanovisko sa týkalo právneho posúdenia sporu a podľa súdu neslúžilo na objasnenie jeho skutkového základu.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 29. 5. 2019, [16Cob/134/2018](https://obcan.justice.sk/content/public/item/5e9f9cec-ec14-4603-941e-a86baf54e035), ECLI:SK:KSTN:2019:3717208816.1.*
+
 ### § 205 — Verejné listiny
 
 > **§ 205**
@@ -352,6 +472,10 @@ Odborné vyjadrenie je dôkazný prostriedok slúžiaci na objasnenie skutočnos
 
 Toto ustanovenie treba vnímať v spojení s nasledujúcim § 207 ods. 1, ktorý znalecké dokazovanie nariaďuje až vtedy, keď pre zložitosť posudzovaných otázok postup podľa § 206 nepostačuje — odborné vyjadrenie je teda voči znaleckému dokazovaniu subsidiárnym a jednoduchším, procesne menej náročným dôkazným prostriedkom.
 
+**Predmet odborného posúdenia.** Odvolací súd v bode 35 vysvetlil, prečo univerzitné právne stanovisko neposudzoval ako vyjadrenie k odborným skutkovým otázkam. Obsahom bolo právne posúdenie veci, ktoré patrilo súdu.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 29. 5. 2019, [16Cob/134/2018](https://obcan.justice.sk/content/public/item/5e9f9cec-ec14-4603-941e-a86baf54e035), ECLI:SK:KSTN:2019:3717208816.1.*
+
 ### § 207 — Znalecké dokazovanie
 
 > **§ 207**
@@ -369,6 +493,14 @@ Znalecké dokazovanie sa nariaďuje na návrh strany, a to len vtedy, ak rozhodn
 Odsek 2 vymedzuje obsahový a funkčný rámec znaleckého posudku — znalec vo svojom písomnom posudku odpovedá na položené (skutkové, odborné) otázky, avšak nevyjadruje sa k právnemu posúdeniu veci. Táto hranica je zásadná: právne posúdenie je výlučnou doménou súdu a znalec nesmie svojím posudkom túto právomoc suplovať, aj keby sa odborná otázka právnemu posúdeniu blížila.
 
 Odsek 3 zavádza prísnejšiu podmienku prípustnosti pre osobitný typ znaleckého dokazovania — znaleckým ústavom. Takýto návrh je prípustný len výnimočne, v obzvlášť závažných prípadoch vyžadujúcich si osobitné vedecké posúdenie, alebo ak sú závery (individuálnych) znalcov v zrejmom rozpore, ktorý nemožno inak odstrániť — znalecký ústav tak slúži ako mimoriadny prostriedok na riešenie mimoriadne náročných alebo sporných odborných otázok.
+
+**Otázky pre znalcov pri deľbe nehnuteľností.** Podľa bodu 47 bolo správne zistiť najskôr možnosti reálnej deľby a následne oceniť nehnuteľnosti podľa navrhnutého rozdelenia. Výber spôsobu vyporiadania zostal súdu. Námietku, že mal žiadať trhovú cenu, súd odmietol, pretože všeobecnú hodnotu v tejto veci stotožnil s trhovou cenou.
+
+*Krajský súd v Trnave, rozsudok zo dňa 16. 4. 2018, [23Co/430/2017](https://obcan.justice.sk/content/public/item/6c9eaef2-c4ba-40a9-ad27-d001a3de7ec1), ECLI:SK:KSTT:2018:2106217085.7.*
+
+**Podklad pre kontrolné dokazovanie.** Znalkyňa vysvetlila kritériá ocenenia aj to, ako odlíšila čerstvé praskliny od starších poškodení. Intervenient nepredložil relevantný dôkaz spochybňujúci jej závery. Krajský súd v tejto situácii nenašiel dôvod na kontrolné znalecké dokazovanie a zdôraznil návrhovú povahu postupu podľa ods. 1 (bod 9).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 24. 10. 2018, [17Co/378/2017](https://obcan.justice.sk/content/public/item/4a7ae6b3-bcd3-4071-9628-83804acbbe1d), ECLI:SK:KSTN:2018:3115213854.1.*
 
 ### § 208 — Vykonanie znaleckého dokazovania
 
@@ -403,6 +535,18 @@ Súkromný znalecký posudok je posudok, ktorý si strana obstará sama, bez toh
 Táto rovnocennosť sa uplatní podľa odseku 2 vtedy, ak je súkromný znalecký posudok predložený spolu so žalobou, má všetky zákonom predpísané náležitosti a obsahuje doložku o vedomí znalca o následkoch vedome nepravdivého posudku — splnenie týchto formálnych aj obsahových požiadaviek posudok kvalifikačne približuje posudku znalca ustanoveného súdom a s dôkazom sa pri jeho vykonávaní zaobchádza rovnako.
 
 Odsek 3 rieši situáciu, keď sa súkromný znalecký posudok vyhotovuje priebežne počas už prebiehajúceho konania — súd v takom prípade umožní znalcovi nahliadnuť do súdneho spisu alebo sa inak oboznámiť s informáciami potrebnými na vypracovanie posudku, čím sa znalcovi pri príprave súkromného posudku vytvárajú obdobné podmienky, aké by mal znalec ustanovený súdom.
+
+**Výsluch autorky súkromného posudku.** V posudku chýbala doložka o následkoch vedome nepravdivého posudku. Okresný súd znalkyňu pred výsluchom o týchto následkoch poučil. Keď vysvetlila posudok a zotrvala na jeho záveroch, súd hodnotil posudok spolu s výsluchom ako posudok súdom ustanoveného znalca (bod 15).
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 5. 2017, [20C/241/2015](https://obcan.justice.sk/content/public/item/4adfb9cb-b3f7-4d33-a22d-b2089b0621ff), ECLI:SK:OSTN:2017:3115213854.4.*
+
+**Posúdenie chýbajúcej doložky v odvolaní.** Krajský súd odmietol námietku nepoužiteľnosti posudku. Význam prikladal tomu, že po poučení na pojednávaní znalkyňa osobne vysvetlila a potvrdila svoje závery. Situáciu prirovnal k ústnemu podaniu posudku do zápisnice (bod 9).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 24. 10. 2018, [17Co/378/2017](https://obcan.justice.sk/content/public/item/4a7ae6b3-bcd3-4071-9628-83804acbbe1d), ECLI:SK:KSTN:2018:3115213854.1.*
+
+**Ocenenie užívania pozemku.** Odvolací súd overil, že žalovaní predložili súkromný posudok na poslednom pojednávaní a súd na ňom dôkaz vykonal. Pri výške obohatenia prijal ocenenie z posudku. Žalobkyňa pre inú cenu nepredložila dostatočné podklady (body 25 a 32).
+
+*Krajský súd v Žiline, rozsudok zo dňa 27. 9. 2017, [7Co/185/2017](https://obcan.justice.sk/content/public/item/7b38060c-1c63-4071-b765-7a8c62dfed9a), ECLI:SK:KSZA:2017:5113230533.3.*
 
 ### § 210 — Súčinnosť strán a tretích osôb
 

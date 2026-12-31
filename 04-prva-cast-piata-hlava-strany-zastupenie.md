@@ -16,6 +16,14 @@
 
 Ustanovenie definuje strany sporového konania — žalobcu, ktorý sa žalobou domáha ochrany svojho práva, a žalovaného, proti ktorému žaloba smeruje. Civilný sporový poriadok terminologicky opúšťa pojem „účastník konania" z predchádzajúcej úpravy a dôsledne používa pojem „strana", čím zdôrazňuje kontradiktórny, sporový charakter konania upraveného týmto zákonom (na rozdiel od civilného mimosporového konania).
 
+**Strana oprávnená podať podnet.** Pri výklade § 458 ods. 3 postupujúci senát vychádzal z označenia žalobcu a žalovaného. Podnet podľa neho prináležal tej strane, v ktorej neprospech rozhodnutie vyznelo. Intervenienta považoval za odlišný subjekt aj vtedy, ak generálny prokurátor posúdil jeho postavenie inak (body 14.1 a 14.2).
+
+*Najvyšší súd SR, uznesenie zo dňa 27. 5. 2020, [3ObdoG/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126426), ECLI:SK:NSSR:2020:1216204522.1.*
+
+**Podnet v spore o vypratanie.** Pri zisťovaní, či podnet podala strana, senát rozlíšil žalobcu a žalovaného od osoby vystupujúcej popri nich. Poukázal tiež na samostatný spor, v ktorom sa táto osoba sama ako žalobca domáhala splnenia povinnosti z podnájomnej zmluvy (body 24 a 25).
+
+*Najvyšší súd SR, uznesenie zo dňa 26. 9. 2019, [2ObdoG/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=129372), ECLI:SK:NSSR:2019:1515216365.1.*
+
 ### § 61 — Procesná subjektivita
 
 > **§ 61**
@@ -36,6 +44,14 @@ Procesná subjektivita (spôsobilosť byť stranou) je odvodená od hmotnoprávn
   > „V zmysle § 21 ods. 1 zákona č. 523/2004 Z. z. v ktoromkoľvek znení platí, že rozpočtová organizácia je právnickou osobou, pričom preddavková organizácia ňou v zmysle § 22 ods. 2 zákona č. 523/2004 Z. z. v ktoromkoľvek znení nie je.“
 - *NS SR* [1Obdo/16/2018](https://obcan.justice.sk/content/public/item/41a448fe-86c1-4858-bba0-423133c451f0) — 27. 8. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-16-2018.md)
   > „Z bodov 5.2 a 5.3 uznesenia Ústavného súdu SR sp. zn. II. ÚS 414/2014 z 24. júla 2014 vyplýva, že úvahy Ústavného súdu SR o priznaní spôsobilosti byť účastníkom konania ad hoc sa týkajú statusových vecí, kde spôsobilosť na práva a tým aj spôsobilosť byť účastníkom konania, ktorá je aj jednou z procesných podmienok, je súčasne predmetom meritórneho konania, o prípad ktorý však nejde v posudzovanej právnej veci (o nariadenie neodkladného opatrenia a o určenie vlastníckeho práva k nehnuteľnostiam). Dovolací súd preto dospel k záveru, že v posudzovanej právnej veci nie je možné priznať právnu subjektivitu žalobcovi ad hoc.“
+
+**Spôsobilosť spoločnosti vystupovať v spore.** Akciová spoločnosť zapísaná v obchodnom registri mala podľa súdu spôsobilosť na práva a povinnosti a tým aj procesnú subjektivitu. Otázka, či práve táto spoločnosť bola nositeľkou spornej povinnosti, patrila k posúdeniu pasívnej vecnej legitimácie (body 18 až 22).
+
+*Najvyšší súd SR, uznesenie zo dňa 24. 10. 2019, [2Obdo/20/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128982), ECLI:SK:NSSR:2019:6115200245.2.*
+
+**Overenie označenej spoločnosti v registri.** Krajský súd spojil posúdenie možnosti konať s označenou spoločnosťou s jej zápisom do obchodného registra. Pre uvedenú kombináciu obchodného mena a identifikačného čísla zápis nezistil. Prekážkou zostala neodstránená vada označenia žalovaného (body 18 až 20).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 26. 8. 2016, [4Cob/91/2016](https://obcan.justice.sk/content/public/item/ccd7ec15-9bb4-4a35-95b9-c65153ffe4a9), ECLI:SK:KSKE:2016:7116200245.1.*
 
 ### § 62 — Zastavenie konania pre nedostatok procesnej subjektivity
 
@@ -130,6 +146,10 @@ Ak strana stratí procesnú subjektivitu (zomrie alebo zanikne) až po tom, čo 
 **Výklad:**
 
 Procesná spôsobilosť (spôsobilosť samostatne pred súdom konať) je odvodená od hmotnoprávnej spôsobilosti na právne úkony. Kto má plnú spôsobilosť na právne úkony, môže sám vykonávať všetky procesné úkony (podávať žaloby, uzatvárať zmier, podávať opravné prostriedky a pod.); v rozsahu obmedzenej spôsobilosti (napríklad u maloletých alebo osôb obmedzených na spôsobilosti) je potrebné zastúpenie podľa § 68.
+
+**Chýbajúci advokát a schopnosť konať samostatne.** Podľa bodov 13 až 16 samotná absencia právneho zastúpenia nepreukazovala nedostatok spôsobilosti. Dovolateľka svoju spôsobilosť na právne úkony výslovne potvrdila. Najvyšší súd navyše zistil, že konanie o jej žiadosti o právnu pomoc sa zastavilo pre nedoplnenie údajov.
+
+*NS SR, uznesenie zo dňa 31. 8. 2020, [2Cdo/39/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123774), ECLI:SK:NSSR:2020:2106217085.1.*
 
 ### § 68 — Zastúpenie osoby bez procesnej spôsobilosti
 
@@ -237,6 +257,10 @@ Procesné spoločenstvo znamená, že na strane žalobcu alebo žalovaného vyst
 
 Pri samostatnom spoločenstve ide vecne o viacero samostatných, navzájom nezávislých nárokov len formálne spojených v jednom konaní (napríklad z procesnej ekonómie). Každý zo spoločníkov koná procesne sám za seba, jeho úkony (uznanie, späťvzatie, zmier) sa netýkajú ostatných a súd o každom nároku rozhoduje samostatne, ako keby išlo o samostatné konania.
 
+**Samostatné účinky platobného rozkazu v staršej judikatúre.** Platobný rozkaz nebolo možné doručiť štvrtému žalovanému, ktorý zomrel. Prví traja žalovaní nepodali odpor. Keďže sa o povinnosti každého solidárneho dlžníka dalo rozhodnúť samostatne, voči týmto trom mal platobný rozkaz účinky právoplatného rozsudku. Najvyšší súd zrušil uznesenie odvolacieho súdu a vec mu vrátil. Účinky doručovania a nepodania odporu posudzoval ešte podľa § 91 ods. 1 a § 174 ods. 1 OSP.
+
+*NS SR, uznesenie z 29. januára 2019, [5Cdo/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133014), ECLI:SK:NSSR:2019:7615214034.1, body 17 až 21 a 24.*
+
 ### § 77 — Nerozlučné spoločenstvo
 
 > **§ 77**
@@ -252,6 +276,22 @@ Pri samostatnom spoločenstve ide vecne o viacero samostatných, navzájom nezá
 **Výklad:**
 
 Nerozlučné spoločenstvo vzniká tam, kde hmotnoprávny vzťah vyžaduje, aby rozhodnutie zaväzovalo všetkých spoločníkov rovnako — nemožno teda rozhodnúť voči každému inak. Prejavom tejto jednoty je pravidlo, že procesný úkon jedného spoločníka pôsobí aj voči ostatným, avšak pre najzávažnejšie dispozičné úkony (zmena žaloby, späťvzatie, uznanie, vzdanie sa nároku, zmier) zákon vyžaduje súhlas všetkých, keďže tieto úkony môžu viesť priamo k ukončeniu sporu. Pri kolízii ostatných procesných úkonov spoločníkov rozhoduje súd podľa okolností sporu s cieľom rozumného usporiadania vzťahov, keďže mechanická aplikácia väčšinového alebo iného pravidla by tu nebola vhodná.
+
+**Musí sa rozsudok vzťahovať na všetkých?** Pri žalobe proti manželom o náhradu škody zo spoločnej stavebnej činnosti bolo možné posúdiť základ povinnosti aj obranu každého samostatne. Poškodení mohli žiadať celé plnenie aj od jediného solidárneho dlžníka. Samotný výrok o povinnosti plniť spoločne a nerozdielne preto nestačil na uplatnenie odseku 1. Dovolanie manželky proti [zastaveniu konania po späťvzatí žaloby](15a-stvrta-cast-prva-hlava-odvolanie-a.md#judex-370) nenahradilo dovolanie manžela. Ústavný súd pri jeho sťažnosti proti rozhodnutiu dovolacieho súdu konštatoval nevyčerpanie prostriedkov nápravy.
+
+*ÚS SR, uznesenie z 3. júna 2026, [III. ÚS 329/2026-70](https://www.ustavnysud.sk/docDownload/ff324258-ef94-4cec-878c-186343f6329d), ECLI:SK:USSR:2026:3.US.329.2026.1, body 22 až 24.*
+
+**Spoločenstvo pri intervencii.** Pri rozhodovaní o oprávnení podať dovolanie súd skúmal, či sa účinky rozsudku podľa osobitného predpisu museli vzťahovať aj na intervenientku. Samotné vystupovanie vlastníčky susednej nehnuteľnosti na strane žalobcu na taký záver nestačilo (body 6 až 9).
+
+*Najvyšší súd SR, uznesenie zo dňa 24. 7. 2018, [6Cdo/170/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136046), ECLI:SK:NSSR:2018:5415203177.1.*
+
+**Členovia družstva na strane žalovaného.** Najvyšší súd odlíšil družstvo a člena, ktorý sa domáhal neplatnosti uznesení, od ostatných členov. Tí podľa súdu neboli viazaní rozsudkom a s družstvom netvorili nerozlučné spoločenstvo (body 6.1 a 6.2).
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 3. 2020, [3Obdo/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=127030), ECLI:SK:NSSR:2020:3514204006.2.*
+
+**Rozsah spoločných práv.** Pri zisťovaní, či musel rozsudok dopadať aj na intervenientov, najvyšší súd vychádzal z predmetu konania. Nárok na vrátenie kúpnej ceny vznikal podľa žaloby z kúpnej zmluvy. Samostatný lízingový vzťah so žalobcom v tomto spore nezaložil nerozlučné spoločenstvo (body 24 a 26 až 29).
+
+*Najvyšší súd SR, uznesenie zo dňa 14. 2. 2017, [5Obdo/67/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=149546), ECLI:SK:NSSR:2017:4410209644.1.*
 
 ### § 78 — Nútené spoločenstvo
 
@@ -320,6 +360,18 @@ Ustanovenie upravuje singulárnu procesnú sukcesiu — nastúpenie nového subj
 
 Intervenient (vedľajší účastník) je tretia osoba, ktorá nie je stranou sporu, ale má vlastný právny záujem na jeho výsledku (napríklad preto, že výsledok sporu ovplyvní jej vlastné právne postavenie, typicky pri regresných nárokoch). Vstupuje do konania popri žalobcovi alebo žalovanom, podporuje jeho procesnú pozíciu, sám však o veci priamo nerozhoduje ako strana.
 
+**Právny záujem autorky filmu.** Pri výklade § 93 ods. 1 O. s. p. Najvyšší súd v bodoch 22 až 24 vychádzal už zo žaloby proti vysielateľovi. Žalobkyňa pripisovala zásah tvorcom filmu. Nepriaznivý výsledok tak mohol viesť k nárokom voči autorke a obmedziť výkon jej autorských práv aj slobodu šíriť informácie. Pri kolízii základných práv súd zohľadnil aj tieto širšie dôsledky. Rozhodoval o účasti v spore, otázku protiprávnosti nahrávky ponechal otvorenú.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
+**Vplyv výsledku na právne postavenie.** Krajský súd videl právny záujem členov družstva v tom, že sami prijali napadnuté uznesenia a rozhodnutie sa dotýkalo ich postavenia. Otázku záväznosti rozsudku pre členov posúdil neskôr najvyšší súd v uznesení 3Obdo/2/2020 odlišne.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 19. 3. 2019, [16Cob/106/2018](https://obcan.justice.sk/content/public/item/98e6e673-82ab-4e71-bdc8-a8608ecbba02), ECLI:SK:KSTN:2019:3514204006.3.*
+
+**Právny záujem nájomcu v spore o vlastníctvo.** Výsledok sporu mohol spochybniť platnosť nájomnej zmluvy a právo nájomcu užívať pozemky. Ústavný súd prihliadol aj na možný následný spor o náhradu škody s prenajímateľkou. Záver o chýbajúcom právnom záujme za týchto okolností neobstál (body 25 až 30).
+
+*Ústavný súd SR, nález zo dňa 29. 3. 2023, [III. ÚS 35/2023](https://www.ustavnysud.sk/docDownload/f6011cb7-d322-417a-91c4-8d019c83ea0d).*
+
 ### § 82 — Vstup intervenienta do konania
 
 > **§ 82**
@@ -338,6 +390,14 @@ Intervenient (vedľajší účastník) je tretia osoba, ktorá nie je stranou sp
 
 Intervenient do konania vstupuje aktívne, z vlastnej iniciatívy, alebo v reakcii na oznámenie o spore, ktoré mu adresovala niektorá zo strán (§ 86). Vstup je prípustný kedykoľvek počas konania, teda aj v odvolacom konaní, nielen pred súdom prvej inštancie. Podanie, ktorým intervenient do konania vstupuje, musí okrem všeobecných náležitostí obsahovať aj tvrdenia odôvodňujúce jeho právny záujem — súd totiž následne o prípustnosti intervencie rozhoduje (§ 83) a musí mať podklad na posúdenie. O vstupe intervenienta súd informuje strany, aby mohli reagovať, prípadne namietať jeho prípustnosť.
 
+**Odkaz na dôvody skoršieho vstupu.** V konaní podľa O. s. p. autorka pri opakovanom oznámení výslovne odkázala na svoje prvé podanie. Podľa bodu 23 mal odvolací súd zvážiť aj dôvody uvedené v tomto podaní. Pri prvom dovolaní bol rozhodujúci nesúhlas žalovaného a otázka právneho záujmu zostala bez dovolacieho prieskumu.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
+**Okamih vstupu po zrušení uznesenia.** Krajský súd po náleze ústavného súdu pripustil intervenciu v odvolacom konaní. Svoje rozhodnutie považoval za deklaratórne, preto vychádzal zo vstupu intervenienta z vlastného podnetu už v konaní pred okresným súdom. Zohľadnil to aj pri trovách (body 27.2 až 29.2).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 2. 2024, [16Co/34/2023](https://obcan.justice.sk/content/public/item/585b6bda-ee7d-4ea7-8526-d707a0d6ce8d), ECLI:SK:KSBB:2024:6909214772.1.*
+
 ### § 83 — Rozhodnutie o prípustnosti intervencie
 
 > **§ 83**
@@ -350,6 +410,22 @@ Intervenient do konania vstupuje aktívne, z vlastnej iniciatívy, alebo v reakc
 
 O prípustnosti vstupu intervenienta rozhoduje súd len na návrh (spravidla niektorej zo strán, ktorá s vedľajším účastenstvom nesúhlasí), nie z úradnej povinnosti. Pokiaľ návrh podaný nie je, intervenient v konaní zostáva bez toho, aby súd jeho právny záujem osobitne skúmal.
 
+**Odôvodnenie prípustnosti účasti.** Pri rozhodovaní podľa § 93 O. s. p. krajský súd vyvodil nesúhlas žalobkyne už z obsahu odvolania, hoci označené skoršie podanie v spise nenašiel. Zmena postoja žalovaného umožnila nové posúdenie vstupu. Uznesenie o pripustení však zrušil, lebo okresný súd nevysvetlil, ako sa výsledok sporu môže dotknúť práv a povinností konkrétnej vedľajšej účastníčky.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 31. 1. 2014, [8Co/421/2013](https://obcan.justice.sk/content/public/item/e95ab4b8-d9a3-43d1-8b3f-12f6541c8c5e), ECLI:SK:KSBA:2014:1411213987.3.*
+
+**Dôsledok chybného vylúčenia z účasti na spore.** Podľa bodov 21 a 23 nesprávne nepripustenie vedľajšej účasti za účinnosti O. s. p. ukončilo možnosť dotknutej osoby vykonávať procesné práva. Odvolací súd opomenul dôvody, na ktoré sa autorka filmu výslovne odvolala. Najvyšší súd v tom videl odňatie možnosti konať pred súdom, uznesenie zrušil a vec vrátil na ďalšie konanie.
+
+*NS SR, uznesenie zo dňa 22. 11. 2016, [6Cdo/181/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=153702), ECLI:SK:NSSR:2016:1411213987.1.*
+
+**Možnosť reagovať na návrh proti vstupu.** Hoci zákon výslovne neurčoval postup po podaní návrhu na rozhodnutie o prípustnosti intervencie, najvyšší súd z princípov rovnosti a kontradiktórnosti vyvodil povinnosť doručiť návrh intervenientovi a určiť mu lehotu na vyjadrenie. Nedoručenie viedlo k zrušeniu uznesenia z 23. októbra 2018 (body 22 až 27).
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 11. 2019, [4CdoGp/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128477), ECLI:SK:NSSR:2019:6909214772.1.*
+
+**Rozhodnutie o intervencii v odvolacom konaní.** Prvé uznesenie o nepripustení vstupu zrušil najvyšší súd, druhé zrušil ústavný súd po vyhlásení rozsudku vo veci samej. Keď už vec prejednával krajský súd, rozhodol o prípustnosti vstupu na strane druhého žalovaného sám (body 27.1 až 27.3).
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 15. 2. 2024, [16Co/34/2023](https://obcan.justice.sk/content/public/item/585b6bda-ee7d-4ea7-8526-d707a0d6ce8d), ECLI:SK:KSBB:2024:6909214772.1.*
+
 ### § 84 — Intervencia ako nerozlučné spoločenstvo
 
 > **§ 84**
@@ -360,6 +436,26 @@ O prípustnosti vstupu intervenienta rozhoduje súd len na návrh (spravidla nie
 
 Ak je podľa osobitného predpisu rozsudok pre intervenienta priamo záväzný (silnejšia forma intervencie, tzv. vedľajšie účastenstvo so záväznosťou rozhodnutia), zákon postavenie intervenienta a strany, na ktorej vystupuje, prirovnáva k nerozlučnému spoločenstvu podľa § 77 — teda s dôsledkom, že procesný úkon jedného z nich v zásade platí aj pre druhého a na najzávažnejšie dispozičné úkony je potrebný súhlas oboch.
 
+**Základ záväznosti rozsudku.** Najvyšší súd hľadal právny dôvod, pre ktorý by rozsudok o vlastníctve pozemku zaväzoval aj intervenientku. Ako príklad uviedol rozšírenú záväznosť podľa § 228 ods. 2. V posudzovanej veci taký dôvod nezistil (bod 9).
+
+*Najvyšší súd SR, uznesenie zo dňa 24. 7. 2018, [6Cdo/170/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=136046), ECLI:SK:NSSR:2018:5415203177.1.*
+
+**Záväznosť pre ostatných členov.** Najvyšší súd sa stotožnil s výkladom v uznesení 1Obdo/73/2018. V § 242 ani v § 260 Obchodného zákonníka nenašiel podklad na rozšírenie záväznosti rozsudku na ďalších členov družstva. Odlišnú úpravu pre obchodné spoločnosti vysvetlil v bode 6.1.
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 3. 2020, [3Obdo/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=127030), ECLI:SK:NSSR:2020:3514204006.2.*
+
+**Ústavné preskúmanie postavenia intervenienta.** Sťažovateľka namietala, že sa mal uplatniť § 84 namiesto § 85. Ústavný súd považoval odpoveď najvyššieho súdu za dostatočnú, keďže sťažovateľka pred všeobecnými súdmi nepreukázala existenciu nerozlučného spoločenstva (body 28 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 28. 7. 2020, [I. ÚS 361/2020](https://www.ustavnysud.sk/docDownload/454d47e2-a1ae-424b-b6b9-22b2f623ffd8).*
+
+**Účinky rozsudku pre intervenienta.** Najvyšší súd pri posúdení dovolacieho oprávnenia odlíšil všeobecnú záväznosť právoplatného rozhodnutia od záväznosti pre intervenienta podľa osobitného predpisu. Zamietnutie žaloby kupujúceho proti predávajúcemu neurčovalo práva ani povinnosti intervenientov z lízingu (body 26 až 29).
+
+*Najvyšší súd SR, uznesenie zo dňa 14. 2. 2017, [5Obdo/67/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=149546), ECLI:SK:NSSR:2017:4410209644.1.*
+
+**Záväznosť a postavenie pri podaní podnetu.** V úvahe nad rámec dôvodov nálezu ústavný súd spojil priamu záväznosť rozsudku s možným postavením intervenienta ako nerozlučného spoločníka. Túto možnosť zvažoval pri výklade pojmu strany podľa § 458 ods. 3. V prejednanej veci sťažovateľka nebola do konania ako intervenientka pripustená (body 29 a 34).
+
+*Ústavný súd SR, nález zo dňa 27. 10. 2022, [III. ÚS 310/2022](https://www.ustavnysud.sk/docDownload/30fbdfca-5e45-4aa6-bcc1-ce1f0f4ffa42).*
+
 ### § 85 — Súhlas strany s procesnými úkonmi intervenienta
 
 > **§ 85**
@@ -369,6 +465,10 @@ Ak je podľa osobitného predpisu rozsudok pre intervenienta priamo záväzný (
 **Výklad:**
 
 V bežnom (slabšom) prípade intervencie, kde nejde o nerozlučné spoločenstvo podľa § 84, je procesná samostatnosť intervenienta obmedzená — prostriedky procesného útoku a obrany (napríklad nové tvrdenia, dôkazy, námietky), ktoré chce uplatniť, musia mať súhlas strany, na ktorej vystupuje. Bez tohto súhlasu na ne súd neprihliada, čím sa zdôrazňuje, že postavenie intervenienta je podporné a podriadené procesnej stratégii hlavnej strany.
+
+**Námietky intervenienta v spore o držbu.** Okresný súd neprihliadol na námietky intervenienta, pretože ich nevzniesol so súhlasom strany, na ktorej vystupoval. Skutkové tvrdenia žalobcu pritom samotní žalovaní nepopreli (bod 10).
+
+*Okresný súd Komárno, rozsudok zo dňa 17. 10. 2016, [14C/128/2013](https://obcan.justice.sk/content/public/item/5a7cccec-f4a3-49f9-97ab-816f9657335e), ECLI:SK:OSKN:2016:4213226613.7.*
 
 ### § 86 — Oznámenie o spore
 
@@ -439,6 +539,18 @@ Rovnaký intervenčný účinok, aký nastáva u oznámenej, ale nevstúpivšej 
 
 Strana má právo zvoliť si zástupcu podľa vlastnej voľby, pričom zvolený zástupca sa v zásade nemôže nechať zastúpiť ďalším zástupcom (zákaz reťazenia zastúpenia), pokiaľ osobitný zákon (typicky úprava advokácie) nepripúšťa substitúciu. Ak zvoleným zástupcom nie je advokát, súd má korekčnú právomoc zastúpenie neuznať, ak zástupca zjavne nie je spôsobilý na riadne zastupovanie alebo ak pôsobí ako „profesionálny" zástupca vo viacerých konaniach bez toho, aby bol advokátom — cieľom je zabrániť obchádzaniu regulácie poskytovania právnych služieb. Ak je strana už zastúpená advokátom, súbežné zastúpenie iným, neadvokátskym zástupcom je vylúčené; tým však nie sú dotknuté osobitné pravidlá substitúcie a spolupráce podľa predpisov o advokácii.
 
+<a name="jud-sk-89-zastupenie-ns"></a>
+
+**Ďalšie splnomocnenie a právo na nápravu.** Žalobca splnomocnil osobu, ktorá nebola advokátom. Tá následne splnomocnila advokátku. Najvyšší súd súhlasil s odvolacím súdom, že na takto udelené substitučné splnomocnenie nemožno prihliadnuť. Odvolací súd však pochybil, keď odvolanie odmietol bez toho, aby žalobcovi umožnil nedostatok odstrániť. Najvyšší súd uznesenie zrušil a vec vrátil odvolaciemu súdu.
+
+*NS SR, uznesenie [9Cdo/45/2024](https://obcan.justice.sk/content/public/item/2753067a-a306-4368-9bed-e046858ac2ae) zo dňa 29. 4. 2025, ECLI:SK:NSSR:2025:4121213886.1, výrok a body 14 až 16, 18 a 19.* · [Karta rozhodnutia](judikatura/NS-SR-9Cdo-45-2024.md)
+
+<a name="jud-sk-89-dovolatel-3cdo"></a>
+
+**Voľba zástupcu pri dovolaní.** Žalovaný namietal, že si podľa § 89 ods. 1 môže zástupcu zvoliť sám. Najvyšší súd vysvetlil, že toto ustanovenie sa na zastúpenie dovolateľa v dovolacom konaní nevzťahuje. Dovolanie bolo podané ešte v septembri 2014. Súd preto skúmal aj úpravu účinnú v čase podania a osobitne vysvetlil, prečo dohoda o vykonaní práce nevyhovuje ani § 429 ods. 2 písm. b) CSP.
+
+*NS SR, uznesenie [3Cdo/194/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131454) zo dňa 25. 4. 2019, ECLI:SK:NSSR:2019:7011898942.1, body 3, 5, 7 a 10 až 17.* · [Karta rozhodnutia](judikatura/NS-SR-3Cdo-194-2018.md)
+
 ### § 90 — Zastúpenie advokátom
 
 > **§ 90**
@@ -482,3 +594,27 @@ Naopak, v niektorých typoch sporov zákon zastúpenie principiálne nepripúš�
 **Výklad:**
 
 Splnomocnenie sa udeľuje písomne a strana môže zvoliť buď generálne splnomocnenie na celé konanie, alebo splnomocnenie obmedzené len na určité úkony. Zákon však z dôvodu právnej istoty a ochrany tretích osôb (súdu, protistrany) stanovuje, že splnomocnenie na celé konanie a akékoľvek splnomocnenie udelené advokátovi nemožno vnútorne obmedziť — voči súdu je teda takýto zástupca vždy oprávnený na všetky úkony, ktoré môže vykonať samotná strana, bez ohľadu na prípadné interné obmedzenia dohodnuté medzi stranou a zástupcom. Odvolanie splnomocnenia stranou alebo jeho výpoveď zástupcom nadobúda účinnosť voči súdu okamihom oznámenia súdu, pričom voči iným subjektom (napríklad protistrane) tieto skutočnosti oznamuje bezodkladne súd a ich účinky nastávajú dňom takého oznámenia, ibaže by im boli tieto skutočnosti známe už skôr — čím sa chráni dobrá viera osôb konajúcich s doterajším zástupcom.
+
+<a name="jud-sk-92-zastupenie-ns"></a>
+
+**Komu adresovať výzvu.** Ak advokát podá odvolanie v mene strany a nepreukáže svoje oprávnenie, ide podľa najvyššieho súdu o odstrániteľný nedostatok procesnej podmienky. Výzvu na predloženie riadneho splnomocnenia treba adresovať strane. Samotná výzva advokátovi, ktorý sa označil za jej zástupcu, nestačí. Žalobca v tejto veci priložil splnomocnenie aj pre odvolacie konanie k dovolaniu. Úvahu o dodatočnom schválení skorších úkonov vyslovil najvyšší súd v bode 17 nad rámec dôvodov rozhodnutia.
+
+*NS SR, uznesenie [9Cdo/45/2024](https://obcan.justice.sk/content/public/item/2753067a-a306-4368-9bed-e046858ac2ae) zo dňa 29. 4. 2025, ECLI:SK:NSSR:2025:4121213886.1, body 14 až 17.* · [Karta rozhodnutia](judikatura/NS-SR-9Cdo-45-2024.md)
+
+<a name="jud-sk-92-zastupenie-us"></a>
+
+**Čo musí súd vysvetliť pri pochybnostiach o zastúpení.** Žalobcu zastupovalo občianske združenie. Krajský súd vychádzal z oznámenia ministerstva, že združenie nereagovalo na výzvu oznámiť aktuálne údaje o štatutárnom orgáne. Podľa ústavného súdu nevysvetlil, prečo od zápisu v registri závisí faktická a právna existencia tohto orgánu. Takto neodôvodnené zrušenie prvostupňového rozsudku odstránilo procesné následky pasivity žalobcu na úkor protistrany. Ústavný súd preto zrušil uznesenie krajského súdu a vrátil mu vec na nové rozhodnutie o odvolaní.
+
+*ÚS SR, nález [II. ÚS 196/2025](https://www.ustavnysud.sk/docDownload/66618356-6979-4136-b6f3-ca77bc42f0a3) zo dňa 14. 1. 2026, ECLI:SK:USSR:2026:2.US.196.2025.1, výroky 1 a 2 a body 42 až 44.* · [Karta rozhodnutia](judikatura/US-SR-II-US-196-2025.md)
+
+<a name="jud-sk-92-us-15185"></a>
+
+**Kto autorizoval plnomocenstvo.** Pri prihlasovaní pohľadávok do reštrukturalizácie v roku 2019 advokát elektronicky podpísal prihlášky ako celok. Pripojil však iba skeny listinných plnomocenstiev bez zaručenej konverzie a bez zaručeného elektronického podpisu splnomocniteliek. Ústavný súd odlíšil plnomocenstvo od príloh dokladajúcich samotnú pohľadávku. Podpis advokáta v tomto prípade nepreukázal, že ho veriteľky oprávnili konať v ich mene. Pri porovnaní s neskoršou úpravou treba zohľadniť osobitné pravidlo pre prílohy v § 197a ods. 3 zákona č. 7/2005 Z. z. v znení účinnom od 1. októbra 2025.
+
+*ÚS SR, nález [III. ÚS 321/2020](https://www.ustavnysud.sk/docDownload/b84f997a-3d17-42de-a6ee-f7c0e0a4fc78) zo dňa 9. marca 2021, ECLI:SK:USSR:2021:3.US.321.2020.1, body 54 až 58 a 61 až 64.* · [Karta rozhodnutia](judikatura/US-SR-III-US-321-2020.md)
+
+<a name="jud-sk-92-us-4919"></a>
+
+**Oznámenie o skončení zastupovania.** Advokát oznámil najvyššiemu súdu, že sťažovateľku ďalej nezastupuje. Ústavný súd odmietol jej námietku, že na vyvolanie účinkov výpovede voči súdu musel advokát predložiť originál výpovede alebo jej zaručenú konverziu. Podľa odseku 3 rozhodovalo oznámenie súdu. Dovolanie sťažovateľky súd odmietol, pretože napriek výzve a poučeniu nedoplnila plnú moc na zastupovanie advokátom. Ústavnú sťažnosť ústavný súd pri predbežnom prerokovaní odmietol ako zjavne neopodstatnenú.
+
+*ÚS SR, uznesenie [II. ÚS 418/2025](https://www.ustavnysud.sk/docDownload/4773dced-e907-4b0a-b15a-3c4decd3a172) zo dňa 26. augusta 2025, ECLI:SK:USSR:2025:2.US.418.2025.1, body 8 a 16 až 19.* · [Karta rozhodnutia](judikatura/US-SR-II-US-418-2025.md)

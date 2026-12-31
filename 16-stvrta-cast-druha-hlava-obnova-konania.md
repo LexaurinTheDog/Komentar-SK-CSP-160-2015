@@ -34,6 +34,14 @@ Dôvody podľa písm. d) až f) reflektujú previazanosť vnútroštátneho súd
 
 ---
 
+**Účel obnovy a dôvod odmietnutia.** Súd odlíšil nápravu neúplných alebo nesprávnych skutkových zistení od výhrad k právnemu posúdeniu či procesnému postupu. V tejto veci potvrdil odmietnutie pre oneskorenie bez vecného preskúmania dôvodov obnovy (body 8 a 17 až 19).
+
+*Krajský súd v Nitre, uznesenie zo dňa 23. 8. 2019, [6Co/88/2019](https://obcan.justice.sk/content/public/item/9e6a0b3e-b60d-4a7a-96f9-86613e4c1150), ECLI:SK:KSNR:2019:4314220618.1.*
+
+**Nová skutočnosť alebo námietka právneho posúdenia.** V bodoch 35 až 38 súd zaradil výhradu k neuplatneniu spotrebiteľského práva medzi námietky právneho posúdenia. Neznalosť tejto úpravy podľa neho nepreukazovala existenciu skutočnosti, ktorú strana bez svojej viny nemohla použiť. Ide o výklad niekdajšieho § 228 ods. 1 písm. a) OSP.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 4. 2017, [3Cob/108/2016](https://obcan.justice.sk/content/public/item/a159f5af-b46e-4b38-b8d9-34334cdf4141), ECLI:SK:KSKE:2017:7216206669.2.*
+
 ### § 398 — Obnova konania proti uzneseniu o schválení zmieru a platobnému rozkazu
 
 > **§ 398**
@@ -114,6 +122,18 @@ Objektívna trojročná lehota podľa odseku 2 plynie bez ohľadu na vedomosť o
 
 ---
 
+**Súbeh lehôt pri obnove.** Súd vychádzal z právoplatnosti pôvodného rozhodnutia 12. mája 2009. Podanie zo 6. októbra 2014 považoval za oneskorené aj pri zohľadnení pravidla o subjektívnej lehote. Ako koniec troch rokov uviedol 12. máj 2012, ktorý pripadol na sobotu. Posun na pracovný deň nerozoberal. Body 1 a 7 sa navyše rozchádzajú v roku pôvodného rozsudku (body 17 a 18).
+
+*Krajský súd v Nitre, uznesenie zo dňa 23. 8. 2019, [6Co/88/2019](https://obcan.justice.sk/content/public/item/9e6a0b3e-b60d-4a7a-96f9-86613e4c1150), ECLI:SK:KSNR:2019:4314220618.1.*
+
+**Dve lehoty pri návrhu podľa OSP.** Pri návrhu zo 16. februára 2015 súd považoval trojročnú lehotu od právoplatnosti pôvodného rozhodnutia za zachovanú. Osobitne skúmal trojmesačnú lehotu. Januárovú informáciu od právnej zástupkyne nepovažoval za rozhodujúcu vzhľadom na skoršie zverejnenie rozhodnutí. Bod 40 jednotlivé dátumy zverejnenia neuvádza.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 4. 2017, [3Cob/108/2016](https://obcan.justice.sk/content/public/item/a159f5af-b46e-4b38-b8d9-34334cdf4141), ECLI:SK:KSKE:2017:7216206669.2.*
+
+**Neskoršie oznámenie právnym zástupcom.** Pri preskúmaní výkladu § 230 OSP ústavný súd akceptoval, že krajský súd zohľadnil zverejnenie v Úradnom vestníku EÚ a zákonnú domnienku znalosti. Za rozhodujúce nepovažoval až oznámenie advokáta. Tento záver sa týka staršej úpravy a konkrétneho spôsobu zverejnenia.
+
+*Ústavný súd SR, uznesenie zo dňa 11. 12. 2014, [II. ÚS 884/2014](https://www.ustavnysud.sk/docDownload/7482121f-128f-4d7d-ae56-f0feabe23c59).*
+
 ### § 404 — Výnimky z objektívnej lehoty
 
 > **§ 404**
@@ -135,6 +155,10 @@ Druhým prípadom sú nové dôkazy súvisiace s novými vedeckými metódami ne
 Tretím prípadom je odkaz na dôvody podľa § 397 písm. c) až e), teda trestný čin sudcu či inej osoby zúčastnenej na konaní, rozhodnutie ESĽP a rozpor s rozhodnutím Súdneho dvora EÚ, Rady EÚ alebo Komisie — pri týchto dôvodoch je typické, že sa o nich strana môže dozvedieť s výrazným časovým odstupom nezávislým od jej vlastnej starostlivosti, preto zákon vylučuje uplatnenie objektívnej lehoty aj tu, zachovávajúc len subjektívnu trojmesačnú lehotu.
 
 ---
+
+**Výnimky z časového obmedzenia obnovy.** Súd odlíšil výnimky z trojročnej objektívnej lehoty od odpustenia jej zmeškania. Na podanie z októbra 2014 žiadnu výnimku neuplatnil. Vlastné hodnotenie v bodoch 17 a 18 nerozoberá jednotlivé výnimky osobitne.
+
+*Krajský súd v Nitre, uznesenie zo dňa 23. 8. 2019, [6Co/88/2019](https://obcan.justice.sk/content/public/item/9e6a0b3e-b60d-4a7a-96f9-86613e4c1150), ECLI:SK:KSNR:2019:4314220618.1.*
 
 ### § 405 — Vylúčenie odpustenia zmeškania lehoty
 
@@ -246,6 +270,10 @@ Odsek 3 chráni práva tretích osôb — odklad právoplatnosti podľa odseku 2
 
 ---
 
+**Odklad pri staršom návrhu na obnovu.** Krajský súd spojil nevyhovenie návrhu na odklad s tým, že uvádzané skutočnosti neodôvodňovali povolenie obnovy (body 31 až 33). Ide o procesnú súvislosť so sporom začatým podľa OSP. Súd tu nepodával samostatný výklad dôvodov hodných osobitného zreteľa podľa § 412 CSP.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 28. 4. 2017, [3Cob/107/2016](https://obcan.justice.sk/content/public/item/e0fee42e-b7a4-4ce2-851e-404f791cf5ac), ECLI:SK:KSKE:2017:7216206669.1.*
+
 ### § 413 — Odmietnutie žaloby na obnovu konania
 
 > **§ 413**
@@ -273,6 +301,10 @@ Odmietnutie žaloby má procesný, nie meritórny charakter — súd sa nezaober
 Odsek 2 z procesnoekonomických dôvodov vylučuje povinnosť doručovať takto vadnú žalobu ostatným subjektom konania na vyjadrenie — keďže ide o zjavne neúspešnú žalobu, nie je dôvod zaťažovať ňou ďalších účastníkov.
 
 ---
+
+**Poradie skúmania žaloby.** Podľa krajského súdu sa pred posudzovaním uplatnených dôvodov obnovy skúma včasnosť žaloby. Zistené prekročenie objektívnej lehoty viedlo k potvrdeniu odmietnutia podľa ods. 1 písm. a) (body 16 až 19).
+
+*Krajský súd v Nitre, uznesenie zo dňa 23. 8. 2019, [6Co/88/2019](https://obcan.justice.sk/content/public/item/9e6a0b3e-b60d-4a7a-96f9-86613e4c1150), ECLI:SK:KSNR:2019:4314220618.1.*
 
 ### § 414 — Rozhodnutie o povolení alebo zamietnutí obnovy konania
 
